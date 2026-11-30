@@ -1,33 +1,52 @@
 {
-  "buildCommand": "rm -rf .git && git clone https://github.com/kikienchrist-maker/kikienchrist.git . && npm ci && npm run build",
+  "buildCommand": "pnpm build",
   "outputDirectory": "dist",
-  "devCommand": "npm run dev",
-  "installCommand": "npm ci",
+  "devCommand": "pnpm dev",
+  "installCommand": "pnpm install",
   "framework": "astro",
-  "env": {
-    "BUILD_ID": "20241127-03"
-  },
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "/fr/$1"
-    }
-  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
         { "key": "X-Content-Type-Options", "value": "nosniff" },
         { "key": "X-Frame-Options", "value": "DENY" },
+        { "key": "X-XSS-Protection", "value": "1; mode=block" },
         { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://vitals.vercel-insights.com https://*.mailerlite.com https://www.google-analytics.com https://region1.google-analytics.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://*.mailerlite.com;" }
+        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=()" }
       ]
     },
     {
-      "source": "/guides/(.*)",
+      "source": "/sitemap.xml",
       "headers": [
-        { "key": "Content-Disposition", "value": "attachment" }
+        { "key": "Content-Type", "value": "application/xml; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" }
+      ]
+    },
+    {
+      "source": "/robots.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    },
+    {
+      "source": "/.well-known/security.txt",
+      "headers": [
+        { "key": "Content-Type", "value": "text/plain; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    },
+    {
+      "source": "/site.webmanifest",
+      "headers": [
+        { "key": "Content-Type", "value": "application/manifest+json; charset=utf-8" },
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/icons/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     },
     {
@@ -37,26 +56,91 @@
       ]
     },
     {
-      "source": "/(.*)\\.avif",
+      "source": "/styles/(.*)",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     },
     {
-      "source": "/(.*)\\.webp",
+      "source": "/scripts/(.*)",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/favicon.png",
+      "headers": [
+        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+      ]
+    },
+    {
+      "source": "/favicon.svg",
       "headers": [
         { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
       ]
     }
   ],
-  "crons": [
+  "rewrites": [
     {
-      "path": "/api/cron/sitemap",
-      "schedule": "0 2 * * *"
+      "source": "/fr",
+      "destination": "/fr/"
     },
     {
-      "path": "/api/cron/analytics",
-      "schedule": "0 3 * * *"
+      "source": "/en",
+      "destination": "/en/"
+    },
+    {
+      "source": "/es",
+      "destination": "/es/"
+    },
+    {
+      "source": "/pt",
+      "destination": "/pt/"
+    },
+    {
+      "source": "/de",
+      "destination": "/de/"
+    },
+    {
+      "source": "/it",
+      "destination": "/it/"
+    },
+    {
+      "source": "/nl",
+      "destination": "/nl/"
+    },
+    {
+      "source": "/pl",
+      "destination": "/pl/"
+    },
+    {
+      "source": "/ar",
+      "destination": "/ar/"
+    },
+    {
+      "source": "/ru",
+      "destination": "/ru/"
+    },
+    {
+      "source": "/zh",
+      "destination": "/zh/"
+    },
+    {
+      "source": "/hi",
+      "destination": "/hi/"
     }
-  ]
+  ],
+  "redirects": [
+    {
+      "source": "/blog",
+      "destination": "/fr/livres/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/",
+      "destination": "/fr/livres/",
+      "permanent": true
+    }
+  ],
+  "crons": []
 }

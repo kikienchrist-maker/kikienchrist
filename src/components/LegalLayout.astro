@@ -40,7 +40,10 @@ const legalNav = (t.nav as Record<string, string>) || {};
 
 import { gfmHeadingId } from 'marked-gfm-heading-id';
 marked.use(gfmHeadingId());
-const htmlContent = marked.parse(markdownContent, { async: false }) as string;
+let htmlContent = marked.parse(markdownContent, { async: false }) as string;
+
+// Retirer le premier H1 du markdown (déjà affiché via <h1>{title}</h1>)
+htmlContent = htmlContent.replace(/^<h1[^>]*>.*?<\/h1>\s*/i, '');
 
 function generateTOC(html: string): { id: string; text: string; level: number }[] {
   const toc: { id: string; text: string; level: number }[] = [];

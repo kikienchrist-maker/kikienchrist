@@ -1,7 +1,6 @@
 ---
 // CookieConsent.astro — Bannière RGPD (lafoidieu .bq classes)
-// Gère: Nécessaires, Analytics, Marketing
-// Stocke le consentement dans localStorage + cookie (pour middleware/edge)
+// HTML + CSS SEULEMENT — JS dans CookieConsent.ts (chargé via MainLayout)
 ---
 
 <!-- Bannière RGPD (masquée par défaut, affichée via JS si pas de consentement valide) -->
@@ -61,169 +60,6 @@
     </p>
   </div>
 </div>
-
-<script is:inline>
-  // ===== GESTION CONSENTEMENT RGPD =====
-  const COOKIE_NAME = 'kikienchrist-consent';
-  const CONSENT_VERSION = '1';
-
-  interface ConsentData {
-    version: string;
-    timestamp: number;
-    necessary: boolean;
-    analytics: boolean;
-    marketing: boolean;
-  }
-
-  const defaultConsent: ConsentData = {
-    version: CONSENT_VERSION,
-    timestamp: Date.now(),
-    necessary: true,
-    analytics: false,
-    marketing: false,
-  };
-
-  const banner = document.getElementById('bq-cookie-banner');
-  const btnAccept = document.getElementById('bq-btn-accept');
-  const btnRefuse = document.getElementById('bq-btn-refuse');
-  const btnCustomize = document.getElementById('bq-btn-customize');
-  const catAnalytics = document.getElementById('bq-cat-analytics') as HTMLInputElement;
-  const catMarketing = document.getElementById('bq-cat-marketing') as HTMLInputElement;
-
-  function getConsent(): ConsentData | null {
-    try {
-      const stored = localStorage.getItem(COOKIE_NAME);
-      if (!stored) return null;
-      const data = JSON.parse(stored) as ConsentData;
-      if (data.version !== CONSENT_VERSION) return null;
-      return data;
-    } catch {
-      return null;
-    }
-  }
-
-  function setConsent(data: ConsentData) {
-    data.version = CONSENT_VERSION;
-    data.timestamp = Date.now();
-    localStorage.setItem(COOKIE_NAME, JSON.stringify(data));
-    // Cookie pour lecture côté serveur/middleware (expire dans 1 an)
-    document.cookie = `${COOKIE_NAME}=${encodeURIComponent(JSON.stringify(data))}; max-age=31536000; path=/; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
-    // Dispatch event pour autres scripts (ex: analytics)
-    window.dispatchEvent(new CustomEvent('kikienchrist:consent', { detail: data }));
-  }
-
-  function showBanner() {
-    banner.hidden = false;
-    // Focus management pour accessibilité
-    setTimeout(() => btnAccept?.focus(), 100);
-    // Bloquer le scroll body
-    document.body.style.overflow = 'hidden';
-  }
-
-  function hideBanner() {
-    banner.hidden = true;
-    document.body.style.overflow = '';
-  }
-
-  function applyConsent(data: ConsentData) {
-    // Analytics
-    if (data.analytics) {
-      enableAnalytics();
-    } else {
-      disableAnalytics();
-    }
-    // Marketing
-    if (data.marketing) {
-      enableMarketing();
-    } else {
-      disableMarketing();
-    }
-  }
-
-  // Placeholders pour activation/désactivation scripts tiers
-  function enableAnalytics() {
-    // Ex: gtag('consent', 'update', { analytics_storage: 'granted' });
-    console.log('[CookieConsent] Analytics activé');
-  }
-  function disableAnalytics() {
-    console.log('[CookieConsent] Analytics désactivé');
-  }
-  function enableMarketing() {
-    console.log('[CookieConsent] Marketing activé');
-  }
-  function disableMarketing() {
-    console.log('[CookieConsent] Marketing désactivé');
-  }
-
-  // Initialisation
-  function init() {
-    const existing = getConsent();
-    if (existing) {
-      // Consentement déjà donné
-      applyConsent(existing);
-      floatBtn.hidden = false;
-      return;
-    }
-    // Pas de consentement → afficher bannière
-    showBanner();
-  }
-
-  // Événements boutons
-  btnAccept?.addEventListener('click', () => {
-    const data: ConsentData = { ...defaultConsent, analytics: true, marketing: true };
-    setConsent(data);
-    applyConsent(data);
-    hideBanner();
-  });
-
-  btnRefuse?.addEventListener('click', () => {
-    const data: ConsentData = { ...defaultConsent, analytics: false, marketing: false };
-    setConsent(data);
-    applyConsent(data);
-    hideBanner();
-  });
-
-  btnCustomize?.addEventListener('click', () => {
-    const data: ConsentData = {
-      ...defaultConsent,
-      analytics: catAnalytics?.checked ?? false,
-      marketing: catMarketing?.checked ?? false,
-    };
-    setConsent(data);
-    applyConsent(data);
-    hideBanner();
-  });
-
-  // Bouton flottant → rouvrir bannière
-  floatBtn?.addEventListener('click', () => {
-    // Pré-remplir avec consentement actuel
-    const current = getConsent();
-    if (current) {
-      catAnalytics.checked = current.analytics;
-      catMarketing.checked = current.marketing;
-    }
-    showBanner();
-  });
-
-  // Gestion clavier (Escape pour fermer)
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && !banner.hidden) {
-      // Si personnalisation en cours, on annule et on garde l'existant
-      const current = getConsent();
-      if (current) {
-        applyConsent(current);
-      }
-      hideBanner();
-    }
-  });
-
-  // Démarrer
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
-  } else {
-    init();
-  }
-</script>
 
 <style is:global>
   /* ===== BANNIÈRE RGPD ===== */
@@ -307,7 +143,7 @@
   }
   .bq-cookie-category input[type="checkbox"]:disabled {
     opacity: 0.6;
-    cursor: not-allowed.
+    cursor: not-allowed;
   }
   .bq-cookie-cat-info { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
   .bq-cookie-cat-name {
@@ -328,7 +164,7 @@
     text-transform: uppercase;
     letter-spacing: 0.04em;
     white-space: nowrap;
-    flex-shrink: 0;
+    flex-shrink: 0.
   }
 
   /* Actions */
@@ -349,55 +185,16 @@
     text-align: center;
   }
 
-  /* Bouton flottant */
-  .bq-cookie-float {
-    position: fixed;
-    right: var(--space-lg);
-    bottom: var(--space-lg);
-    z-index: 9999;
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-sm);
-    padding: var(--space-sm) var(--space-md);
-    background: var(--ink);
-    color: var(--paper);
-    border: none;
-    border-radius: var(--radius-full);
-    box-shadow: var(--shadow-lg);
-    font: 500 var(--text-sm) system-ui, sans-serif;
-    cursor: pointer;
-    animation: bq-float-in 0.4s var(--ease-out);
-    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
-  }
-
-  @keyframes bq-float-in {
-    from { transform: translateY(20px); opacity: 0; }
-    to { transform: translateY(0); opacity: 1; }
-  }
-
-  .bq-cookie-float:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--shadow-xl);
-  }
-  .bq-cookie-float:focus-visible {
-    outline: 3px solid var(--gold);
-    outline-offset: 3px;
-  }
-  .bq-cookie-float svg { width: 20px; height: 20px; flex-shrink: 0; }
-  .bq-cookie-float-text { white-space: nowrap; }
-
   /* Mobile */
   @media (max-width: 640px) {
     .bq-cookie-banner { padding: var(--space-md); inset: auto 0 0 0; }
     .bq-cookie-content { gap: var(--space-md); }
     .bq-cookie-actions { justify-content: stretch; }
     .bq-cookie-btn-refuse, .bq-cookie-btn-accept, .bq-cookie-btn-customize { flex: 1; text-align: center; }
-    .bq-cookie-float { right: var(--space-md); bottom: var(--space-md); padding: var(--space-sm); }
-    .bq-cookie-float-text { display: none; }
   }
 
   /* Réduit mouvement */
   @media (prefers-reduced-motion: reduce) {
-    .bq-cookie-banner, .bq-cookie-float { animation: none; }
+    .bq-cookie-banner { animation: none; }
   }
 </style>

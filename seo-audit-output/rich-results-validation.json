@@ -1,0 +1,275 @@
+{
+  "testedAt": "2026-11-30T04:56:38.174Z",
+  "results": [
+    {
+      "url": "https://kikienchrist.vercel.app/fr/",
+      "schemasFound": [
+        "WebSite",
+        "Organization",
+        "WebPage"
+      ],
+      "validation": [
+        {
+          "type": "WebSite",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#website"
+        },
+        {
+          "type": "Organization",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#organization"
+        },
+        {
+          "type": "WebPage",
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            "Missing recommended: mainEntity",
+            "Missing recommended: dateModified",
+            "Missing recommended: publisher"
+          ],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/fr/"
+        }
+      ]
+    },
+    {
+      "url": "https://kikienchrist.vercel.app/en/",
+      "schemasFound": [
+        "WebSite",
+        "Organization",
+        "WebPage"
+      ],
+      "validation": [
+        {
+          "type": "WebSite",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#website"
+        },
+        {
+          "type": "Organization",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#organization"
+        },
+        {
+          "type": "WebPage",
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            "Missing recommended: mainEntity",
+            "Missing recommended: dateModified",
+            "Missing recommended: publisher"
+          ],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/en/"
+        }
+      ]
+    },
+    {
+      "url": "https://kikienchrist.vercel.app/fr/livres/visage/",
+      "schemasFound": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList",
+        "Book",
+        "Product",
+        "WebPage",
+        "FAQPage"
+      ],
+      "validation": [
+        {
+          "type": "WebSite",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#website"
+        },
+        {
+          "type": "Organization",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#organization"
+        },
+        {
+          "type": "BreadcrumbList",
+          "valid": false,
+          "errors": [
+            "Breadcrumb item missing name",
+            "Breadcrumb item missing name",
+            "Breadcrumb item missing name"
+          ],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#breadcrumb-1796013944292"
+        },
+        {
+          "type": "Book",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/fr/livres/visage/#book"
+        },
+        {
+          "type": "Product",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/fr/livres/visage/#product"
+        },
+        {
+          "type": "WebPage",
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            "Missing recommended: mainEntity",
+            "Missing recommended: dateModified",
+            "Missing recommended: publisher"
+          ],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/fr/livres/visage/"
+        },
+        {
+          "type": "FAQPage",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#faq-1796013944292"
+        }
+      ]
+    },
+    {
+      "url": "https://kikienchrist.vercel.app/en/livres/visage/",
+      "schemasFound": [
+        "WebSite",
+        "Organization",
+        "BreadcrumbList",
+        "Book",
+        "Product",
+        "WebPage",
+        "FAQPage"
+      ],
+      "validation": [
+        {
+          "type": "WebSite",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#website"
+        },
+        {
+          "type": "Organization",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#organization"
+        },
+        {
+          "type": "BreadcrumbList",
+          "valid": false,
+          "errors": [
+            "Breadcrumb item missing name",
+            "Breadcrumb item missing name",
+            "Breadcrumb item missing name"
+          ],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#breadcrumb-1796013944340"
+        },
+        {
+          "type": "Book",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/en/livres/visage/#book"
+        },
+        {
+          "type": "Product",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/en/livres/visage/#product"
+        },
+        {
+          "type": "WebPage",
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            "Missing recommended: mainEntity",
+            "Missing recommended: dateModified",
+            "Missing recommended: publisher"
+          ],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/en/livres/visage/"
+        },
+        {
+          "type": "FAQPage",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#faq-1796013944340"
+        }
+      ]
+    },
+    {
+      "url": "https://kikienchrist.vercel.app/fr/mentions-legales/",
+      "schemasFound": [
+        "WebSite",
+        "Organization",
+        "WebPage"
+      ],
+      "validation": [
+        {
+          "type": "WebSite",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#website"
+        },
+        {
+          "type": "Organization",
+          "valid": true,
+          "errors": [],
+          "warnings": [],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/#organization"
+        },
+        {
+          "type": "WebPage",
+          "valid": true,
+          "errors": [],
+          "warnings": [
+            "Missing recommended: mainEntity",
+            "Missing recommended: dateModified",
+            "Missing recommended: publisher"
+          ],
+          "hasId": true,
+          "id": "https://kikienchrist.vercel.app/fr/mentions-legales/"
+        }
+      ]
+    }
+  ]
+}

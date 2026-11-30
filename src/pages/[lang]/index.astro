@@ -6,68 +6,13 @@ import BookCard from '../../components/BookCard.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import FAQ from '../../components/FAQ.astro';
 import CTAStrip from '../../components/CTAStrip.astro';
-import translations from '../../data/translations.json';
 import { SUPPORTED_LANGS, DEFAULT_LANG } from '../../utils/i18n.ts';
+import fs from 'fs';
+import path from 'path';
 
-
-const books = [
-  {
-    id: 'visage',
-    position: 1,
-    name: "Le visage de Dieu : la quête de la spiritualité et de la transcendance",
-    isbn: "9791035977887",
-    numberOfPages: 331,
-    inLanguage: "fr",
-    image: "/images/books/visage-fr.jpg",
-    offers: [
-      { price: "13.90", priceCurrency: "EUR", url: "https://www.lulu.com/fr/shop/kiki-en-christ/le-visage-de-dieu-la-qu%C3%AAte-de-la-spiritualit%C3%A9-et-de-la-transcendance/paperback/product-z6gg2r.html", seller: { name: "Lulu" }, availability: "https://schema.org/InStock" },
-      { price: "3.99", priceCurrency: "USD", url: "https://payhip.com/b/XnmIq", seller: { name: "Payhip" }, availability: "https://schema.org/InStock" },
-      { price: "5.49", priceCurrency: "USD", url: "https://play.google.com/store/audiobooks/details?id=AQAAAECiySyJnM", seller: { name: "Google Play" }, availability: "https://schema.org/InStock" }
-    ]
-  },
-  {
-    id: 'trinite',
-    position: 2,
-    name: "Les secrets de la Trinité enfin dévoilés : une critique percutante",
-    isbn: "9781447566359",
-    numberOfPages: 146,
-    inLanguage: "fr",
-    image: "/images/books/trinite-fr.png",
-    offers: [
-      { price: "9.99", priceCurrency: "EUR", url: "https://www.lulu.com/shop/kiki-en-christ/les-secrets-de-la-trinit%C3%A9-enfin-d%C3%A9voil%C3%A9s-une-critique-percutante/paperback/product-nk9wg4.html", seller: { name: "Lulu" }, availability: "https://schema.org/InStock" },
-      { price: "3.99", priceCurrency: "USD", url: "https://payhip.com/b/OH3xG", seller: { name: "Payhip" }, availability: "https://schema.org/InStock" },
-      { price: "5.49", priceCurrency: "USD", url: "https://play.google.com/store/audiobooks/details?id=AQAAAEBi7BisaM", seller: { name: "Google Play" }, availability: "https://schema.org/InStock" }
-    ]
-  },
-  {
-    id: 'combat',
-    position: 3,
-    name: "Le dernier Combat : garder la Foi",
-    isbn: "9781445771212",
-    numberOfPages: 85,
-    inLanguage: "fr",
-    image: "/images/books/combat-fr.jpg",
-    offers: [
-      { price: "9.99", priceCurrency: "EUR", url: "https://www.lulu.com/shop/kiki-en-christ/le-dernier-combat-garder-la-foi/paperback/product-7kgm227.html", seller: { name: "Lulu" }, availability: "https://schema.org/InStock" },
-      { price: "3.99", priceCurrency: "USD", url: "https://payhip.com/b/cxuzQ", seller: { name: "Payhip" }, availability: "https://schema.org/InStock" },
-      { price: "5.49", priceCurrency: "USD", url: "https://play.google.com/store/audiobooks/details?id=AQAAAEAy2ESYZM", seller: { name: "Google Play" }, availability: "https://schema.org/InStock" }
-    ]
-  },
-  {
-    id: 'salut',
-    position: 4,
-    name: "Le mystère du Salut",
-    isbn: "9781326838447",
-    numberOfPages: 214,
-    inLanguage: "fr",
-    image: "/images/books/salut-fr.jpg",
-    offers: [
-      { price: "7.99", priceCurrency: "EUR", url: "https://www.lulu.com/shop/kiki-en-christ/le-myst%C3%A8re-du-salut/paperback/product-nvg4d9k.html", seller: { name: "Lulu" }, availability: "https://schema.org/InStock" },
-      { price: "3.99", priceCurrency: "USD", url: "https://payhip.com/b/jXRqE", seller: { name: "Payhip" }, availability: "https://schema.org/InStock" },
-      { price: "5.49", priceCurrency: "USD", url: "https://play.google.com/store/audiobooks/details?id=AQAAAEByGxlbeM", seller: { name: "Google Play" }, availability: "https://schema.org/InStock" }
-    ]
-  }
-];
+// Read translations.json fresh at build time (bypasses Astro import cache)
+const translationsPath = path.resolve(process.cwd(), 'src/data/translations.json');
+const translations = JSON.parse(fs.readFileSync(translationsPath, 'utf-8'));
 
 export async function getStaticPaths() {
   return SUPPORTED_LANGS.map(lang => ({
@@ -91,6 +36,24 @@ const footer = t.footer || translations.fr.footer;
 
 // Get translated book data for this locale (with fallback to French)
 const bookData = t.bookData || translations.fr.bookData || {};
+
+// Build books array from translated bookData (fallback to FR data if missing)
+const bookIds = ['visage', 'trinite', 'combat', 'salut'];
+const books = bookIds.map((id, index) => {
+  const bd = bookData[id] || translations.fr.bookData?.[id] || {};
+  const frBd = translations.fr.bookData?.[id] || {};
+  return {
+    id,
+    position: index + 1,
+    name: bd.name || frBd.name || id,
+    isbn: bd.isbn || frBd.isbn || '',
+    numberOfPages: bd.numberOfPages || frBd.numberOfPages || 0,
+    inLanguage: locale,
+    // Image will be resolved by BookCard via getBookImage()
+    image: bd.coverImage || frBd.coverImage || `/images/books/${id}-fr.jpg`,
+    offers: bd.offers || frBd.offers || []
+  };
+});
 
 const canonicalURL = `https://kikienchrist.vercel.app/${locale}/`;
 
@@ -134,22 +97,110 @@ const ctaButtonText = cta?.buttonText || "Voir les 4 livres";
 const ctaButtonHref = `/${locale}/livres`;
 
 // Images et alt texts pour l'éventail Hero (ordre = visage, trinite, combat, salut)
+// Utilise les couvertures localisées si dispo, fallback EN (livres 1-3) ou FR (livre 4)
+const heroFanMap: Record<string, Record<string, string>> = {
+  visage: { de: '/images/books/visage-de.jpg', en: '/images/books/visage-en.jpg', es: '/images/books/visage-es.jpg', pt: '/images/books/visage-pt.jpg', fr: '/images/books/visage-fr.jpg' },
+  trinite: { de: '/images/books/trinite-de.jpg', en: '/images/books/trinite-en.jpg', es: '/images/books/trinite-es.jpg', pt: '/images/books/trinite-pt.jpg', it: '/images/books/trinite-it.jpg', zh: '/images/books/trinite-zh.jpg', hi: '/images/books/trinite-hi.jpg', ru: '/images/books/trinite-ru.jpg', fr: '/images/books/trinite-fr.png' },
+  combat: { de: '/images/books/combat-de.jpg', en: '/images/books/combat-en.jpg', es: '/images/books/combat-es.jpg', hi: '/images/books/combat-hi.jpg', pt: '/images/books/combat-pt.jpg', fr: '/images/books/combat-fr.jpg' },
+  salut: { fr: '/images/books/salut-fr.jpg' },
+};
+
+function getHeroImage(bookId: string, lang: string): string {
+  const map = heroFanMap[bookId];
+  if (!map) return bookId === 'salut' ? '/images/books/salut-fr.jpg' : '/images/books/visage-fr.jpg';
+  if (map[lang]) return map[lang];
+  // Fallback: EN pour livres 1-3, FR pour livre 4
+  if (bookId === 'salut') return map.fr;
+  return map.en || map.fr;
+}
+
 const heroFanImages = [
-  "/images/books/visage-fr.jpg",
-  "/images/books/trinite-fr.png",
-  "/images/books/combat-fr.jpg",
-  "/images/books/salut-fr.jpg"
+  getHeroImage('visage', locale),
+  getHeroImage('trinite', locale),
+  getHeroImage('combat', locale),
+  getHeroImage('salut', locale),
 ];
 
-const heroFanAlts = [
-  "Le visage de Dieu : la quête de la spiritualité et de la transcendance",
-  "Les secrets de la Trinité enfin dévoilés",
-  "Le dernier Combat : garder la Foi",
-  "Le mystère du Salut"
-];
+// Hero alt texts par langue (fallback FR)
+const heroFanAltsMap: Record<string, string[]> = {
+  fr: [
+    "Le visage de Dieu : la quête de la spiritualité et de la transcendance",
+    "Les secrets de la Trinité enfin dévoilés",
+    "Le dernier Combat : garder la Foi",
+    "Le mystère du Salut"
+  ],
+  en: [
+    "The Face of God: The Quest for Spirituality and Transcendence",
+    "The Secrets of the Trinity Revealed: A Hard-Hitting Review",
+    "The Last Battle: Keeping the Faith",
+    "The Mystery of Salvation"
+  ],
+  es: [
+    "El Rostro de Dios: La Búsqueda de la Espiritualidad y la Trascendencia",
+    "Los Secretos de la Trinidad Finalmente Revelados",
+    "La Última Batalla: Mantener la Fe",
+    "El Misterio de la Salvación"
+  ],
+  pt: [
+    "O Rosto de Deus: A Busca da Espiritualidade e da Transcendência",
+    "Os Segredos da Trindade Finalmente Revelados",
+    "A Última Batalha: Manter a Fé",
+    "O Mistério da Salvação"
+  ],
+  it: [
+    "Il Volto di Dio: La Ricerca della Spiritualità e della Trascendenza",
+    "I Segreti della Trinità Finalmente Rivelati",
+    "L'Ultima Battaglia: Mantenere la Fede",
+    "Il Mistero della Salvezza"
+  ],
+  de: [
+    "Das Angesicht Gottes: Die Suche nach Spiritualität und Transzendenz",
+    "Die Geheimnisse der Dreifaltigkeit Endlich Enthüllt",
+    "Die Letzte Schlacht: Den Glauben Bewahren",
+    "Das Geheimnis der Erlösung"
+  ],
+  nl: [
+    "Het Gezicht van God: De Zoektocht naar Spiritualiteit en Transcendentie",
+    "De Geheimen van de Drie-eenheid Eindelijk Onthuld",
+    "De Laatste Strijd: Het Geloof Behouden",
+    "Het Mysterie van de Verlossing"
+  ],
+  pl: [
+    "Obraz Boga: Poszukiwanie Duchowości i Transcendencji",
+    "Sekrety Trójcy Świętej Wreszcie Odkryte",
+    "Ostatnia Bitwa: Przechowywanie Wiary",
+    "Tajemnica Zbawienia"
+  ],
+  ar: [
+    "وجه الله: البحث عن الروحانية والتجاوز",
+    "أسرار الثالوث مكشوفة أخيرًا",
+    "المعركة الأخيرة: الحفاظ على الإيمان",
+    "لغز الخلاص"
+  ],
+  ru: [
+    "Лик Бога: поиск духовности и трансцендентности",
+    "Тайны Троицы наконец раскрыты",
+    "Последняя битва: сохранить веру",
+    "Тайна спасения"
+  ],
+  zh: [
+    "神的面容：对灵性与超越的追寻",
+    "三位一体的秘密终于揭晓",
+    "最后的战役：坚守信仰",
+    "救赎的奥秘"
+  ],
+  hi: [
+    "ईश्वर का चेहरा: आध्यात्मिकता और पारमार्थिकता की खोज",
+    "त्रिमूर्ति के रहस्य अंततः प्रकट",
+    "अंतिम लड़ाई: विश्वास बनाए रखना",
+    "मोक्ष का रहस्य"
+  ],
+};
+
+const heroFanAlts = heroFanAltsMap[locale] || heroFanAltsMap.fr;
 ---
 
-<MainLayout lang={locale} title={t.home?.title || 'Kiki en Christ'} description={t.home?.description || 'Livres de prière et méditation chrétienne'} canonicalURL={canonicalURL} currentPath={`/${locale}/`}>
+<MainLayout lang={locale} title={t.meta?.title || t.hero?.title || 'Kiki en Christ'} description={t.meta?.description || t.hero?.description || 'Livres de prière et méditation chrétienne'} canonicalURL={canonicalURL} currentPath={`/${locale}/`}>
   <Hero
     eyebrow={heroEyebrow}
     title={heroTitle}
@@ -165,7 +216,7 @@ const heroFanAlts = [
       <h2 id="books-title" class="bq-section-title">{booksTrans?.title || 'Nos livres'}</h2>
       <p class="bq-section-intro">{booksTrans?.subtitle || 'Quatre livres pour approfondir votre vie de prière'}</p>
 
-      <div class="bq-books-grid">
+      <div class="bq-books-list">
         {books.map((book, i) => {
           const langBook = bookData[book.id] || bookData[Object.keys(bookData)[0]] || {};
           return (
@@ -201,14 +252,6 @@ const heroFanAlts = [
         })}
       </div>
 
-      <Newsletter
-        title={newsletter?.title || 'Rejoignez la newsletter'}
-        subtitle={newsletter?.subtitle || 'Une méditation par semaine, directement dans votre boîte mail'}
-        buttonText={newsletter?.buttonText || "S'abonner"}
-        placeholder={newsletter?.placeholder || 'votre@email.com'}
-        availability={footer?.availability || 'Livres disponibles en papier, ebook et audio.'}
-      />
-
       <FAQ
         title={faq?.title || 'Questions fréquentes'}
         items={faqItems}
@@ -226,5 +269,61 @@ const heroFanAlts = [
 <style is:global>
   .bq-books-section { padding: var(--space-3xl) 0; }
   .bq-section-intro { text-align: center; color: var(--muted); font-size: var(--text-lg); font-family: Georgia, serif; max-width: 700px; margin: 0 auto var(--space-2xl); }
-  <bq-books-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--space-xl); margin-bottom: var(--space-2xl); }</bq-books-grid>
+  .bq-books-list { display: flex; flex-direction: column; gap: var(--space-2xl); margin-bottom: var(--space-2xl); padding: 0 var(--space-md); }
+  .bq-books-list .bq-book-card { width: 100%; max-width: 100%; margin: 0; }
+
+  /* ===== SCROLL REVEAL ANIMATIONS (liste verticale) ===== */
+  .bq-books-list .bq-book-card {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1), transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .bq-books-list .bq-book-card.bq-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* Stagger délai via nth-child */
+  .bq-books-list .bq-book-card:nth-child(1) { transition-delay: 0ms; }
+  .bq-books-list .bq-book-card:nth-child(2) { transition-delay: 150ms; }
+  .bq-books-list .bq-book-card:nth-child(3) { transition-delay: 300ms; }
+  .bq-books-list .bq-book-card:nth-child(4) { transition-delay: 450ms; }
+
+  /* Parallaxe légère sur l'image au scroll (desktop) */
+  @media (min-width: 769px) {
+    .bq-books-list .bq-card-image {
+      will-change: transform;
+    }
+  }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    .bq-books-list .bq-book-card {
+      opacity: 1;
+      transform: none;
+      transition: none;
+    }
+  }
 </style>
+
+<script>
+  // IntersectionObserver pour scroll-reveal
+  document.addEventListener('DOMContentLoaded', () => {
+    const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) return;
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('bq-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -50px 0px' });
+
+    document.querySelectorAll('.bq-books-list .bq-book-card').forEach(card => {
+      observer.observe(card);
+    });
+  });
+</script>

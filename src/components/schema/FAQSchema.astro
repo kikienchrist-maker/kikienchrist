@@ -1,0 +1,18 @@
+---
+// src/components/schema/FAQSchema.astro — Schema FAQPage
+// Usage: <FAQSchema faqs={[{question:'...', answer:'...'}]} lang="fr" />
+
+import { createFAQ } from '../../lib/schema';
+
+interface Props {
+  faqs: Array<{ question: string; answer: string }>;
+  lang: 'fr' | 'en' | 'es' | 'pt' | 'de' | 'it' | 'nl' | 'pl' | 'ar' | 'ru' | 'zh' | 'hi';
+}
+
+const { faqs, lang } = Astro.props;
+
+const faqSchema = createFAQ(faqs, lang);
+const jsonLd = JSON.stringify(faqSchema, null, 2);
+---
+
+<script type="application/ld+json" set:html={jsonLd}></script>

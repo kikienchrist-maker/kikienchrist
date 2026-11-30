@@ -232,6 +232,40 @@
     gap: var(--space-sm);
   }
 
+  /* Mobile Header : ultra-compact MAXIMUM */
+  @media (max-width: 640px) {
+    .bq-header-inner {
+      min-height: 36px;
+      gap: 4px;
+      padding: 0 4px 0 0; /* padding gauche = 0 pour décaler logo à gauche */
+    }
+    .bq-logo {
+      margin-left: -12px; /* décaler logo + texte encore plus à gauche (hors écran si besoin) */
+    }
+    .bq-logo-text { 
+      font-size: 10px; 
+      line-height: 1; 
+      font-family: 'Georgia', 'Times New Roman', serif; 
+      font-weight: 400; 
+      letter-spacing: -0.02em;
+      font-style: italic;
+      text-transform: lowercase;
+    }
+    .bq-logo-icon { width: 16px; height: 16px; }
+    .bq-nav-list { gap: 0; }
+    .bq-nav-link {
+      font-size: 8px;
+      padding: 0 3px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      white-space: nowrap;
+      line-height: 1.2;
+    }
+    .bq-header-actions { gap: 1px; }
+    .bq-lang-switcher { padding: 0 1px; }
+    .bq-lang-switcher select { font-size: 8px; padding: 0 12px 0 3px; min-width: 48px; height: 20px; }
+  }
+
   /* Main / Footer */
   .bq-main {
     min-height: calc(100vh - 200px);
@@ -247,6 +281,26 @@
     grid-template-columns: 2fr repeat(3, 1fr);
     gap: var(--space-2xl);
     padding: var(--space-3xl) 0 var(--space-xl);
+  }
+
+  /* Mobile footer : stack vertical, texte plus petit, gaps réduits */
+  @media (max-width: 640px) {
+    .bq-footer-grid {
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+      padding: var(--space-xl) 0 var(--space-lg);
+      text-align: center;
+    }
+    .bq-footer-brand { max-width: none; }
+    .bq-footer-logo { justify-content: center; }
+    .bq-footer-nav { align-items: center; }
+    .bq-footer-title { font-size: var(--text-xs); margin-bottom: var(--space-xs); }
+    .bq-footer-link { font-size: var(--text-xs); padding: 2px 0; }
+    .bq-footer-tagline { font-size: var(--text-xs); }
+    .bq-social-links { justify-content: center; }
+    .bq-social-link svg { width: 18px; height: 18px; }
+    .bq-footer-bottom { flex-direction: column; text-align: center; gap: var(--space-xs); }
+    .bq-copyright { font-size: 10px; }
   }
   .bq-footer-brand {
     max-width: 280px;

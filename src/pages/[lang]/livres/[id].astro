@@ -1,0 +1,233 @@
+---
+// [lang]/livres/[id].astro — Page livre individuelle avec schémas Book + Product (Rich Results Google)
+import MainLayout from '../../../layouts/MainLayout.astro';
+import BookCard from '../../../components/BookCard.astro';
+import translations from '../../../data/translations.json';
+import { SUPPORTED_LANGS, DEFAULT_LANG } from '../../../utils/i18n.ts';
+import { BOOKS_DATA } from '../../../data/books.ts';
+
+export async function getStaticPaths() {
+  const paths = [];
+  for (const lang of SUPPORTED_LANGS) {
+    for (const bookId of Object.keys(BOOKS_DATA)) {
+      paths.push({ params: { lang, id: bookId }, props: { locale: lang } });
+    }
+  }
+  return paths;
+}
+
+const { lang, id } = Astro.params;
+const locale = SUPPORTED_LANGS.includes(lang) ? lang : DEFAULT_LANG;
+const t = translations[locale] || translations.fr;
+
+const book = BOOKS_DATA[id as keyof typeof BOOKS_DATA];
+if (!book) {
+  return Astro.redirect(`/${locale}/`);
+}
+
+const canonicalURL = `https://kikienchrist.vercel.app/${locale}/livres/${id}/`;
+
+// FAQ spécifiques au livre
+const faqItems = [
+  { question: `Quel est le format de "${book.name}" ?`, answer: `Disponible en papier (broché), ebook (PDF/EPUB) et audio (MP3/streaming).` },
+  { question: "Combien de pages ?", answer: `${book.numberOfPages} pages pour la version papier.` },
+  { question: "Y a-t-il une garantie ?", answer: "Oui, garantie satisfait ou remboursé 30 jours sur tous les formats." },
+  { question: "Où acheter ?", answer: "Papier sur Lulu, Ebook sur Payhip, Audio sur Google Play. Liens directs sur cette page." },
+];
+
+// Données traduites pour cette langue (fallback FR)
+const bookData = t.bookData?.[id] || {};
+
+const heroEyebrow = `Livre ${book.position} — ${t.books?.seriesPrefix || 'Livre'} ${book.position}`;
+const heroTitle = bookData.name || book.name;
+const heroSubtitle = bookData.hook || book.hook || book.description;
+
+const bandeauPaper = t.bandeau?.paper || "Papier — Lulu";
+const bandeauEbook = t.bandeau?.ebook || "Ebook — Payhip";
+const bandeauAudio = t.bandeau?.audio || "Audio — Google Play";
+
+const languagesLabel = t.books?.languagesLabel || 'Langues disponibles';
+const languages = t.books?.languages || [
+  { code: 'fr', name: 'Français', fmt: '' },
+  { code: 'en', name: 'English', fmt: '' },
+  { code: 'es', name: 'Español', fmt: '' },
+  { code: 'pt', name: 'Português', fmt: '' },
+  { code: 'it', name: 'Italiano', fmt: '' },
+  { code: 'de', name: 'Deutsch', fmt: '' },
+  { code: 'nl', name: 'Nederlands', fmt: '' },
+  { code: 'pl', name: 'Polski', fmt: '' },
+  { code: 'ar', name: 'العربية', fmt: '' },
+  { code: 'ru', name: 'Русский', fmt: '' },
+  { code: 'zh', name: '中文', fmt: '' },
+  { code: 'hi', name: 'हिन्दी', fmt: '' },
+];
+
+const metaSuffix = t.books?.metaSuffix || 'pages';
+---
+
+<MainLayout
+  title={heroTitle}
+  description={book.description}
+  canonicalURL={canonicalURL}
+  ogImage={`https://kikienchrist.vercel.app${book.image}`}
+  lang={locale}
+  currentPath={`/livres/${id}/`}
+  pageType="book"
+  bookData={book}
+  faqData={faqItems}
+>
+  <section class="bq-book-page">
+    <header class="bq-book-header">
+      <span class="bq-book-eyebrow">{heroEyebrow}</span>
+      <h1 class="bq-book-title">{heroTitle}</h1>
+      <p class="bq-book-subtitle">{heroSubtitle}</p>
+    </header>
+
+    <div class="bq-book-content">
+      <article class="bq-book-main">
+        <div class="bq-book-cover">
+          <img
+            src={book.image}
+            alt={`Couverture : ${heroTitle}`}
+            class="bq-book-cover-img"
+            loading="eager"
+            width={undefined}
+            height={undefined}
+          />
+        </div>
+
+        <div class="bq-book-formats-section">
+          <h2 class="bq-section-title">{t.books?.formatsTitle || 'Formats disponibles'}</h2>
+          <BookCard
+            book={book}
+            seriesPrefix={t.books?.seriesPrefix || 'Livre'}
+            hook={book.hook}
+            benefits={book.benefits}
+            metaSuffix={metaSuffix}
+            languagesLabel={languagesLabel}
+            languages={languages}
+            currentPageLang={locale}
+          />
+        </div>
+
+        <div class="bq-book-description">
+          <h2 class="bq-section-title">{t.books?.descriptionTitle || 'Description'}</h2>
+          <div class="bq-book-desc-text" set:html={book.description} />
+        </div>
+
+        <details class="bq-book-details">
+          <summary class="bq-details-summary">{t.books?.detailsTitle || 'Détails du livre'}</summary>
+          <dl class="bq-details-list">
+            <dt>Auteur</dt>
+            <dd>Kiki en Christ</dd>
+            <dt>ISBN-13</dt>
+            <dd>{book.isbn}</dd>
+            <dt>Pages</dt>
+            <dd>{book.numberOfPages} {metaSuffix}</dd>
+            <dt>Langue</dt>
+            <dd>{book.inLanguage.toUpperCase()}</dd>
+            <dt>Date de publication</dt>
+            <dd>{book.datePublished}</dd>
+            <dt>Format</dt>
+            <dd>{book.bookFormat}</dd>
+            <dt>Genre</dt>
+            <dd>{book.genre}</dd>
+            <dt>Mots-clés</dt>
+            <dd>{book.keywords}</dd>
+          </dl>
+        </details>
+      </article>
+
+      <aside class="bq-book-sidebar">
+        <div class="bq-sidebar-card">
+          <h3 class="bq-sidebar-title">{t.books?.benefitsTitle || 'Pourquoi ce livre ?'}</h3>
+          <ul class="bq-benefits">
+            {book.benefits.map(b => <li class="bq-benefit"><svg class="bq-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>{b}</li>)}
+          </ul>
+        </div>
+
+        <div class="bq-sidebar-card">
+          <h3 class="bq-sidebar-title">{t.books?.formatsTitle || 'Formats & Prix'}</h3>
+          <ul class="bq-sidebar-formats">
+            {book.offers.map(o => (
+              <li class="bq-sidebar-format">
+                <span class="bq-sidebar-format-seller">{o.seller.name}</span>
+                <span class="bq-sidebar-format-price">{o.price} {o.priceCurrency}</span>
+                <a href={o.url} target="_blank" rel="noopener noreferrer" class="bq-sidebar-format-link">{t.books?.buyButton || 'Acheter'}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <section class="bq-faq-section" aria-labelledby="faq-title">
+      <h2 id="faq-title" class="bq-section-title">{t.faq?.title || 'Questions fréquentes'}</h2>
+      <div class="bq-faq-grid">
+        {faqItems.map((faq, i) => (
+          <details class="bq-faq-item" open={i === 0}>
+            <summary class="bq-faq-question">{faq.question}</summary>
+            <div class="bq-faq-answer">{faq.answer}</div>
+          </details>
+        ))}
+      </div>
+    </section>
+  </section>
+</MainLayout>
+
+<style is:global>
+  .bq-book-page { padding: var(--space-3xl) 0; }
+  .bq-book-header { text-align: center; margin-bottom: var(--space-3xl); }
+  .bq-book-eyebrow { display: inline-block; font: 600 var(--text-sm) system-ui, sans-serif; color: var(--gold); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-sm); }
+  .bq-book-title { font: 700 var(--text-4xl) Georgia, serif; color: var(--ink); margin: var(--space-md) 0; line-height: 1.2; max-width: 800px; margin-left: auto; margin-right: auto; }
+  .bq-book-subtitle { font: 400 var(--text-lg) Georgia, serif; color: var(--muted); max-width: 700px; margin: 0 auto; }
+
+  .bq-book-content { display: grid; grid-template-columns: 1fr 320px; gap: var(--space-3xl); align-items: start; max-width: 1200px; margin: 0 auto; }
+  .bq-book-cover { text-align: center; margin-bottom: var(--space-2xl); }
+  .bq-book-cover-img { max-width: 300px; width: 100%; height: auto; aspect-ratio: 2/3; object-fit: cover; border-radius: var(--radius-xl); box-shadow: var(--shadow-xl); }
+
+  .bq-book-formats-section { margin-bottom: var(--space-2xl); }
+
+  .bq-book-description { margin-bottom: var(--space-2xl); }
+  .bq-book-desc-text { font: 400 var(--text-base) Georgia, serif; color: var(--ink); line-height: 1.8; }
+  .bq-book-desc-text p { margin-bottom: var(--space-md); }
+
+  .bq-book-details { margin-top: var(--space-xl); border-top: 1px solid var(--line); padding-top: var(--space-xl); }
+  .bq-details-summary { cursor: pointer; font: 600 var(--text-lg) system-ui, sans-serif; color: var(--ink); list-style: none; }
+  .bq-details-summary::-webkit-details-marker { display: none; }
+  .bq-details-summary::before { content: '+'; margin-right: var(--space-sm); font-weight: 700; color: var(--gold); }
+  .bq-book-details[open] .bq-details-summary::before { content: '−'; }
+  .bq-details-list { display: grid; grid-template-columns: 160px 1fr; gap: var(--space-sm) var(--space-md); margin-top: var(--space-md); }
+  .bq-details-list dt { font: 500 var(--text-sm) system-ui, sans-serif; color: var(--muted); }
+  .bq-details-list dd { font: 400 var(--text-sm) Georgia, serif; color: var(--ink); margin: 0; }
+
+  .bq-book-sidebar { display: flex; flex-direction: column; gap: var(--space-lg); }
+  .bq-sidebar-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-xl); padding: var(--space-lg); }
+  .bq-sidebar-title { font: 600 var(--text-lg) Georgia, serif; color: var(--ink); margin-bottom: var(--space-md); padding-bottom: var(--space-sm); border-bottom: 2px solid var(--gold); display: inline-block; }
+  .bq-sidebar-formats { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: var(--space-md); }
+  .bq-sidebar-format { display: flex; flex-direction: column; gap: var(--space-xs); }
+  .bq-sidebar-format-seller { font: 600 var(--text-sm) system-ui, sans-serif; color: var(--gold); text-transform: uppercase; letter-spacing: 0.05em; }
+  .bq-sidebar-format-price { font: 700 var(--text-xl) Georgia, serif; color: var(--ink); }
+  .bq-sidebar-format-link { align-self: flex-start; margin-top: var(--space-xs); font: 600 var(--text-sm) system-ui, sans-serif; color: var(--gold); text-decoration: none; }
+  .bq-sidebar-format-link:hover { text-decoration: underline; }
+
+  .bq-faq-section { margin-top: var(--space-3xl); max-width: 800px; margin-left: auto; margin-right: auto; }
+  .bq-faq-grid { display: grid; gap: var(--space-md); }
+  .bq-faq-item { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-lg); overflow: hidden; }
+  .bq-faq-question { cursor: pointer; padding: var(--space-md) var(--space-lg); font: 600 var(--text-base) system-ui, sans-serif; color: var(--ink); list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  .bq-faq-question::-webkit-details-marker { display: none; }
+  .bq-faq-question::after { content: '+'; font-weight: 700; color: var(--gold); transition: transform var(--transition-fast); }
+  .bq-faq-item[open] .bq-faq-question::after { transform: rotate(45deg); }
+  .bq-faq-answer { padding: 0 var(--space-lg) var(--space-md); font: 400 var(--text-base) Georgia, serif; color: var(--muted); line-height: 1.7; }
+
+  @media (max-width: 960px) {
+    .bq-book-content { grid-template-columns: 1fr; }
+    .bq-book-sidebar { flex-direction: row; flex-wrap: wrap; }
+    .bq-sidebar-card { flex: 1 1 300px; }
+  }
+  @media (max-width: 640px) {
+    .bq-book-sidebar { flex-direction: column; }
+    .bq-book-cover-img { max-width: 240px; }
+    .bq-details-list { grid-template-columns: 1fr; }
+  }
+</style>

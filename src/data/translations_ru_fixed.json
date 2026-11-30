@@ -1,0 +1,499 @@
+{
+  "lang": "ru",
+  "dir": "ltr",
+  "name": "Русский",
+  "meta": {
+    "title": "Христианские книги для укрепления вашей веры — Kiki en Christ",
+    "description": "Четыре книги для тех, кто ищет Бога за пределами догм. Бумажная книга, электронная и аудио, на русском и до 9 языках. Доставка за 3-5 дней.",
+    "ogTitle": "Христианские книги для укрепления вашей веры — Kiki en Christ",
+    "ogDescription": "Четыре книги для тех, кто ищет Бога за пределами догм. Бумажная книга, электронная и аудио, на русском и до 9 языках. Доставка за 3-5 дней."
+  },
+  "hero": {
+    "eyebrow": "Новинка",
+    "title": "Книги для тех, кто ищет Бога за пределами догм",
+    "subtitle": "Четыре независимые книги. Бумажная, электронная и аудио. Доступны на 9 языках.",
+    "ctaText": "Открыть книги",
+    "ctaHref": "#книги",
+    "secondaryCtaText": "Получить бесплатное руководство",
+    "secondaryCtaHref": "#подписка"
+  },
+  "bandeau": {
+    "paper": "Бумажная книга",
+    "ebook": "Электронная книга",
+    "audio": "Аудио"
+  },
+  "books": {
+    "title": "Наши книги",
+    "subtitle": "Книги для питания веры и углубления отношений с Богом",
+    "badge": "Бестселлер",
+    "pages": "Стр.",
+    "isbn": "ISBN",
+    "published": "Опубликовано",
+    "benefitsLabel": "Ключевые моменты",
+    "ebookBtn": "Электронная книга (PDF/EPUB)",
+    "paperBtn": "Бумажная книга",
+    "instant": "Мгновенная загрузка",
+    "delivery": "Доставка 5-10 дней",
+    "guarantee": "Гарантия 14 дней",
+    "whyTitle": "Почему выбирают наши книги?",
+    "why1Title": "Библейское основание",
+    "why1Text": "Каждая книга глубоко укоренена в Писании, для твердой и доступной теологии.",
+    "why2Title": "Практическая жизнь",
+    "why2Text": "Учения, применимые в повседневной жизни, для преобразования вашего пути с Христом.",
+    "why3Title": "Сообщество",
+    "why3Text": "Присоединяйтесь к тысячам читателей, которые вместе растут в вере.",
+    "faqTitle": "Частые вопросы о наших книгах",
+    "testimonialsTitle": "Что говорят наши читатели",
+    "seriesPrefix": "Книга",
+    "benefits": [
+      "Личная вера, без посредников",
+      "Доступна для всех, где бы вы ни были",
+      "Гарантия возврата 14 дней"
+    ]
+  },
+  "newsletter": {
+    "title": "Получите « 7 молитв » бесплатно",
+    "description": "Руководство в PDF для начала молитвы, особенно когда вы не знаете, с чего начать.",
+    "placeholder": "Ваш email",
+    "buttonText": "Хочу руководство",
+    "tinyText": "Нет спама. Отписка в 1 клик. Ваши данные остаются приватными."
+  },
+  "faq": {
+    "title": "Частые вопросы",
+    "items": [
+      {
+        "question": "Связаны ли эти книги с конкретным исповеданием?",
+        "answer": "Нет. Они адресованы каждому, кто ищет Бога за пределами конфессиональных ярлыков."
+      },
+      {
+        "question": "Можно ли читать их в любом порядке?",
+        "answer": "Да. Каждое произведение автономно. Начните с того, что откликается вашему текущему вопросу."
+      },
+      {
+        "question": "Существуют ли они в бумажном формате?",
+        "answer": "Да, в Lulu. Электронные в Payhip. Аудио в Google Play. Ссылки в каждом описании."
+      },
+      {
+        "question": "Верны ли переводы?",
+        "answer": "Каждая версия проверяется носителем языка. Богословский смысл сохраняется."
+      }
+    ]
+  },
+  "cta": {
+    "text": "Готовы начать свой путь? Выберите книгу, которая откликается — первый шаг меняет всё.",
+    "buttonText": "Посмотреть 4 книги",
+    "buttonHref": "#книги"
+  },
+  "footer": {
+    "nav": {
+      "home": "Главная",
+      "books": "Книги",
+      "partners": "Партнёры",
+      "contact": "Контакты"
+    },
+    "social": [
+      "Instagram",
+      "Pinterest"
+    ],
+    "availability": "Книги доступны в бумажном, электронном и аудио формате.",
+    "copyright": "Kiki en Christ. Все права защищены.",
+    "tagline": "Молитесь, медитируйте, растите в вере",
+    "navigation": "Навигация",
+    "siteLinks": "Сайт",
+    "legal": "Юридическая информация",
+    "mentionsLegales": "Юридическая информация",
+    "privacy": "Конфиденциальность",
+    "cookies": "Cookies",
+    "cgv": "Условия продажи",
+    "accessibility": "Доступность",
+    "followUs": "Подпишитесь на нас",
+    "allRights": "Все права защищены."
+  },
+  "bookData": {
+    "visage": {
+      "name": "Лик Бога: поиск духовности и трансцендентности",
+      "description": "Книга для тех, кто ищет Бога за пределами догм.",
+      "coverImage": "/images/covers/1-ru.jpg",
+      "numberOfPages": 331,
+      "isbn": "9791035977887",
+      "offers": [
+        {
+          "price": "12.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/лик-бога-поиск-духовности-и-трансцендентности/paperback/product-xyz123.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz123",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Лик_Бога?id=xyz123",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Французский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "en",
+          "name": "Английский",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Испанский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "pt",
+          "name": "Португальский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "de",
+          "name": "Немецкий",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "5 языков доступно",
+      "hook": "Книга для тех, кто ищет Бога за пределами догм.",
+      "benefits": [
+        "Личная вера, без посредников",
+        "Доступна для всех, где бы вы ни были",
+        "Гарантия возврата 14 дней"
+      ],
+      "metaSuffix": "Стр."
+    },
+    "trinite": {
+      "name": "Тайны Троицы наконец раскрыты: беспримиренная критика",
+      "description": "Книга для тех, кто ищет Бога за пределами догм.",
+      "coverImage": "/images/covers/2-ru.jpg",
+      "numberOfPages": 146,
+      "isbn": "9781447566359",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/тайны-троицы-наконец-раскрыты-беспримиренная-критика/paperback/product-xyz456.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz456",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Тайны_Троицы?id=xyz456",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Французский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "en",
+          "name": "Английский",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Испанский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "pt",
+          "name": "Португальский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "de",
+          "name": "Немецкий",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "it",
+          "name": "Итальянский",
+          "fmt": "Бумажная · Электронная"
+        },
+        {
+          "code": "ru",
+          "name": "Русский",
+          "fmt": "Бумага · Электронная"
+        },
+        {
+          "code": "zh",
+          "name": "Китайский",
+          "fmt": "纸书 · 电子书"
+        },
+        {
+          "code": "hi",
+          "name": "Хинди",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "9 языков доступно",
+      "hook": "Книга для тех, кто ищет Бога за пределами догм.",
+      "benefits": [
+        "Личная вера, без посредников",
+        "Доступна для всех, где бы вы ни были",
+        "Гарантия возврата 14 дней"
+      ],
+      "metaSuffix": "Стр."
+    },
+    "combat": {
+      "name": "Последняя битва: сохранить веру",
+      "description": "Книга для тех, кто ищет Бога за пределами догм.",
+      "coverImage": "/images/covers/4-ru.jpg",
+      "numberOfPages": 85,
+      "isbn": "9781445771212",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/последняя-битва-сохранить-веру/paperback/product-xyz789.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz789",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Последняя_битва?id=xyz789",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Французский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "en",
+          "name": "Английский",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Испанский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "pt",
+          "name": "Португальский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        },
+        {
+          "code": "de",
+          "name": "Немецкий",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "hi",
+          "name": "Хинди",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "6 языков доступно",
+      "hook": "Книга для тех, кто ищет Бога за пределами догм.",
+      "benefits": [
+        "Личная вера, без посредников",
+        "Доступна для всех, где бы вы ни были",
+        "Гарантия возврата 14 дней"
+      ],
+      "metaSuffix": "Стр."
+    },
+    "salut": {
+      "name": "Тайна Спасения",
+      "description": "Книга для тех, кто ищет Бога за пределами догм.",
+      "coverImage": "/images/covers/3-fr.jpg",
+      "numberOfPages": 214,
+      "isbn": "9781326838447",
+      "offers": [
+        {
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/тайна-спасения/paperback/product-xyz999.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz999",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Тайна_Спасения?id=xyz999",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Французский",
+          "fmt": "Бумажная · Электронная · Аудио"
+        }
+      ],
+      "languagesLabel": "1 язык доступен",
+      "hook": "Книга для тех, кто ищет Бога за пределами догм.",
+      "benefits": [
+        "Личная вера, без посредников",
+        "Доступна для всех, где бы вы ни были",
+        "Гарантия возврата 14 дней"
+      ],
+      "metaSuffix": "Стр."
+    }
+  },
+  "common": {
+    "home": "Главная",
+    "books": "Книги",
+    "blog": "Блог",
+    "newsletter": "Подписка",
+    "faq": "Частые вопросы",
+    "contact": "Контакты",
+    "breadcrumb": "Хлебные крошки",
+    "close": "Закрыть",
+    "loading": "Загрузка...",
+    "error": "Ошибка",
+    "retry": "Повторить",
+    "search": "Поиск",
+    "language": "Язык",
+    "theme": "Тема",
+    "darkMode": "Тёмная тема",
+    "lightMode": "Светлая тема"
+  },
+  "seo": {
+    "defaultDescription": "Откройте Kiki en Christ - христианские книги, блог молитв, духовные ресурсы. Мировая доставка."
+  },
+  "partners": {
+    "title": "Станьте партнёром",
+    "subtitle": "Зарабатывайте 30% комиссии, делясь качественными христианскими ресурсами",
+    "benefitsTitle": "Почему стать партнёром?",
+    "benefit1Title": "30% Комиссия",
+    "benefit1Desc": "На каждую продажу через вашу уникальную ссылку, пожизненно.",
+    "benefit2Title": "Панель в реальном времени",
+    "benefit2Desc": "Отслеживайте клики, конверсии и доходы вживую.",
+    "benefit3Title": "Полный маркетинговый набор",
+    "benefit3Desc": "Баннеры, email, визуалы для соцсетей, лендинги.",
+    "benefit4Title": "Обучение и поддержка",
+    "benefit4Desc": "Руководство для старта, лучшие практики, выделенная поддержка.",
+    "benefit5Title": "Ежемесячные выплаты",
+    "benefit5Desc": "Автоматические выплаты от 50€, PayPal или перевод.",
+    "benefit6Title": "Международный",
+    "benefit6Desc": "Программа открыта в 50+ странах, мультивалютная.",
+    "signupTitle": "Зарегистрироваться бесплатно",
+    "emailLabel": "Email",
+    "nameLabel": "Полное имя",
+    "websiteLabel": "Сайт / Соцсети",
+    "countryLabel": "Страна",
+    "countryFR": "Франция",
+    "countryBE": "Бельгия",
+    "countryCH": "Швейцария",
+    "countryCA": "Канада",
+    "countryUS": "США",
+    "countryOther": "Другая",
+    "termsText": "Я принимаю <a href=\"/conditions-generales-affiliation/\" target=\"_blank\">условия программы</a> и <a href=\"/politique-confidentialite/\" target=\"_blank\">политику конфиденциальности</a>.",
+    "submitBtn": "Стать партнёром бесплатно",
+    "noSpam": "Без обязательств • Мгновенная отмена • Нет спама",
+    "kitTitle": "Ваш готовый маркетинговый набор",
+    "kit1Title": "Рекламные баннеры",
+    "kit1Desc": "7 форматов (300x250, 728x90, 320x100, 1080x1080, 1080x1920, 1200x628, 1920x1080)",
+    "kit2Title": "Email шаблоны",
+    "kit2Desc": "5 готовых последовательностей: приветствие, обучение, промо, отслеживание, свидетельство.",
+    "kit3Title": "Визуалы для соцсетей",
+    "kit3Desc": "Instagram посты, Stories, Facebook, LinkedIn, Twitter/X, Pinterest.",
+    "kit4Title": "Лендинги",
+    "kit4Desc": "Оптимизированные для конверсии страницы захвата, адаптируемые с вашей ссылкой.",
+    "kitDownload": "Скачать",
+    "faqTitle": "FAQ Партнёры",
+    "testimonialsTitle": "Говорят об этом лучше"
+  },
+  "contact": {
+    "title": "Контакты",
+    "subtitle": "Мы рады услышать вас. Гарантированный ответ в течение 48 ч.",
+    "nameLabel": "Имя",
+    "emailLabel": "Email",
+    "subjectLabel": "Тема",
+    "subjectQuestion": "Общий вопрос",
+    "subjectTestimony": "Свидетельство",
+    "subjectPartnership": "Партнёрство / Афилиация",
+    "subjectSupport": "Техническая поддержка",
+    "subjectPress": "Пресса / Медиа",
+    "subjectOther": "Другое",
+    "messageLabel": "Сообщение",
+    "messagePlaceholder": "Ваше сообщение...",
+    "submitBtn": "Отправить сообщение",
+    "privacyNote": "Ваши данные никогда не продаются. <a href=\"/politique-confidentialite/\">Политика конфиденциальности</a>.",
+    "infoTitle": "Другие способы связи",
+    "emailTitle": "Email",
+    "emailNote": "Ответ в течение 48 рабочих часов",
+    "addressTitle": "Почтовый адрес",
+    "addressNote": "Для корреспонденции и возвратов",
+    "phoneTitle": "Телефон",
+    "phoneNote": "Пн-Пт 9-17 (парижское время)",
+    "socialTitle": "Подпишитесь на нас",
+    "faqTitle": "Частые вопросы контакты"
+  },
+  "nav": {
+    "home": "Главная",
+    "books": "Книги",
+    "partners": "Партнёры",
+    "contact": "Контакты"
+  }
+}

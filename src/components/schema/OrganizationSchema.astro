@@ -1,0 +1,17 @@
+---
+// src/components/schema/OrganizationSchema.astro — Schema Organization
+// Usage: <OrganizationSchema lang="fr" />
+
+import { createOrganization } from '../../lib/schema';
+
+interface Props {
+  lang: 'fr' | 'en' | 'es' | 'pt' | 'de' | 'it' | 'nl' | 'pl' | 'ar' | 'ru' | 'zh' | 'hi';
+}
+
+const { lang } = Astro.props;
+
+const orgSchema = createOrganization(lang);
+const jsonLd = JSON.stringify(orgSchema, null, 2);
+---
+
+<script type="application/ld+json" set:html={jsonLd}></script>

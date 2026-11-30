@@ -1,0 +1,18 @@
+---
+// src/components/schema/BreadcrumbSchema.astro — Schema BreadcrumbList
+// Usage: <BreadcrumbSchema items={[{name:'Accueil', url:'...'}]} lang="fr" />
+
+import { createBreadcrumb } from '../../lib/schema';
+
+interface Props {
+  items: Array<{ name: string; url: string }>;
+  lang: 'fr' | 'en' | 'es' | 'pt' | 'de' | 'it' | 'nl' | 'pl' | 'ar' | 'ru' | 'zh' | 'hi';
+}
+
+const { items, lang } = Astro.props;
+
+const breadcrumbSchema = createBreadcrumb(items, lang);
+const jsonLd = JSON.stringify(breadcrumbSchema, null, 2);
+---
+
+<script type="application/ld+json" set:html={jsonLd}></script>

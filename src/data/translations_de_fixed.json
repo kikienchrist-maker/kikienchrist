@@ -1,0 +1,499 @@
+{
+  "lang": "de",
+  "dir": "ltr",
+  "name": "Deutsch",
+  "meta": {
+    "title": "Christliche Bücher für deinen Glauben — Kiki en Christ",
+    "description": "Vier Bücher für alle, die Gott jenseits von Dogmen suchen. Taschenbuch, Ebook und Audio, auf Deutsch und in bis zu 9 Sprachen. Lieferung in 3-5 Tagen.",
+    "ogTitle": "Christliche Bücher für deinen Glauben — Kiki en Christ",
+    "ogDescription": "Vier Bücher für alle, die Gott jenseits von Dogmen suchen. Taschenbuch, Ebook und Audio, auf Deutsch und in bis zu 9 Sprachen. Lieferung in 3-5 Tagen."
+  },
+  "hero": {
+    "eyebrow": "Neuheit",
+    "title": "Bücher für alle, die Gott jenseits von Dogmen suchen",
+    "subtitle": "Vier unabhängige Bücher. Taschenbuch, Ebook und Audio. In 9 Sprachen verfügbar.",
+    "ctaText": "Bücher entdecken",
+    "ctaHref": "#buecher",
+    "secondaryCtaText": "Kostenlosen Leitfaden erhalten",
+    "secondaryCtaHref": "#newsletter"
+  },
+  "bandeau": {
+    "paper": "Taschenbuch",
+    "ebook": "Ebook",
+    "audio": "Audio"
+  },
+  "books": {
+    "title": "Unsere Bücher",
+    "subtitle": "Bücher, um deinen Glauben zu nähren und deine Beziehung zu Gott zu vertiefen",
+    "badge": "Bestseller",
+    "pages": "Seiten",
+    "isbn": "ISBN",
+    "published": "Erschienen am",
+    "benefitsLabel": "Kernpunkte",
+    "ebookBtn": "E-book (PDF/EPUB)",
+    "paperBtn": "Taschenbuch",
+    "instant": "Sofort-Download",
+    "delivery": "Lieferung 5-10 Tage",
+    "guarantee": "14 Tage Garantie",
+    "whyTitle": "Warum unsere Bücher wählen?",
+    "why1Title": "Biblische Fundierung",
+    "why1Text": "Jedes Buch ist tief in der Schrift verwurzelt, für eine solide und zugängliche Theologie.",
+    "why2Title": "Praxisnah",
+    "why2Text": "Lehren für den Alltag anwendbar, um deinen Weg mit Christus zu transformieren.",
+    "why3Title": "Gemeinschaft",
+    "why3Text": "Schließe dich Tausenden Lesern an, die gemeinsam im Glauben wachsen.",
+    "faqTitle": "Häufige Fragen zu unseren Büchern",
+    "testimonialsTitle": "Was unsere Leser sagen",
+    "seriesPrefix": "Buch",
+    "benefits": [
+      "Persönlicher Glaube, ohne Vermittler",
+      "Für jeden zugänglich, wo immer du bist",
+      "14 Tage Rückgabegarantie"
+    ]
+  },
+  "newsletter": {
+    "title": "Erhalte « 7 Gebete » kostenlos",
+    "description": "Ein PDF-Leitfaden für den Einstieg ins Gebet, besonders wenn du nicht weißt, wo du anfangen sollst.",
+    "placeholder": "Deine E-Mail",
+    "buttonText": "Ich will den Leitfaden",
+    "tinyText": "Kein Spam. Abmeldung mit 1 Klick. Deine Daten bleiben privat."
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": [
+      {
+        "question": "Sind diese Bücher an eine bestimmte Konfession gebunden?",
+        "answer": "Nein. Sie richten sich an alle, die Gott jenseits konfessioneller Labels suchen."
+      },
+      {
+        "question": "Können sie in beliebiger Reihenfolge gelesen werden?",
+        "answer": "Ja. Jedes Werk ist eigenständig. Beginne mit dem, das deine aktuelle Frage anspricht."
+      },
+      {
+        "question": "Gibt es sie als Taschenbuch?",
+        "answer": "Ja, bei Lulu. Ebooks bei Payhip. Audio bei Google Play. Die Links stehen in jeder Buchbeschreibung."
+      },
+      {
+        "question": "Sind die Übersetzungen getreu?",
+        "answer": "Jede Version wird von einem Muttersprachler geprüft. Der theologische Sinn bleibt erhalten."
+      }
+    ]
+  },
+  "cta": {
+    "text": "Bereit, deinen Weg zu beginnen? Wähle das Buch, das dich anspricht — der erste Schritt ändert alles.",
+    "buttonText": "Alle 4 Bücher ansehen",
+    "buttonHref": "#buecher"
+  },
+  "footer": {
+    "nav": {
+      "home": "Start",
+      "books": "Bücher",
+      "partners": "Partner",
+      "contact": "Kontakt"
+    },
+    "social": [
+      "Instagram",
+      "Pinterest"
+    ],
+    "availability": "Bücher erhältlich als Taschenbuch, Ebook und Audio.",
+    "copyright": "Kiki en Christ. Alle Rechte vorbehalten.",
+    "tagline": "Bete, meditiere, wachse im Glauben",
+    "navigation": "Navigation",
+    "siteLinks": "Die Seite",
+    "legal": "Impressum",
+    "mentionsLegales": "Impressum",
+    "privacy": "Datenschutz",
+    "cookies": "Cookies",
+    "cgv": "AGB",
+    "accessibility": "Barrierefreiheit",
+    "followUs": "Folge uns",
+    "allRights": "Alle Rechte vorbehalten."
+  },
+  "bookData": {
+    "visage": {
+      "name": "Das Antlitz Gottes: Die Suche nach Spiritualität und Transzendenz",
+      "description": "Ein Buch für alle, die Gott jenseits von Dogmen suchen.",
+      "coverImage": "/images/covers/1-de.jpg",
+      "numberOfPages": 331,
+      "isbn": "9791035977887",
+      "offers": [
+        {
+          "price": "12.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/das-antlitz-gottes-die-suche-nach-spiritualitaet-und-transzendenz/paperback/product-xyz123.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz123",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Das_Antlitz_Gottes?id=xyz123",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Französisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Englisch",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spanisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portugiesisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Deutsch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "5 Sprachen verfügbar",
+      "hook": "Ein Buch für alle, die Gott jenseits von Dogmen suchen.",
+      "benefits": [
+        "Persönlicher Glaube, ohne Vermittler",
+        "Für jeden zugänglich, wo immer du bist",
+        "14 Tage Rückgabegarantie"
+      ],
+      "metaSuffix": "Seiten"
+    },
+    "trinite": {
+      "name": "Die Geheimnisse der Dreifaltigkeit endlich enthüllt: Eine schonungslose Kritik",
+      "description": "Ein Buch für alle, die Gott jenseits von Dogmen suchen.",
+      "coverImage": "/images/covers/2-de.jpg",
+      "numberOfPages": 146,
+      "isbn": "9781447566359",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/die-geheimnisse-der-dreifaltigkeit-endlich-enthuellt-eine-schonungslose-kritik/paperback/product-xyz456.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz456",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Die_Geheimnisse_der_Dreifaltigkeit?id=xyz456",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Französisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Englisch",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spanisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portugiesisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Deutsch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "it",
+          "name": "Italienisch",
+          "fmt": "Taschenbuch · Ebook"
+        },
+        {
+          "code": "ru",
+          "name": "Russisch",
+          "fmt": "Бумага · Ebook"
+        },
+        {
+          "code": "zh",
+          "name": "Chinesisch",
+          "fmt": "纸书 · 电子书"
+        },
+        {
+          "code": "hi",
+          "name": "Hindi",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "9 Sprachen verfügbar",
+      "hook": "Ein Buch für alle, die Gott jenseits von Dogmen suchen.",
+      "benefits": [
+        "Persönlicher Glaube, ohne Vermittler",
+        "Für jeden zugänglich, wo immer du bist",
+        "14 Tage Rückgabegarantie"
+      ],
+      "metaSuffix": "Seiten"
+    },
+    "combat": {
+      "name": "Die letzte Schlacht: Den Glauben bewahren",
+      "description": "Ein Buch für alle, die Gott jenseits von Dogmen suchen.",
+      "coverImage": "/images/covers/4-de.jpg",
+      "numberOfPages": 85,
+      "isbn": "9781445771212",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/die-letzte-schlacht-den-glauben-bewahren/paperback/product-xyz789.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz789",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Die_letzte_Schlacht?id=xyz789",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Französisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Englisch",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spanisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portugiesisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Deutsch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "hi",
+          "name": "Hindi",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "6 Sprachen verfügbar",
+      "hook": "Ein Buch für alle, die Gott jenseits von Dogmen suchen.",
+      "benefits": [
+        "Persönlicher Glaube, ohne Vermittler",
+        "Für jeden zugänglich, wo immer du bist",
+        "14 Tage Rückgabegarantie"
+      ],
+      "metaSuffix": "Seiten"
+    },
+    "salut": {
+      "name": "Das Geheimnis der Erlösung",
+      "description": "Ein Buch für alle, die Gott jenseits von Dogmen suchen.",
+      "coverImage": "/images/covers/3-fr.jpg",
+      "numberOfPages": 214,
+      "isbn": "9781326838447",
+      "offers": [
+        {
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/das-geheimnis-der-erloesung/paperback/product-xyz999.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz999",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Das_Geheimnis_der_Erloesung?id=xyz999",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Französisch",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "1 Sprache verfügbar",
+      "hook": "Ein Buch für alle, die Gott jenseits von Dogmen suchen.",
+      "benefits": [
+        "Persönlicher Glaube, ohne Vermittler",
+        "Für jeden zugänglich, wo immer du bist",
+        "14 Tage Rückgabegarantie"
+      ],
+      "metaSuffix": "Seiten"
+    }
+  },
+  "common": {
+    "home": "Start",
+    "books": "Bücher",
+    "blog": "Blog",
+    "newsletter": "Newsletter",
+    "faq": "Häufige Fragen",
+    "contact": "Kontakt",
+    "breadcrumb": "Brotkrumen",
+    "close": "Schließen",
+    "loading": "Laden...",
+    "error": "Fehler",
+    "retry": "Wiederholen",
+    "search": "Suchen",
+    "language": "Sprache",
+    "theme": "Design",
+    "darkMode": "Dunkelmodus",
+    "lightMode": "Hellmodus"
+  },
+  "seo": {
+    "defaultDescription": "Entdecke Kiki en Christ - Christliche Bücher, Gebetsblog, spirituelle Ressourcen. Weltweiter Versand."
+  },
+  "partners": {
+    "title": "Partner werden",
+    "subtitle": "Verdiene 30% Provision, indem du qualitativ hochwertige christliche Ressourcen teilst",
+    "benefitsTitle": "Warum Partner werden?",
+    "benefit1Title": "30% Provision",
+    "benefit1Desc": "Bei jedem Verkauf über deinen einzigartigen Link, lebenslang.",
+    "benefit2Title": "Echtzeit-Dashboard",
+    "benefit2Desc": "Verfolge Klicks, Conversions und Umsätze live.",
+    "benefit3Title": "Komplettes Marketing-Kit",
+    "benefit3Desc": "Banner, E-Mails, Social-Visuals, Landingpages.",
+    "benefit4Title": "Training & Support",
+    "benefit4Desc": "Startguide, Best Practices, dedizierter Support.",
+    "benefit5Title": "Monatliche Auszahlungen",
+    "benefit5Desc": "Automatische Auszahlung ab 50€, PayPal oder Banküberweisung.",
+    "benefit6Title": "International",
+    "benefit6Desc": "Programm in 50+ Ländern offen, Multi-Währung.",
+    "signupTitle": "Kostenlos anmelden",
+    "emailLabel": "E-Mail",
+    "nameLabel": "Vollständiger Name",
+    "websiteLabel": "Website / Social Media",
+    "countryLabel": "Land",
+    "countryFR": "Frankreich",
+    "countryBE": "Belgien",
+    "countryCH": "Schweiz",
+    "countryCA": "Kanada",
+    "countryUS": "USA",
+    "countryOther": "Anderes",
+    "termsText": "Ich akzeptiere die <a href=\"/conditions-generales-affiliation/\" target=\"_blank\">Programmbedingungen</a> und die <a href=\"/politique-confidentialite/\" target=\"_blank\">Datenschutzerklärung</a>.",
+    "submitBtn": "Kostenlos Partner werden",
+    "noSpam": "Keine Verpflichtung • Sofortige Kündigung • Kein Spam",
+    "kitTitle": "Dein einsatzbereites Marketing-Kit",
+    "kit1Title": "Werbebanner",
+    "kit1Desc": "7 Formate (300x250, 728x90, 320x100, 1080x1080, 1080x1920, 1200x628, 1920x1080)",
+    "kit2Title": "E-Mail-Vorlagen",
+    "kit2Desc": "5 fertige Sequenzen: Willkommen, Bildung, Promo, Follow-up, Testimonial.",
+    "kit3Title": "Social Media Visuals",
+    "kit3Desc": "Instagram Posts, Stories, Facebook, LinkedIn, Twitter/X, Pinterest.",
+    "kit4Title": "Landingpages",
+    "kit4Desc": "Konversionsoptimierte Capture-Seiten, anpassbar mit deinem Link.",
+    "kitDownload": "Herunterladen",
+    "faqTitle": "Partner-FAQ",
+    "testimonialsTitle": "Sie sagen es besser"
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Wir freuen uns auf deine Nachricht. Garantierte Antwort innerhalb von 48h.",
+    "nameLabel": "Name",
+    "emailLabel": "E-Mail",
+    "subjectLabel": "Betreff",
+    "subjectQuestion": "Allgemeine Frage",
+    "subjectTestimony": "Zeugnis",
+    "subjectPartnership": "Partnerschaft / Affiliation",
+    "subjectSupport": "Technischer Support",
+    "subjectPress": "Presse / Medien",
+    "subjectOther": "Sonstiges",
+    "messageLabel": "Nachricht",
+    "messagePlaceholder": "Deine Nachricht...",
+    "submitBtn": "Nachricht senden",
+    "privacyNote": "Deine Daten werden nie verkauft. <a href=\"/politique-confidentialite/\">Datenschutzerklärung</a>.",
+    "infoTitle": "Andere Möglichkeiten, uns zu erreichen",
+    "emailTitle": "E-Mail",
+    "emailNote": "Antwort innerhalb von 48 Werktagsstunden",
+    "addressTitle": "Postadresse",
+    "addressNote": "Für Post und Rücksendungen",
+    "phoneTitle": "Telefon",
+    "phoneNote": "Mo-Fr 9-17 Uhr (Pariser Zeit)",
+    "socialTitle": "Folge uns",
+    "faqTitle": "Häufige Fragen Kontakt"
+  },
+  "nav": {
+    "home": "Start",
+    "books": "Bücher",
+    "partners": "Partner",
+    "contact": "Kontakt"
+  }
+}

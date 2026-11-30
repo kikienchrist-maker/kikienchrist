@@ -2,8 +2,9 @@
 import '../styles/lafoidieu-design.css';
 import type { AstroGlobal } from 'astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
-import NewsletterForm from '../components/NewsletterForm.astro';
 import CookieConsent from '../components/CookieConsent.astro';
+import SchemaOrg from '../components/schema/SchemaOrg.astro';
+import { SUPPORTED_LANGS } from '../utils/i18n.ts';
 
 // Import translations directly to avoid import issues
 import * as fs from 'fs';
@@ -19,9 +20,12 @@ interface MainLayoutProps {
   ogImage?: string;
   lang: string;
   currentPath?: string;
-  jsonLd?: object | object[];
   noIndex?: boolean;
-  children?: any;
+  pageType?: 'home' | 'book' | 'product' | 'legal' | 'contact' | 'partners' | 'search' | '404';
+  bookData?: object;
+  faqData?: Array<{ question: string; answer: string }>;
+  breadcrumbs?: Array<{ name: string; url: string }>;
+  [key: string]: any;
 }
 
 const {
@@ -31,8 +35,11 @@ const {
   ogImage,
   lang,
   currentPath = '/',
-  jsonLd,
   noIndex = false,
+  pageType = 'home',
+  bookData,
+  faqData,
+  breadcrumbs = [],
   ...rest
 } = Astro.props as MainLayoutProps;
 
@@ -41,123 +48,66 @@ const siteName = 'Kiki en Christ';
 const baseUrl = 'https://kikienchrist.vercel.app';
 
 // ─── AUTO TITLE ───
-const pageTitle = title 
+const pageTitle = title
   ? (title === siteName ? siteName : `${title} | ${siteName}`)
-  : (t.home?.title === siteName ? siteName : `${t.home?.title || siteName} | ${siteName}`);
+  : (t.meta?.title === siteName ? siteName : `${t.meta?.title || t.hero?.title || siteName} | ${siteName}`);
 
 // ─── AUTO DESCRIPTION ───
-const pageDescription = description 
-  ? description 
-  : (t.home?.description || 'Kiki en Christ - Livre de prière et méditation chrétienne');
+const pageDescription = description
+  ? description
+  : (t.meta?.description || t.hero?.description || 'Kiki en Christ - Livres de prière et méditation chrétienne');
 
 // ─── AUTO CANONICAL ───
-const pageCanonical = canonicalURL 
-  ? canonicalURL 
+const pageCanonical = canonicalURL
+  ? canonicalURL
   : `${baseUrl}${currentPath}`;
 
 // ─── AUTO OG IMAGE ───
-const pageOgImage = ogImage 
-  ? ogImage 
-  : `${baseUrl}/og/default.png`;
+const pageOgImage = ogImage
+  ? ogImage
+  : `${baseUrl}/og/default.jpg`;
 
-// ─── AUTO JSON-LD (WebSite + Organization + Breadcrumb) ───
-const baseSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: siteName,
-  url: baseUrl,
-  inLanguage: lang,
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: {
-      '@type': 'EntryPoint',
-      urlTemplate: `${baseUrl}/${lang}/search?q={search_term_string}`,
-    },
-    'query-input': 'required name=search_term_string',
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: siteName,
-    logo: {
-      '@type': 'ImageObject',
-      url: `${baseUrl}/logo.png`,
-    },
-    sameAs: [
-      'https://www.facebook.com/kikienchrist',
-      'https://www.instagram.com/kikienchrist',
-      'https://twitter.com/kikienchrist',
-      'https://www.youtube.com/@kikienchrist',
-    ],
-  },
+// ─── LANGUE LOCALE ───
+const localeMap: Record<string, string> = {
+  fr: 'fr_FR', en: 'en_US', es: 'es_ES', pt: 'pt_PT', de: 'de_DE',
+  it: 'it_IT', nl: 'nl_NL', pl: 'pl_PL', ar: 'ar_SA', ru: 'ru_RU',
+  zh: 'zh_CN', hi: 'hi_IN'
 };
 
-// Ensure currentPath is a string
-const safeCurrentPath = typeof currentPath === 'string' ? currentPath : '/';
-
-const breadcrumbSchema = {
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: t.nav?.home || 'Accueil', item: `${baseUrl}/${lang}/` },
-    ...(safeCurrentPath && safeCurrentPath !== '/' 
-      ? safeCurrentPath.split('/')
-          .filter((s): s is string => typeof s === 'string' && s.length > 0)
-          .map((seg, i) => {
-            const cleanSeg = String(seg).trim();
-            if (!cleanSeg || cleanSeg.length === 0) {
-              return undefined;
-            }
-            const firstChar = cleanSeg.charAt(0);
-            if (!firstChar || firstChar.length === 0) {
-              return undefined;
-            }
-            const name = firstChar.toUpperCase() + cleanSeg.slice(1).replace(/-/g, ' ');
-            if (!name || name.length === 0) {
-              return undefined;
-            }
-            return {
-              '@type': 'ListItem',
-              position: i + 2,
-              name: name,
-              item: `${baseUrl}/${lang}/${safeCurrentPath.split('/').slice(0, i+1).join('/')}/`,
-            };
-          }).filter((item): item is { '@type': 'ListItem'; position: number; name: string; item: string } => 
-            item !== undefined && 
-            item !== null && 
-            typeof item.name === 'string' && 
-            item.name.length > 0 && 
-            typeof item.item === 'string' && 
-            item.item.length > 0 && 
-            typeof item.position === 'number' && 
-            item.position > 0
-          )
-      : []),
-  ],
-};
-
-const finalSchema = jsonLd 
-  ? {
-      '@context': 'https://schema.org',
-      '@graph': [
-        baseSchema,
-        ...(Array.isArray(jsonLd) ? jsonLd : [jsonLd]),
-        breadcrumbSchema
-      ]
-    }
-  : {
-      '@context': 'https://schema.org',
-      '@graph': [
-        baseSchema,
-        breadcrumbSchema
-      ]
-    };
-
+// ─── HREFLANG ───
 const canonicalUrl = new URL(pageCanonical);
+const urlPath = canonicalUrl.pathname;
+const pathSegments = urlPath.split('/').filter(s => s.length > 0);
+const isLangSegment = SUPPORTED_LANGS.includes(pathSegments[0] || '');
+const pureSegments = isLangSegment ? pathSegments.slice(1) : pathSegments;
+const normalizedPurePath = pureSegments.length > 0 ? '/' + pureSegments.join('/') + '/' : '/';
+
 const alternateLangs = ['fr', 'en', 'es', 'pt', 'de', 'it', 'nl', 'pl', 'ar', 'ru', 'zh', 'hi']
   .reduce((acc, l) => {
-    acc[l] = `${baseUrl}/${l}${currentPath}`;
+    acc[l] = `${baseUrl}/${l}${normalizedPurePath}`;
     return acc;
   }, {} as Record<string, string>);
-alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
+alternateLangs['x-default'] = `${baseUrl}/fr${normalizedPurePath}`;
+
+// ─── BREADCRUMBS AUTO (si non fournis) ───
+const autoBreadcrumbs = breadcrumbs.length > 0 ? breadcrumbs : (() => {
+  const items: Array<{ name: string; url: string }> = [
+    { name: t.nav?.home || 'Accueil', url: `${baseUrl}/${lang}/` },
+  ];
+  if (pureSegments.length > 0) {
+    pureSegments.forEach((seg, i) => {
+      const cleanSeg = String(seg).trim();
+      if (!cleanSeg) return;
+      const name = cleanSeg.charAt(0).toUpperCase() + cleanSeg.slice(1).replace(/-/g, ' ');
+      if (!name) return;
+      items.push({
+        name,
+        url: `${baseUrl}/${lang}/${pureSegments.slice(0, i + 1).join('/')}/`,
+      });
+    });
+  }
+  return items;
+})();
 ---
 
 <!DOCTYPE html>
@@ -166,18 +116,19 @@ alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="generator" content={Astro.generator} />
-  
+  <meta name="google-site-verification" content="a2ZOud8FZgqaJy4LQ-BBN0qiQWFL7HKIUe0IQ5W0vJQ" />
+
   {/* ─── TITLE & META ─── */}
   <title>{pageTitle}</title>
   <meta name="description" content={pageDescription} />
   <link rel="canonical" href={pageCanonical} />
   {noIndex && <meta name="robots" content="noindex, nofollow" />}
-  
+
   {/* ─── HREFLANG ─── */}
   {Object.entries(alternateLangs).map(([hreflang, href]) => (
     <link rel="alternate" hreflang={hreflang} href={href} />
   ))}
-  
+
   {/* ─── OPEN GRAPH ─── */}
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content={siteName} />
@@ -185,34 +136,72 @@ alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
   <meta property="og:description" content={pageDescription} />
   <meta property="og:url" content={pageCanonical} />
   <meta property="og:image" content={pageOgImage} />
-  <meta property="og:locale" content={lang === 'fr' ? 'fr_FR' : lang === 'en' ? 'en_US' : lang === 'es' ? 'es_ES' : lang === 'pt' ? 'pt_PT' : lang === 'de' ? 'de_DE' : lang === 'it' ? 'it_IT' : lang === 'nl' ? 'nl_NL' : lang === 'pl' ? 'pl_PL' : lang === 'ar' ? 'ar_SA' : lang === 'ru' ? 'ru_RU' : lang === 'zh' ? 'zh_CN' : 'hi_IN'} />
-  
+  <meta property="og:locale" content={localeMap[lang] || 'fr_FR'} />
+
   {/* ─── TWITTER CARD ─── */}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:site" content="@kikienchrist" />
   <meta name="twitter:title" content={pageTitle} />
   <meta name="twitter:description" content={pageDescription} />
   <meta name="twitter:image" content={pageOgImage} />
-  
-  {/* ─── JSON-LD SCHEMA.ORG ─── */}
-  <script type="application/ld+json" set:html={JSON.stringify(finalSchema)} />
-  
+
+  {/* ─── SCHEMA.ORG via composant unifié ─── */}
+  <SchemaOrg
+    pageType={pageType}
+    lang={lang as any}
+    canonicalUrl={pageCanonical}
+    title={pageTitle}
+    description={pageDescription}
+    ogImage={pageOgImage}
+    breadcrumbs={autoBreadcrumbs}
+    faq={faqData}
+    bookData={bookData}
+  />
+
+  {/* ─── PRECONNECT / DNS-PREFETCH (tiers critiques) ─── */}
+  <link rel="preconnect" href="https://www.lulu.com" crossorigin />
+  <link rel="preconnect" href="https://payhip.com" crossorigin />
+  <link rel="preconnect" href="https://play.google.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="dns-prefetch" href="https://www.facebook.com" />
+  <link rel="dns-prefetch" href="https://www.instagram.com" />
+  <link rel="dns-prefetch" href="https://twitter.com" />
+  <link rel="dns-prefetch" href="https://www.youtube.com" />
+  <link rel="dns-prefetch" href="https://assets.lulu.com" />
+
+  {/* ─── PRELOAD HERO IMAGES (LCP) — seulement homepage ─── */}
+  {currentPath === '/' && (
+    <>
+      <link rel="preload" as="image" href="/images/books/visage-fr.jpg" type="image/jpeg" />
+      <link rel="preload" as="image" href="/images/books/trinite-fr.png" type="image/png" />
+      <link rel="preload" as="image" href="/images/books/combat-fr.jpg" type="image/jpeg" />
+      <link rel="preload" as="image" href="/images/books/salut-fr.jpg" type="image/jpeg" />
+      <link rel="preload" as="style" href="/styles/lafoidieu-design.css" />
+    </>
+  )}
+
+  {/* ─── PRELOAD BOOK PAGE IMAGE — pages livres ─── */}
+  {currentPath.startsWith('/livres/') && bookData && (
+    <link rel="preload" as="image" href={bookData.image} type={bookData.image.endsWith('.png') ? 'image/png' : 'image/jpeg'} />
+  )}
+
   {/* ─── STYLES ─── */}
   <link rel="stylesheet" href="/styles/lafoidieu-design.css" />
-  
+
   {/* ─── FAVICON ─── */}
-  <link rel="icon" type="image/png" href="/favicon.png" />
-  <link rel="apple-touch-icon" href="/favicon.png" />
-  <link rel="manifest" href="/manifest.webmanifest" />
-  
-  {/* ─── RSS ─── */}
-  <link rel="alternate" type="application/rss+xml" title="Kiki en Christ - Blog" href="/fr/blog/rss.xml" />
-  
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#1c1a17" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1c1a17" media="(prefers-color-scheme: dark)" />
+
   {Astro.slots.has('head') && <slot name="head" />}
 </head>
 <body class="bq">
   <a href="#main-content" class="bq-skip-link">Aller au contenu principal</a>
-  
+
   <header class="bq-header" role="banner">
     <div class="bq-container">
       <div class="bq-header-inner">
@@ -220,7 +209,7 @@ alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
           <img src="/favicon.png" alt="" class="bq-logo-icon" width="32" height="32" aria-hidden="true" />
           <span class="bq-logo-text">Kiki en Christ</span>
         </a>
-        
+
         <nav class="bq-nav" role="navigation" aria-label={t.nav?.main || 'Navigation principale'}>
           <ul class="bq-nav-list">
             <li><a href={`/${lang}/`} class="bq-nav-link">{t.nav?.home || 'Accueil'}</a></li>
@@ -229,18 +218,18 @@ alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
             <li><a href={`/${lang}/contact`} class="bq-nav-link">{t.nav?.contact || 'Contact'}</a></li>
           </ul>
         </nav>
-        
+
         <div class="bq-header-actions">
           <LanguageSwitcher currentLang={lang} currentPath={currentPath} />
         </div>
       </div>
     </div>
   </header>
-  
+
   <main id="main-content" class="bq-main" role="main" {...rest}>
     <slot />
   </main>
-  
+
   <footer class="bq-footer" role="contentinfo">
     <div class="bq-container">
       <div class="bq-footer-grid">
@@ -251,7 +240,7 @@ alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
           </a>
           <p class="bq-footer-tagline">{t.footer?.tagline || 'Priez, méditez, grandissez dans la foi'}</p>
         </div>
-        
+
         <nav class="bq-footer-nav" aria-label={t.footer?.navigation || 'Navigation'}>
           <h3 class="bq-footer-title">{t.footer?.siteLinks || 'Le site'}</h3>
           <ul class="bq-footer-list">
@@ -261,7 +250,7 @@ alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
             <li><a href={`/${lang}/contact`} class="bq-footer-link">{t.nav?.contact || 'Contact'}</a></li>
           </ul>
         </nav>
-        
+
         <nav class="bq-footer-nav" aria-label={t.footer?.legal || 'Mentions légales'}>
           <h3 class="bq-footer-title">{t.footer?.legal || 'Mentions légales'}</h3>
           <ul class="bq-footer-list">
@@ -272,7 +261,7 @@ alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
             <li><a href={`/${lang}/accessibilite`} class="bq-footer-link">{t.footer?.accessibility || 'Accessibilité'}</a></li>
           </ul>
         </nav>
-        
+
         <div class="bq-footer-social">
           <h3 class="bq-footer-title">{t.footer?.followUs || 'Suivez-nous'}</h3>
           <div class="bq-social-links">
@@ -291,17 +280,168 @@ alternateLangs['x-default'] = `${baseUrl}/fr${currentPath}`;
           </div>
         </div>
       </div>
-      
+
       <div class="bq-footer-bottom">
         <p class="bq-copyright">© {new Date().getFullYear()} Kiki en Christ. {t.footer?.allRights || 'Tous droits réservés.'}</p>
       </div>
     </div>
   </footer>
-  
+
   <slot name="scripts" />
 
-  <!-- Bannière RGPD (Cookie Consent) -->
+  <!-- Bannière RGPD (Cookie Consent) — HTML seulement -->
   <CookieConsent />
+
+  <!-- Initialisation JS CookieConsent INLINE (pas d'import, évite bug Windows + module) -->
+  <script is:inline>
+    console.log('[CookieConsent] INLINE INIT START v20241127-2140');
+
+  // ===== GLOBAL MOBILE FIX : No horizontal scroll =====
+  (function() {
+    const style = document.createElement('style');
+    style.textContent = `
+      html, body { overflow-x: hidden !important; width: 100% !important; max-width: 100vw !important; }
+      * { box-sizing: border-box !important; }
+      img, video, iframe, svg { max-width: 100% !important; height: auto !important; }
+    `;
+    document.head.appendChild(style);
+  })();
+      
+    // ===== CONSTANTES =====
+    const CONSENT_KEY = 'kikienchrist_consent';
+    const CONSENT_COOKIE = 'kikienchrist_consent';
+    const defaultConsent = { necessary: true, analytics: false, marketing: false, timestamp: Date.now() };
+
+    // ===== UTILS =====
+    function getConsent() {
+      try {
+        const stored = localStorage.getItem(CONSENT_KEY);
+        if (stored) return JSON.parse(stored);
+      } catch { }
+      try {
+        const cookie = document.cookie.split('; ').find(c => c.startsWith(CONSENT_COOKIE + '='));
+        if (cookie) return JSON.parse(decodeURIComponent(cookie.split('=')[1]));
+      } catch { }
+      return null;
+    }
+
+    function setConsent(data) {
+      data.timestamp = Date.now();
+      localStorage.setItem(CONSENT_KEY, JSON.stringify(data));
+      document.cookie = `${CONSENT_COOKIE}=${encodeURIComponent(JSON.stringify(data))}; max-age=31536000; path=/; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
+    }
+
+    function applyConsent(data) {
+      console.log('[CookieConsent] applyConsent:', data);
+      window.dispatchEvent(new CustomEvent('kikienchrist:consent', { detail: data }));
+    }
+
+    // ===== UI =====
+    function createBanner() {
+      const banner = document.getElementById('bq-cookie-banner');
+      if (!banner) {
+        console.error('[CookieConsent] Banner element NOT FOUND in DOM');
+        return null;
+      }
+      console.log('[CookieConsent] Banner element FOUND');
+      return banner;
+    }
+
+    function showBanner(banner) {
+      if (!banner) return;
+      banner.hidden = false;
+      banner.style.display = 'block';
+      document.body.style.paddingBottom = banner.offsetHeight + 'px';
+      console.log('[CookieConsent] Banner SHOWN');
+    }
+
+    function hideBanner(banner) {
+      if (!banner) return;
+      banner.hidden = true;
+      banner.style.display = 'none';
+      document.body.style.paddingBottom = '';
+      console.log('[CookieConsent] Banner HIDDEN');
+    }
+
+    // ===== INIT =====
+    function init() {
+      console.log('[CookieConsent] init() called');
+      
+      const banner = createBanner();
+      if (!banner) return;
+
+      const btnAccept = banner.querySelector('#bq-btn-accept');
+      const btnRefuse = banner.querySelector('#bq-btn-refuse');
+      const btnCustomize = banner.querySelector('#bq-btn-customize');
+      const catAnalytics = banner.querySelector('#bq-cat-analytics');
+      const catMarketing = banner.querySelector('#bq-cat-marketing');
+      const categoriesPanel = banner.querySelector('.bq-cookie-categories');
+      const actionsDiv = banner.querySelector('.bq-cookie-actions');
+
+      // FORCE SHOW pour debug
+      console.log('[CookieConsent] FORCE SHOW BANNER');
+      showBanner(banner);
+      // CATÉGORIES MASQUÉES PAR DÉFAUT (affichées seulement après clic "Personnaliser")
+      if (categoriesPanel) categoriesPanel.hidden = true;
+
+      // Événements boutons
+      btnAccept?.addEventListener('click', () => {
+        const data = { ...defaultConsent, analytics: true, marketing: true };
+        setConsent(data);
+        applyConsent(data);
+        hideBanner(banner);
+      });
+
+      btnRefuse?.addEventListener('click', () => {
+        const data = { ...defaultConsent, analytics: false, marketing: false };
+        setConsent(data);
+        applyConsent(data);
+        hideBanner(banner);
+      });
+
+      btnCustomize?.addEventListener('click', () => {
+        if (categoriesPanel) categoriesPanel.hidden = false;
+        btnCustomize.hidden = true;
+        btnAccept.hidden = true;
+        btnRefuse.hidden = true;
+        
+        const btnSave = document.createElement('button');
+        btnSave.className = 'bq-btn bq-btn-primary bq-btn-sm';
+        btnSave.textContent = 'Enregistrer';
+        btnSave.id = 'btn-save-custom';
+        actionsDiv?.appendChild(btnSave);
+        
+        btnSave.addEventListener('click', () => {
+          const data = { 
+            ...defaultConsent, 
+            analytics: catAnalytics?.checked ?? false, 
+            marketing: catMarketing?.checked ?? false 
+          };
+          setConsent(data);
+          applyConsent(data);
+          hideBanner(banner);
+        });
+      });
+
+      // Escape pour fermer
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && !banner.hidden) {
+          const current = getConsent();
+          if (current) applyConsent(current);
+          hideBanner(banner);
+        }
+      });
+
+      console.log('[CookieConsent] INIT COMPLETE');
+    }
+
+    // Démarrer
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', init);
+    } else {
+      init();
+    }
+  </script>
 
 </body>
 </html>

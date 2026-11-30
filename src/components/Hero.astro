@@ -1,5 +1,9 @@
 ---
 // Hero.astro — Hero section with overlapped book fan (lafoidieu design system .bq classes)
+// Optimisé : images locales + Astro Image (WebP/AVIF + srcset) + preload hero
+// Mobile : éventail 3D compact (même visuel que desktop, adapté largeur)
+
+import { Image } from 'astro:assets';
 
 interface Props {
   eyebrow?: string;
@@ -17,18 +21,8 @@ const {
   subtitle,
   ctaText = "Découvrir les livres",
   ctaHref = "/fr/contact",
-  fanImages = [
-    "https://assets.lulu.com/cover_thumbs/z/6/z6gg2r-front-shortedge-384.jpg",
-    "https://assets.lulu.com/cover_thumbs/n/k/nk9wg4-front-shortedge-384.jpg",
-    "https://assets.lulu.com/cover_thumbs/7/k/7kgm227-front-shortedge-384.jpg",
-    "https://assets.lulu.com/cover_thumbs/n/v/nvg4d9k-front-shortedge-384.jpg"
-  ],
-  fanAltTexts = [
-    "Le visage de Dieu : la quête de la spiritualité et de la transcendance",
-    "Les secrets de la Trinité enfin dévoilés",
-    "Le dernier Combat : garder la Foi",
-    "Le mystère du Salut"
-  ]
+  fanImages = [],
+  fanAltTexts = []
 } = Astro.props;
 
 const showFan = fanImages.length === 4 && fanImages.length === fanAltTexts.length;
@@ -49,11 +43,16 @@ const showFan = fanImages.length === 4 && fanImages.length === fanAltTexts.lengt
     {showFan && (
       <div class="bq-hero-fan" aria-label="Nos 4 livres" role="list">
         {fanImages.map((src, i) => (
-          <img
+          <Image
             class={`bq-hero-fan-img bq-hero-fan-img--${i}`}
             src={src}
             alt={fanAltTexts[i] || `Livre ${i + 1}`}
             loading={i === 0 ? "eager" : "lazy"}
+            width={384}
+            height={576}
+            format="avif"
+            quality={80}
+            inferSize={true}
           />
         ))}
       </div>
@@ -86,108 +85,126 @@ const showFan = fanImages.length === 4 && fanImages.length === fanAltTexts.lengt
   .bq-hero .bq-container {
     position: relative;
     z-index: 1;
-    padding-top: clamp(52px, 7.5vw, 92px);
-    padding-bottom: clamp(44px, 6.5vw, 74px);
+    padding-top: clamp(40px, 6vw, 72px);
+    padding-bottom: clamp(32px, 5vw, 56px);
   }
   .bq-eyebrow {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 14px;
+    gap: 12px;
     flex-wrap: nowrap;
-    font: 600 11.5px/1 system-ui, sans-serif;
-    letter-spacing: .26em;
+    font: 600 clamp(9px, 1.8vw, 11px)/1 system-ui, sans-serif;
+    letter-spacing: .22em;
     text-transform: uppercase;
     color: var(--gold-ink);
-    margin: 0 0 24px;
+    margin: 0 0 16px;
   }
   .bq-eyebrow::before,
   .bq-eyebrow::after {
     content: "";
     height: 1px;
-    width: clamp(22px, 6vw, 56px);
+    width: clamp(18px, 4vw, 40px);
     flex: 0 0 auto;
   }
   .bq-eyebrow::before { background: linear-gradient(90deg, transparent, var(--gold)); }
   .bq-eyebrow::after { background: linear-gradient(90deg, var(--gold), transparent); }
 
   .bq-hero-title {
-    font-size: clamp(31px, 5.2vw, 58px);
-    line-height: 1.07;
-    letter-spacing: -.022em;
+    font-size: clamp(24px, 5.5vw, 48px);
+    line-height: 1.1;
+    letter-spacing: -.02em;
     font-weight: 400;
-    margin: 0 auto 24px;
-    max-width: 760px;
+    margin: 0 auto 18px;
+    max-width: 90%;
     font-family: Georgia, 'Times New Roman', serif;
     color: var(--ink);
   }
   .bq-hero-subtitle {
-    font-size: clamp(18px, 2.5vw, 22px);
-    line-height: 1.5;
+    font-size: clamp(14px, 2.2vw, 19px);
+    line-height: 1.45;
     color: var(--muted);
-    margin: 0 auto 32px;
-    max-width: 600px;
+    margin: 0 auto 24px;
+    max-width: 90%;
     font-family: Georgia, 'Times New Roman', serif;
   }
   .bq-hero-ctas {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: var(--space-md);
-    margin-bottom: clamp(32px, 5vw, 56px);
+    gap: var(--space-sm);
+    margin-bottom: clamp(20px, 4vw, 40px);
   }
+  .bq-btn-lg { padding: clamp(12px, 2vw, 16px) clamp(24px, 4vw, 32px); font-size: clamp(14px, 1.8vw, 16px); }
 
-  /* ===== OVERLAPPED BOOK FAN (Deck de cartes - superposé gauche→droite) ===== */
+  /* ===== BOOK FAN - ÉVENTAIL 3D SUR TOUS ÉCRANS (mobile-first) ===== */
   .bq-hero-fan {
     display: flex;
     justify-content: center;
     align-items: flex-end;
-    gap: clamp(-60px, -8vw, -40px); /* NÉGATIF = superposition */
-    max-width: 900px;
+    gap: clamp(-35px, -10vw, -15px);
+    max-width: 100%;
     margin: 0 auto;
-    padding-bottom: clamp(20px, 3vw, 40px);
-    position: relative;
+    padding-bottom: clamp(12px, 2.5vw, 24px);
+    perspective: clamp(400px, 60vw, 800px);
+    flex-wrap: nowrap;
   }
 
   .bq-hero-fan-img {
-    width: clamp(140px, 17vw, 200px);
-    aspect-ratio: 3/4;
-    object-fit: cover;
-    border-radius: var(--radius-lg);
+    width: clamp(70px, 13vw, 120px);
+    max-height: clamp(110px, 20vw, 190px);
+    aspect-ratio: 141/200;
+    object-fit: contain;
+    border-radius: var(--radius-sm);
     box-shadow:
-      0 20px 40px rgba(28,26,23,.25),
-      0 8px 16px rgba(28,26,23,.15),
+      0 8px 16px rgba(28,26,23,.18),
+      0 3px 6px rgba(28,26,23,.08),
       0 0 0 1px var(--line);
     border: 1px solid var(--line);
     background: var(--paper);
     cursor: pointer;
     transition:
-      transform 0.5s cubic-bezier(0.23, 1, 0.32, 1),
-      box-shadow 0.4s ease,
+      transform 0.35s cubic-bezier(0.23, 1, 0.32, 1),
+      box-shadow 0.25s ease,
       z-index 0.1s;
     will-change: transform, box-shadow, z-index;
     flex-shrink: 0;
+    transform-origin: center bottom;
   }
 
-  /* Positions de base : léger échelonnement Y + rotation perspective */
-  .bq-hero-fan-img--0 { transform: translateY(0) rotateY(6deg) rotateZ(-1.5deg); z-index: 4; }
-  .bq-hero-fan-img--1 { transform: translateY(-8px) rotateY(2deg) rotateZ(-0.5deg); z-index: 3; }
-  .bq-hero-fan-img--2 { transform: translateY(-16px) rotateY(-2deg) rotateZ(0.5deg); z-index: 2; }
-  .bq-hero-fan-img--3 { transform: translateY(-24px) rotateY(-6deg) rotateZ(1.5deg); z-index: 1; }
+  /* Positions de base : ÉVENTAIL ARRONDI TRÈS COMPACT */
+  .bq-hero-fan-img--0 { 
+    transform: translateY(0) rotateY(6deg) rotateZ(-2deg) translateX(-6px) translateZ(-3px); 
+    z-index: 4; 
+  }
+  .bq-hero-fan-img--1 { 
+    transform: translateY(-8px) rotateY(2deg) rotateZ(-0.5deg) translateX(-1px) translateZ(10px); 
+    z-index: 3; 
+  }
+  .bq-hero-fan-img--2 { 
+    transform: translateY(-8px) rotateY(-2deg) rotateZ(0.5deg) translateX(1px) translateZ(10px); 
+    z-index: 2; 
+  }
+  .bq-hero-fan-img--3 { 
+    transform: translateY(0) rotateY(-6deg) rotateZ(2deg) translateX(6px) translateZ(-3px); 
+    z-index: 1; 
+  }
 
-  /* Hover: livre pop vers le haut + agrandit + z-index max */
+  /* Hover/Touch: livre pop vers le haut + redressé + agrandit + z-index max + halo or */
   .bq-hero-fan-img:hover,
   .bq-hero-fan-img:focus {
     transform:
-      translateY(-clamp(48px, 6vw, 72px))
+      translateY(-clamp(40px, 7vw, 70px))
       rotateY(0deg)
       rotateZ(0deg)
-      scale(1.12) !important;
+      translateX(0)
+      translateZ(60px)
+      scale(1.15) !important;
     z-index: 50 !important;
     box-shadow:
-      0 48px 96px rgba(28,26,23,.4),
-      0 20px 40px rgba(28,26,23,.3),
-      0 0 0 3px var(--gold) !important;
+      0 45px 90px rgba(28,26,23,.4),
+      0 18px 36px rgba(28,26,23,.3),
+      0 0 0 4px var(--gold) !important;
   }
 
   /* Focus visible pour accessibilité */
@@ -196,37 +213,54 @@ const showFan = fanImages.length === 4 && fanImages.length === fanAltTexts.lengt
     outline-offset: 4px;
   }
 
-  /* Entrance animation - stagger gauche→droite */
+  /* Entrance animation - stagger gauche→droite avec courbe complète */
   @keyframes fan-slide-up {
     from {
       opacity: 0;
-      transform: translateY(40px) rotateY(10deg) scale(0.9);
+      transform: translateY(50px) rotateY(15deg) scale(0.9);
     }
     to {
       opacity: 1;
-      transform: translateY(var(--final-y, 0)) rotateY(var(--final-ry, 0deg)) scale(1);
+      transform: translateY(var(--final-y, 0)) 
+               rotateY(var(--final-ry, 0deg)) 
+               rotateZ(var(--final-rz, 0deg))
+               translateX(var(--final-tx, 0))
+               translateZ(var(--final-tz, 0))
+               scale(1);
     }
   }
 
   .bq-hero-fan-img--0 {
     animation: fan-slide-up 0.7s cubic-bezier(0.23, 1, 0.32, 1) backwards;
     --final-y: 0;
-    --final-ry: 6deg;
+    --final-ry: 10deg;
+    --final-rz: -3deg;
+    --final-tx: -10px;
+    --final-tz: -5px;
   }
   .bq-hero-fan-img--1 {
     animation: fan-slide-up 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.08s backwards;
-    --final-y: -8px;
-    --final-ry: 2deg;
+    --final-y: -12px;
+    --final-ry: 4deg;
+    --final-rz: -1deg;
+    --final-tx: -3px;
+    --final-tz: 18px;
   }
   .bq-hero-fan-img--2 {
     animation: fan-slide-up 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.16s backwards;
-    --final-y: -16px;
-    --final-ry: -2deg;
+    --final-y: -12px;
+    --final-ry: -4deg;
+    --final-rz: 1deg;
+    --final-tx: 3px;
+    --final-tz: 18px;
   }
   .bq-hero-fan-img--3 {
     animation: fan-slide-up 0.7s cubic-bezier(0.23, 1, 0.32, 1) 0.24s backwards;
-    --final-y: -24px;
-    --final-ry: -6deg;
+    --final-y: 0;
+    --final-ry: -10deg;
+    --final-rz: 3deg;
+    --final-tx: 10px;
+    --final-tz: -5px;
   }
 
   /* Reduced motion */
@@ -235,27 +269,33 @@ const showFan = fanImages.length === 4 && fanImages.length === fanAltTexts.lengt
     .bq-hero-fan-img:hover { transform: none; }
   }
 
-  /* Mobile: stack vertical avec léger éventail */
-  @media (max-width: 640px) {
-    .bq-hero-fan {
-      flex-direction: column;
-      align-items: center;
-      gap: clamp(-40px, -6vw, -24px);
-      padding-bottom: clamp(16px, 4vw, 24px);
+  /* Tablet (641-1024px) : éventail un peu plus large */
+  @media (min-width: 641px) {
+    .bq-hero-fan { gap: clamp(-80px, -12vw, -45px); perspective: clamp(800px, 120vw, 1000px); }
+    .bq-hero-fan-img { 
+      width: clamp(130px, 20vw, 200px); 
+      max-height: clamp(200px, 30vw, 300px);
     }
-    .bq-hero-fan-img {
-      width: clamp(130px, 35vw, 180px);
-    }
-    .bq-hero-fan-img--0 { transform: translateY(0) rotateY(4deg) rotateZ(-1deg); }
-    .bq-hero-fan-img--1 { transform: translateY(-6px) rotateY(1.5deg) rotateZ(-0.3deg); }
-    .bq-hero-fan-img--2 { transform: translateY(-12px) rotateY(-1.5deg) rotateZ(0.3deg); }
-    .bq-hero-fan-img--3 { transform: translateY(-18px) rotateY(-4deg) rotateZ(1deg); }
-    .bq-hero-fan-img:hover {
-      transform:
-        translateY(-clamp(32px, 4vw, 48px))
-        rotateY(0deg)
-        rotateZ(0deg)
-        scale(1.1) !important;
+    .bq-hero-fan-img--0 { transform: translateY(0) rotateY(12deg) rotateZ(-3.5deg) translateX(-12px) translateZ(-8px); z-index: 4; }
+    .bq-hero-fan-img--1 { transform: translateY(-15px) rotateY(5deg) rotateZ(-1.2deg) translateX(-4px) translateZ(22px); z-index: 3; }
+    .bq-hero-fan-img--2 { transform: translateY(-15px) rotateY(-5deg) rotateZ(1.2deg) translateX(4px) translateZ(22px); z-index: 2; }
+    .bq-hero-fan-img--3 { transform: translateY(0) rotateY(-12deg) rotateZ(3.5deg) translateX(12px) translateZ(-8px); z-index: 1; }
+  }
+
+  /* Desktop (>= 1025px) : éventail 3D arrondi complet (version originale) */
+  @media (min-width: 1025px) {
+    .bq-hero-fan { gap: clamp(-110px, -13vw, -70px); perspective: 1200px; }
+    .bq-hero-fan-img { width: clamp(160px, 18vw, 220px); max-height: 300px; }
+    .bq-hero-fan-img--0 { transform: translateY(0) rotateY(14deg) rotateZ(-4deg) translateX(-15px) translateZ(-10px); z-index: 4; }
+    .bq-hero-fan-img--1 { transform: translateY(-18px) rotateY(6deg) rotateZ(-1.5deg) translateX(-5px) translateZ(30px); z-index: 3; }
+    .bq-hero-fan-img--2 { transform: translateY(-18px) rotateY(-6deg) rotateZ(1.5deg) translateX(5px) translateZ(30px); z-index: 2; }
+    .bq-hero-fan-img--3 { transform: translateY(0) rotateY(-14deg) rotateZ(4deg) translateX(15px) translateZ(-10px); z-index: 1; }
+
+    .bq-hero-fan-img:hover,
+    .bq-hero-fan-img:focus {
+      transform: translateY(-clamp(70px, 9vw, 100px)) rotateY(0deg) rotateZ(0deg) translateX(0) translateZ(100px) scale(1.18) !important;
+      z-index: 50 !important;
+      box-shadow: 0 70px 140px rgba(28,26,23,.5), 0 30px 60px rgba(28,26,23,.4), 0 0 0 5px var(--gold) !important;
     }
   }
 </style>

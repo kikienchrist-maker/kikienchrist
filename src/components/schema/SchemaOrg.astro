@@ -1,0 +1,335 @@
+---
+// src/components/schema/SchemaOrg.astro — Composant principal Schema.org
+// Injecte tout le JSON-LD nécessaire selon le type de page
+
+import type { SupportedSchemaType, PageType } from '../../lib/schema/types';
+import { mergeJsonLdGraphs, createContextString } from '../../lib/schema/context';
+import {
+  createWebSite,
+  createOrganization,
+  createBreadcrumb,
+  createFAQ,
+  createWebPage,
+  createContactPage,
+  createKikiBook,
+} from '../../lib/schema';
+
+interface Props {
+  /** Type de page pour auto-génération */
+  pageType?: PageType;
+  /** Livre (pour pages livres) - schema complet déjà construit */
+  book?: SupportedSchemaType;
+  /** Données brutes du livre (pour construction auto) */
+  bookData?: {
+    name: string;
+    isbn: string;
+    numberOfPages: number;
+    inLanguage?: string;
+    datePublished?: string;
+    author?: { name: string };
+    publisher?: { name: string; '@id': string };
+    description?: string;
+    hook?: string;
+    image?: string;
+    bookFormat?: string;
+    genre?: string;
+    keywords?: string[];
+    offers?: Array<{
+      price: number;
+      priceCurrency: string;
+      availability?: string;
+      url: string;
+      seller?: { name: string };
+    }>;
+  };
+  /** Article (pour blog) */
+  article?: SupportedSchemaType;
+  /** Breadcrumbs manuels */
+  breadcrumbs?: Array<{ name: string; url: string }>;
+  /** FAQ manuelles */
+  faq?: Array<{ question: string; answer: string }>;
+  /** Langue courante */
+  lang: 'fr' | 'en' | 'es' | 'pt' | 'de' | 'it' | 'nl' | 'pl' | 'ar' | 'ru' | 'zh' | 'hi';
+  /** URL canonique */
+  canonicalUrl: string;
+  /** Title de la page */
+  title?: string;
+  /** Description de la page */
+  description?: string;
+  /** Image OG */
+  ogImage?: string;
+  /** Schémas additionnels */
+  additionalSchemas?: SupportedSchemaType[];
+  /** Désactiver l'auto-génération */
+  disableAuto?: boolean;
+}
+
+const {
+  pageType = 'home',
+  book,
+  bookData,
+  article,
+  breadcrumbs = [],
+  faq = [],
+  lang,
+  canonicalUrl,
+  title,
+  description,
+  ogImage,
+  additionalSchemas = [],
+  disableAuto = false,
+} = Astro.props;
+
+// ============================================================================
+// AUTO-GÉNÉRATION SELON PAGE TYPE
+// ============================================================================
+
+const schemas: SupportedSchemaType[] = [];
+
+if (!disableAuto) {
+  // 1. WebSite (toutes les pages)
+  schemas.push(createWebSite(lang));
+
+  // 2. Organization (toutes les pages)
+  schemas.push(createOrganization(lang));
+
+  // 3. Breadcrumb (toutes les pages sauf home)
+  if (pageType !== 'home' && breadcrumbs.length > 0) {
+    schemas.push(createBreadcrumb(breadcrumbs, lang));
+  }
+
+  // 4. Page-specific schemas
+  switch (pageType) {
+    case 'home': {
+      // WebPage pour home
+      schemas.push(createWebPage(
+        title || 'Kiki en Christ',
+        description || 'Livres chrétiens pour renforcer votre foi — Kiki en Christ',
+        canonicalUrl,
+        lang,
+        createBreadcrumb([
+          { name: 'Accueil', url: `https://kikienchrist.vercel.app/${lang}/` }
+        ], lang)
+      ));
+      break;
+    }
+
+    case 'book': {
+      if (book) {
+        schemas.push(book);
+      } else if (bookData) {
+        // Construire Book schema depuis bookData (données brutes de la page)
+        const bookSchema = buildBookSchemaFromData(bookData, canonicalUrl, lang);
+        schemas.push(bookSchema);
+        // Aussi en Product (Book = Product pour offres)
+        schemas.push(buildProductSchemaFromData(bookData, canonicalUrl, lang));
+      } else if (canonicalUrl.includes('/livres/')) {
+        // Auto-détecter le numéro de livre depuis l'URL
+        const match = canonicalUrl.match(/\/livres\/(visage|trinite|salut|combat)\//);
+        if (match) {
+          const bookMap: Record<string, 1 | 2 | 3 | 4> = {
+            visage: 1, trinite: 2, salut: 3, combat: 4
+          };
+          const bookNumber = bookMap[match[1]];
+          if (bookNumber) {
+            schemas.push(createKikiBook(bookNumber, lang));
+          }
+        }
+      }
+      // WebPage wrapper
+      schemas.push(createWebPage(
+        title || 'Livre Kiki en Christ',
+        description || 'Découvrez ce livre chrétien pour renforcer votre foi',
+        canonicalUrl,
+        lang,
+        createBreadcrumb([
+          { name: 'Accueil', url: `https://kikienchrist.vercel.app/${lang}/` },
+          { name: 'Livres', url: `https://kikienchrist.vercel.app/${lang}/livres/` },
+          { name: title || 'Livre', url: canonicalUrl }
+        ], lang)
+      ));
+      break;
+    }
+
+    case 'books': {
+      schemas.push(createWebPage(
+        title || 'Nos livres',
+        description || 'Découvrez nos 4 livres chrétiens pour renforcer votre foi',
+        canonicalUrl,
+        lang,
+        createBreadcrumb([
+          { name: 'Accueil', url: `https://kikienchrist.vercel.app/${lang}/` },
+          { name: 'Livres', url: canonicalUrl }
+        ], lang)
+      ));
+      break;
+    }
+
+    case 'legal': {
+      schemas.push(createWebPage(
+        title || 'Mentions légales',
+        description || 'Mentions légales et informations éditeur',
+        canonicalUrl,
+        lang,
+        createBreadcrumb([
+          { name: 'Accueil', url: `https://kikienchrist.vercel.app/${lang}/` },
+          { name: 'Mentions légales', url: canonicalUrl }
+        ], lang)
+      ));
+      break;
+    }
+
+    case 'contact': {
+      schemas.push(createContactPage(
+        title || 'Contact',
+        description || 'Contactez-nous — Kiki en Christ',
+        canonicalUrl,
+        lang,
+        createBreadcrumb([
+          { name: 'Accueil', url: `https://kikienchrist.vercel.app/${lang}/` },
+          { name: 'Contact', url: canonicalUrl }
+        ], lang)
+      ));
+      break;
+    }
+
+    case 'partners': {
+      schemas.push(createWebPage(
+        title || 'Devenir partenaire',
+        description || 'Rejoignez notre programme d\'affiliation 30% commission',
+        canonicalUrl,
+        lang,
+        createBreadcrumb([
+          { name: 'Accueil', url: `https://kikienchrist.vercel.app/${lang}/` },
+          { name: 'Partenaires', url: canonicalUrl }
+        ], lang)
+      ));
+      break;
+    }
+
+    case 'search': {
+      schemas.push(createWebPage(
+        title || 'Recherche',
+        description || 'Rechercher sur Kiki en Christ',
+        canonicalUrl,
+        lang,
+        createBreadcrumb([
+          { name: 'Accueil', url: `https://kikienchrist.vercel.app/${lang}/` },
+          { name: 'Recherche', url: canonicalUrl }
+        ], lang)
+      ));
+      break;
+    }
+
+    case '404': {
+      schemas.push(createWebPage(
+        'Page non trouvée',
+        'La page demandée n\'existe pas',
+        canonicalUrl,
+        lang,
+        createBreadcrumb([
+          { name: 'Accueil', url: `https://kikienchrist.vercel.app/${lang}/` }
+        ], lang)
+      ));
+      break;
+    }
+  }
+
+  // 5. FAQ si fourni
+  if (faq.length > 0) {
+    schemas.push(createFAQ(faq, lang));
+  }
+}
+
+// 6. Schémas additionnels manuels
+schemas.push(...additionalSchemas);
+
+// ============================================================================
+// HELPERS — Construction schemas depuis bookData brut
+// ============================================================================
+
+function buildBookSchemaFromData(data: any, canonicalUrl: string, lang: string) {
+  if (!data) return null;
+  const baseUrl = 'https://kikienchrist.vercel.app';
+  return {
+    '@context': createContextString(lang as any),
+    '@type': 'Book',
+    '@id': `${canonicalUrl}#book`,
+    name: data.name,
+    isbn: data.isbn,
+    numberOfPages: data.numberOfPages,
+    inLanguage: data.inLanguage || lang,
+    datePublished: data.datePublished || '2024-01-01',
+    author: {
+      '@type': 'Person',
+      name: data.author?.name || 'Kiki en Christ',
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: data.publisher?.name || 'Kiki en Christ',
+      '@id': data.publisher?.['@id'] || `${baseUrl}/#organization`,
+    },
+    description: data.description || data.hook,
+    image: data.image ? `${baseUrl}${data.image}` : undefined,
+    bookFormat: data.bookFormat || 'Paperback',
+    genre: data.genre || 'Religion / Spirituality',
+    keywords: data.keywords,
+    offers: data.offers?.map((offer: any) => ({
+      '@type': 'Offer',
+      '@id': `${canonicalUrl}#offer-${offer.seller?.name}`,
+      price: offer.price,
+      priceCurrency: offer.priceCurrency,
+      availability: offer.availability || 'https://schema.org/InStock',
+      url: offer.url,
+      seller: {
+        '@type': 'Organization',
+        name: offer.seller?.name,
+      },
+      validFrom: new Date().toISOString().split('T')[0],
+    })) || [],
+  };
+}
+
+function buildProductSchemaFromData(data: any, canonicalUrl: string, lang: string) {
+  if (!data) return null;
+  const baseUrl = 'https://kikienchrist.vercel.app';
+  return {
+    '@context': createContextString(lang as any),
+    '@type': 'Product',
+    '@id': `${canonicalUrl}#product`,
+    name: data.name,
+    sku: data.isbn,
+    gtin13: data.isbn,
+    description: data.description || data.hook,
+    image: data.image ? `${baseUrl}${data.image}` : undefined,
+    brand: {
+      '@type': 'Brand',
+      name: 'Kiki en Christ',
+      '@id': `${baseUrl}/#organization`,
+    },
+    category: data.category || 'Books > Religion & Spirituality',
+    offers: data.offers?.map((offer: any) => ({
+      '@type': 'Offer',
+      '@id': `${canonicalUrl}#product-offer-${offer.seller?.name}`,
+      price: offer.price,
+      priceCurrency: offer.priceCurrency,
+      availability: offer.availability || 'https://schema.org/InStock',
+      url: offer.url,
+      seller: {
+        '@type': 'Organization',
+        name: offer.seller?.name,
+      },
+      validFrom: new Date().toISOString().split('T')[0],
+    })) || [],
+  };
+}
+
+// ============================================================================
+// MERGE & OUTPUT
+// ============================================================================
+
+const merged = mergeJsonLdGraphs(schemas, createContextString(lang));
+const jsonLd = JSON.stringify(merged, null, 2);
+---
+
+<script type="application/ld+json" set:html={jsonLd}></script>

@@ -1,0 +1,499 @@
+{
+  "lang": "hi",
+  "dir": "ltr",
+  "name": "हिन्दी",
+  "meta": {
+    "title": "आपके विश्वास को मजबूत करने वाली मसीही किताबें — Kiki en Christ",
+    "description": "उन लोगों के लिए चार किताबें जो सिद्धांतों से परे परमेश्वर को खोजते हैं। पेपरबैक, ईबुक और ऑडियो, हिन्दी और 9 भाषाओं तक में। 3-5 दिनों में डिलीवरी।",
+    "ogTitle": "आपके विश्वास को मजबूत करने वाली मसीही किताबें — Kiki en Christ",
+    "ogDescription": "उन लोगों के लिए चार किताबें जो सिद्धांतों से परे परमेश्वर को खोजते हैं। पेपरबैक, ईबुक और ऑडियो, हिन्दी और 9 भाषाओं तक में। 3-5 दिनों में डिलीवरी।"
+  },
+  "hero": {
+    "eyebrow": "नया",
+    "title": "उन लोगों के लिए किताबें जो सिद्धांतों से परे परमेश्वर को खोजते हैं",
+    "subtitle": "चार स्वतंत्र किताबें। पेपरबैक, ईबुक और ऑडियो। 9 भाषाओं में उपलब्ध।",
+    "ctaText": "किताबें खोजें",
+    "ctaHref": "#किताबें",
+    "secondaryCtaText": "मुफ्त गाइड पाएं",
+    "secondaryCtaHref": "#न्यूज़लेटर"
+  },
+  "bandeau": {
+    "paper": "पेपरबैक",
+    "ebook": "ईबुक",
+    "audio": "ऑडियो"
+  },
+  "books": {
+    "title": "हमारी किताबें",
+    "subtitle": "विश्वास को पोषित करने और परमेश्वर के साथ संबंध गहरा करने वाली किताबें",
+    "badge": "बेस्टसेलर",
+    "pages": "पृष्ठ",
+    "isbn": "ISBN",
+    "published": "प्रकाशित",
+    "benefitsLabel": "मुख्य बिंदु",
+    "ebookBtn": "ईबुक (PDF/EPUB)",
+    "paperBtn": "पेपरबैक",
+    "instant": "तत्काल डाउनलोड",
+    "delivery": "5-10 दिनों में डिलीवरी",
+    "guarantee": "14 दिन की गारंटी",
+    "whyTitle": "हमारी किताबें क्यों चुनें?",
+    "why1Title": "बाइबिल पर आधारित",
+    "why1Text": "हर किताब पवित्रशास्त्र में गहराई से निहित है, ठोस और सुलभ धर्मशास्त्र के लिए।",
+    "why2Title": "व्यावहारिक जीवन",
+    "why2Text": "दैनिक जीवन में लागू होने वाली शिक्षाएं, मसीह के साथ आपके चलन को बदलने के लिए।",
+    "why3Title": "समुदाय",
+    "why3Text": "हजारों पाठकों से जुड़ें जो विश्वास में एक साथ बढ़ रहे हैं।",
+    "faqTitle": "हमारी किताबों के बारे में अक्सर पूछे जाने वाले प्रश्न",
+    "testimonialsTitle": "हमारे पाठक क्या कहते हैं",
+    "seriesPrefix": "किताब",
+    "benefits": [
+      "व्यक्तिगत विश्वास, बिना मध्यस्थ के",
+      "सभी के लिए सुलभ, आप जहां भी हों",
+      "14 दिन की मनी-बैक गारंटी"
+    ]
+  },
+  "newsletter": {
+    "title": "« 7 प्रार्थनाएं » मुफ्त प्राप्त करें",
+    "description": "प्रार्थना शुरू करने के लिए PDF गाइड, खासकर जब आप नहीं जानते कि कहां से शुरू करें।",
+    "placeholder": "आपका ईमेल",
+    "buttonText": "मुझे गाइड चाहिए",
+    "tinyText": "कोई स्पैम नहीं। एक क्लिक में अनसब्सक्राइब। आपका डेटा निजी रहता है।"
+  },
+  "faq": {
+    "title": "अक्सर पूछे जाने वाले प्रश्न",
+    "items": [
+      {
+        "question": "क्या ये किताबें किसी विशिष्ट संप्रदाय से जुड़ी हैं?",
+        "answer": "नहीं। ये उन सभी को संबोधित हैं जो संप्रदायिक लेबल से परे परमेश्वर को खोजते हैं।"
+      },
+      {
+        "question": "क्या इन्हें किसी भी क्रम में पढ़ा जा सकता है?",
+        "answer": "हां। हर रचना स्वतंत्र है। अपने वर्तमान प्रश्न से मेल खाने वाली से शुरू करें।"
+      },
+      {
+        "question": "क्या ये पेपरबैक में उपलब्ध हैं?",
+        "answer": "हां, Lulu पर। ईबुक Payhip पर। ऑडियो Google Play पर। लिंक हर विवरण में हैं।"
+      },
+      {
+        "question": "क्या अनुवाद वफादार हैं?",
+        "answer": "हर संस्करण की समीक्षा एक मूल वक्ता द्वारा की जाती है। धर्मशास्त्रीय अर्थ संरक्षित रहता है।"
+      }
+    ]
+  },
+  "cta": {
+    "text": "अपना मार्ग शुरू करने के लिए तैयार? वह किताब चुनें जो गूंजती है — पहला कदम सब कुछ बदल देता है।",
+    "buttonText": "4 किताबें देखें",
+    "buttonHref": "#किताबें"
+  },
+  "footer": {
+    "nav": {
+      "home": "होम",
+      "books": "किताबें",
+      "partners": "पार्टनर्स",
+      "contact": "संपर्क"
+    },
+    "social": [
+      "Instagram",
+      "Pinterest"
+    ],
+    "availability": "किताबें पेपरबैक, ईबुक और ऑडियो में उपलब्ध।",
+    "copyright": "Kiki en Christ. सर्वाधिकार सुरक्षित।",
+    "tagline": "प्रार्थना करें, ध्यान करें, विश्वास में बढ़ें",
+    "navigation": "नेविगेशन",
+    "siteLinks": "साइट",
+    "legal": "कानूनी नोटिस",
+    "mentionsLegales": "कानूनी नोटिस",
+    "privacy": "गोपनीयता",
+    "cookies": "कुकीज़",
+    "cgv": "बिक्री की शर्तें",
+    "accessibility": "पहुंच",
+    "followUs": "हमें फॉलो करें",
+    "allRights": "सर्वाधिकार सुरक्षित।"
+  },
+  "bookData": {
+    "visage": {
+      "name": "परमेश्वर का चेहरा: आध्यात्मिकता और पारमार्थिकता की खोज",
+      "description": "उन लोगों के लिए किताब जो सिद्धांतों से परे परमेश्वर को खोजते हैं।",
+      "coverImage": "/images/covers/1-hi.jpg",
+      "numberOfPages": 331,
+      "isbn": "9791035977887",
+      "offers": [
+        {
+          "price": "12.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/परमेश्वर-का-चेहरा-आध्यात्मिकता-और-पारमार्थिकता-की-खोज/paperback/product-xyz123.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz123",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_परमेश्वर_का_चेहरा?id=xyz123",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "फ्रेंच",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "en",
+          "name": "अंग्रेज़ी",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "स्पैनिश",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "pt",
+          "name": "पुर्तगाली",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "de",
+          "name": "जर्मन",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "5 भाषाएं उपलब्ध",
+      "hook": "उन लोगों के लिए किताब जो सिद्धांतों से परे परमेश्वर को खोजते हैं।",
+      "benefits": [
+        "व्यक्तिगत विश्वास, बिना मध्यस्थ के",
+        "सभी के लिए सुलभ, आप जहां भी हों",
+        "14 दिन की मनी-बैक गारंटी"
+      ],
+      "metaSuffix": "पृष्ठ"
+    },
+    "trinite": {
+      "name": "त्रिएकता के रहस्य अंततः प्रकट: एक तीखी समीक्षा",
+      "description": "उन लोगों के लिए किताब जो सिद्धांतों से परे परमेश्वर को खोजते हैं।",
+      "coverImage": "/images/covers/2-hi.jpg",
+      "numberOfPages": 146,
+      "isbn": "9781447566359",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/त्रिएकता-के-रहस्य-अंततः-प्रकट-एक-तीखी-समीक्षा/paperback/product-xyz456.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz456",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_त्रिएकता_के_रहस्य?id=xyz456",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "फ्रेंच",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "en",
+          "name": "अंग्रेज़ी",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "स्पैनिश",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "pt",
+          "name": "पुर्तगाली",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "de",
+          "name": "जर्मन",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "it",
+          "name": "इतालवी",
+          "fmt": "पेपरबैक · ईबुक"
+        },
+        {
+          "code": "ru",
+          "name": "रूसी",
+          "fmt": "Бумага · Электронная книга"
+        },
+        {
+          "code": "zh",
+          "name": "चीनी",
+          "fmt": "纸书 · 电子书"
+        },
+        {
+          "code": "hi",
+          "name": "हिन्दी",
+          "fmt": "ईबुक · ऑडियो"
+        }
+      ],
+      "languagesLabel": "9 भाषाएं उपलब्ध",
+      "hook": "उन लोगों के लिए किताब जो सिद्धांतों से परे परमेश्वर को खोजते हैं।",
+      "benefits": [
+        "व्यक्तिगत विश्वास, बिना मध्यस्थ के",
+        "सभी के लिए सुलभ, आप जहां भी हों",
+        "14 दिन की मनी-बैक गारंटी"
+      ],
+      "metaSuffix": "पृष्ठ"
+    },
+    "combat": {
+      "name": "अंतिम लड़ाई: विश्वास बनाए रखना",
+      "description": "उन लोगों के लिए किताब जो सिद्धांतों से परे परमेश्वर को खोजते हैं।",
+      "coverImage": "/images/covers/4-hi.jpg",
+      "numberOfPages": 85,
+      "isbn": "9781445771212",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/अंतिम-लड़ाई-विश्वास-बनाए-रखना/paperback/product-xyz789.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz789",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_अंतिम_लड़ाई?id=xyz789",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "फ्रेंच",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "en",
+          "name": "अंग्रेज़ी",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "स्पैनिश",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "pt",
+          "name": "पुर्तगाली",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        },
+        {
+          "code": "de",
+          "name": "जर्मन",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "hi",
+          "name": "हिन्दी",
+          "fmt": "ईबुक · ऑडियो"
+        }
+      ],
+      "languagesLabel": "6 भाषाएं उपलब्ध",
+      "hook": "उन लोगों के लिए किताब जो सिद्धांतों से परे परमेश्वर को खोजते हैं।",
+      "benefits": [
+        "व्यक्तिगत विश्वास, बिना मध्यस्थ के",
+        "सभी के लिए सुलभ, आप जहां भी हों",
+        "14 दिन की मनी-बैक गारंटी"
+      ],
+      "metaSuffix": "पृष्ठ"
+    },
+    "salut": {
+      "name": "उद्धार का रहस्य",
+      "description": "उन लोगों के लिए किताब जो सिद्धांतों से परे परमेश्वर को खोजते हैं।",
+      "coverImage": "/images/covers/3-fr.jpg",
+      "numberOfPages": 214,
+      "isbn": "9781326838447",
+      "offers": [
+        {
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/उद्धार-का-रहस्य/paperback/product-xyz999.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz999",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_उद्धार_का_रहस्य?id=xyz999",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "फ्रेंच",
+          "fmt": "पेपरबैक · ईबुक · ऑडियो"
+        }
+      ],
+      "languagesLabel": "1 भाषा उपलब्ध",
+      "hook": "उन लोगों के लिए किताब जो सिद्धांतों से परे परमेश्वर को खोजते हैं।",
+      "benefits": [
+        "व्यक्तिगत विश्वास, बिना मध्यस्थ के",
+        "सभी के लिए सुलभ, आप जहां भी हों",
+        "14 दिन की मनी-बैक गारंटी"
+      ],
+      "metaSuffix": "पृष्ठ"
+    }
+  },
+  "common": {
+    "home": "होम",
+    "books": "किताबें",
+    "blog": "ब्लॉग",
+    "newsletter": "न्यूज़लेटर",
+    "faq": "अक्सर पूछे जाने वाले प्रश्न",
+    "contact": "संपर्क",
+    "breadcrumb": "ब्रेडक्रंब",
+    "close": "बंद करें",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "retry": "पुनः प्रयास",
+    "search": "खोजें",
+    "language": "भाषा",
+    "theme": "थीम",
+    "darkMode": "डार्क मोड",
+    "lightMode": "लाइट मोड"
+  },
+  "seo": {
+    "defaultDescription": "Kiki en Christ खोजें - मसीही किताबें, प्रार्थना ब्लॉग, आध्यात्मिक संसाधन। विश्वव्यापी शिपिंग।"
+  },
+  "partners": {
+    "title": "पार्टनर बनें",
+    "subtitle": "गुणवत्तापूर्ण मसीही संसाधन साझा करके 30% कमीशन कमाएं",
+    "benefitsTitle": "पार्टनर क्यों बनें?",
+    "benefit1Title": "30% कमीशन",
+    "benefit1Desc": "आपके यूनिक लिंक से हर बिक्री पर, जीवन भर।",
+    "benefit2Title": "रीयल-टाइम डैशबोर्ड",
+    "benefit2Desc": "क्लिक, कन्वर्जन और कमाई को लाइव ट्रैक करें।",
+    "benefit3Title": "पूरा मार्केटिंग किट",
+    "benefit3Desc": "बैनर, ईमेल, सोशल विजुअल्स, लैंडिंग पेज।",
+    "benefit4Title": "प्रशिक्षण और समर्थन",
+    "benefit4Desc": "स्टार्ट गाइड, सर्वोत्तम प्रथाएं, समर्पित समर्थन।",
+    "benefit5Title": "मासिक भुगतान",
+    "benefit5Desc": "50€ से स्वचालित भुगतान, पेपाल या बैंक ट्रांसफर।",
+    "benefit6Title": "अंतरराष्ट्रीय",
+    "benefit6Desc": "50+ देशों में खुला प्रोग्राम, बहु-मुद्रा।",
+    "signupTitle": "मुफ्त साइन अप करें",
+    "emailLabel": "ईमेल",
+    "nameLabel": "पूरा नाम",
+    "websiteLabel": "वेबसाइट / सोशल",
+    "countryLabel": "देश",
+    "countryFR": "फ्रांस",
+    "countryBE": "बेल्जियम",
+    "countryCH": "स्विट्जरलैंड",
+    "countryCA": "कनाडा",
+    "countryUS": "संयुक्त राज्य",
+    "countryOther": "अन्य",
+    "termsText": "मैं <a href=\"/conditions-generales-affiliation/\" target=\"_blank\">प्रोग्राम शर्तों</a> और <a href=\"/politique-confidentialite/\" target=\"_blank\">गोपनीयता नीति</a> स्वीकार करता हूं।",
+    "submitBtn": "मुफ्त पार्टनर बनें",
+    "noSpam": "कोई बाध्यता नहीं • तत्काल रद्दीकरण • कोई स्पैम नहीं",
+    "kitTitle": "आपका तैयार मार्केटिंग किट",
+    "kit1Title": "विज्ञापन बैनर",
+    "kit1Desc": "7 फॉर्मेट (300x250, 728x90, 320x100, 1080x1080, 1080x1920, 1200x628, 1920x1080)",
+    "kit2Title": "ईमेल टेम्पलेट",
+    "kit2Desc": "5 तैयार सीक्वेंस: स्वागत, शिक्षा, प्रोमो, फॉलो-अप, गवाही।",
+    "kit3Title": "सोशल मीडिया विजुअल्स",
+    "kit3Desc": "इंस्टाग्राम पोस्ट, स्टोरीज, फेसबुक, लिंक्डइन, ट्विटर/एक्स, पिंटरेस्ट।",
+    "kit4Title": "लैंडिंग पेज",
+    "kit4Desc": "कन्वर्जन के लिए ऑप्टिमाइज़्ड लैंडिंग पेज, आपके लिंक के साथ अनुकूलन योग्य।",
+    "kitDownload": "डाउनलोड",
+    "faqTitle": "पार्टनर FAQ",
+    "testimonialsTitle": "वे इसे बेहतर कहते हैं"
+  },
+  "contact": {
+    "title": "संपर्क",
+    "subtitle": "हम आपसे सुनना पसंद करते हैं। 48 घंटे में गारंटीड जवाब।",
+    "nameLabel": "नाम",
+    "emailLabel": "ईमेल",
+    "subjectLabel": "विषय",
+    "subjectQuestion": "सामान्य प्रश्न",
+    "subjectTestimony": "गवाही",
+    "subjectPartnership": "पार्टनरशिप / एफिलिएशन",
+    "subjectSupport": "तकनीकी सहायता",
+    "subjectPress": "प्रेस / मीडिया",
+    "subjectOther": "अन्य",
+    "messageLabel": "संदेश",
+    "messagePlaceholder": "आपका संदेश...",
+    "submitBtn": "संदेश भेजें",
+    "privacyNote": "आपका डेटा कभी नहीं बेचा जाता। <a href=\"/politique-confidentialite/\">गोपनीयता नीति</a>।",
+    "infoTitle": "संपर्क के अन्य तरीके",
+    "emailTitle": "ईमेल",
+    "emailNote": "48 कार्य घंटों में जवाब",
+    "addressTitle": "डाक पता",
+    "addressNote": "पत्राचार और रिटर्न के लिए",
+    "phoneTitle": "फोन",
+    "phoneNote": "सोम-शुक्र 9-17 (पेरिस समय)",
+    "socialTitle": "हमें फॉलो करें",
+    "faqTitle": "संपर्क FAQ"
+  },
+  "nav": {
+    "home": "होम",
+    "books": "किताबें",
+    "partners": "पार्टनर्स",
+    "contact": "संपर्क"
+  }
+}

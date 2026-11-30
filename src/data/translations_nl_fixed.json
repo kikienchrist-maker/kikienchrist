@@ -1,0 +1,499 @@
+{
+  "lang": "nl",
+  "dir": "ltr",
+  "name": "Nederlands",
+  "meta": {
+    "title": "Christelijke boeken om je geloof te versterken — Kiki en Christ",
+    "description": "Vier boeken voor wie God zoekt jenseits van dogma's. Paperback, ebook en audio, in het Nederlands en tot 9 talen. Levering in 3-5 dagen.",
+    "ogTitle": "Christelijke boeken om je geloof te versterken — Kiki en Christ",
+    "ogDescription": "Vier boeken voor wie God zoekt jenseits van dogma's. Paperback, ebook en audio, in het Nederlands en tot 9 talen. Levering in 3-5 dagen."
+  },
+  "hero": {
+    "eyebrow": "Nieuw",
+    "title": "Boeken voor wie God zoekt jenseits van dogma's",
+    "subtitle": "Vier onafhankelijke boeken. Paperback, ebook en audio. Beschikbaar in 9 talen.",
+    "ctaText": "Ontdek de boeken",
+    "ctaHref": "#boeken",
+    "secondaryCtaText": "Krijg de gratis gids",
+    "secondaryCtaHref": "#newsletter"
+  },
+  "bandeau": {
+    "paper": "Paperback",
+    "ebook": "Ebook",
+    "audio": "Audio"
+  },
+  "books": {
+    "title": "Onze Boeken",
+    "subtitle": "Boeken om je geloof te voeden en je relatie met God te verdiepen",
+    "badge": "Bestseller",
+    "pages": "Pagina's",
+    "isbn": "ISBN",
+    "published": "Gepubliceerd op",
+    "benefitsLabel": "Kernpunten",
+    "ebookBtn": "E-book (PDF/EPUB)",
+    "paperBtn": "Paperback",
+    "instant": "Directe download",
+    "delivery": "Levering 5-10 dagen",
+    "guarantee": "14 dagen garantie",
+    "whyTitle": "Waarom onze boeken kiezen?",
+    "why1Title": "Bijbelse fundering",
+    "why1Text": "Elk boek is diepgeworteld in de Schrift, voor een solide en toegankelijke theologie.",
+    "why2Title": "Praktisch leven",
+    "why2Text": "Leringen die in het dagelijks leven toepasbaar zijn om je wandeling met Christus te transformeren.",
+    "why3Title": "Gemeenschap",
+    "why3Text": "Sluit je aan bij duizenden lezers die samen in het geloof groeien.",
+    "faqTitle": "Veelgestelde vragen over onze boeken",
+    "testimonialsTitle": "Wat onze lezers zeggen",
+    "seriesPrefix": "Boek",
+    "benefits": [
+      "Persoonlijk geloof, zonder tussenpersoon",
+      "Toegankelijk voor iedereen, waar je ook bent",
+      "14 dagen teruggavegarantie"
+    ]
+  },
+  "newsletter": {
+    "title": "Ontvang « 7 gebeden » gratis",
+    "description": "Een PDF-gids om te beginnen met bidden, vooral wanneer je niet weet waar je moet beginnen.",
+    "placeholder": "Je email",
+    "buttonText": "Ik wil de gids",
+    "tinyText": "Geen spam. Afmelden met 1 klik. Je gegevens blijven privé."
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "items": [
+      {
+        "question": "Staan deze boeken verbonden aan een specifieke bekentenis?",
+        "answer": "Nee. Ze richten zich op iedereen die God zoekt jenseits van confessionele labels."
+      },
+      {
+        "question": "Kunnen ze in willekeurige volgorde gelezen worden?",
+        "answer": "Ja. Elk werk is autonoom. Begin met wat resonert met je huidige vraag."
+      },
+      {
+        "question": "Zijn ze verkrijgbaar als paperback?",
+        "answer": "Ja, bij Lulu. Ebooks bij Payhip. Audio bij Google Play. De links staan in elke beschrijving."
+      },
+      {
+        "question": "Zijn de vertalingen getrouw?",
+        "answer": "Elke versie wordt door een moedertaalspreker gecontroleerd. De theologische zin blijft behouden."
+      }
+    ]
+  },
+  "cta": {
+    "text": "Klaar om je pad te beginnen? Kies het boek dat resonert — de eerste stap verandert alles.",
+    "buttonText": "Bekijk alle 4 boeken",
+    "buttonHref": "#boeken"
+  },
+  "footer": {
+    "nav": {
+      "home": "Start",
+      "books": "Boeken",
+      "partners": "Partners",
+      "contact": "Contact"
+    },
+    "social": [
+      "Instagram",
+      "Pinterest"
+    ],
+    "availability": "Boeken beschikbaar in paperback, ebook en audio.",
+    "copyright": "Kiki en Christ. Alle rechten voorbehouden.",
+    "tagline": "Bid, mediteer, groei in het geloof",
+    "navigation": "Navigatie",
+    "siteLinks": "De Site",
+    "legal": "Juridische Kennisgevingen",
+    "mentionsLegales": "Juridische Kennisgevingen",
+    "privacy": "Privacy",
+    "cookies": "Cookies",
+    "cgv": "Verkoopvoorwaarden",
+    "accessibility": "Toegankelijkheid",
+    "followUs": "Volg ons",
+    "allRights": "Alle rechten voorbehouden."
+  },
+  "bookData": {
+    "visage": {
+      "name": "Het aangezicht van God: de zoektocht naar spiritualiteit en transcendentaliteit",
+      "description": "Een boek voor wie God zoekt jenseits van dogma's.",
+      "coverImage": "/images/covers/1-nl.jpg",
+      "numberOfPages": 331,
+      "isbn": "9791035977887",
+      "offers": [
+        {
+          "price": "12.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/het-aangezicht-van-god-de-zoektocht-naar-spiritualiteit-en-transcendentaliteit/paperback/product-xyz123.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz123",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Het_aangezicht_van_God?id=xyz123",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Frans",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Engels",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spaans",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portugees",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Duits",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "5 talen beschikbaar",
+      "hook": "Een boek voor wie God zoekt jenseits van dogma's.",
+      "benefits": [
+        "Persoonlijk geloof, zonder tussenpersoon",
+        "Toegankelijk voor iedereen, waar je ook bent",
+        "14 dagen teruggavegarantie"
+      ],
+      "metaSuffix": "Pagina's"
+    },
+    "trinite": {
+      "name": "De geheimen van de Drievuldigheid eindelijk onthuld: een scherpe kritiek",
+      "description": "Een boek voor wie God zoekt jenseits van dogma's.",
+      "coverImage": "/images/covers/2-nl.jpg",
+      "numberOfPages": 146,
+      "isbn": "9781447566359",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/de-geheimen-van-de-drievuldigheid-eindelijk-onthuld-een-scherpe-kritiek/paperback/product-xyz456.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz456",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_De_geheimen_van_de_Drievuldigheid?id=xyz456",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Frans",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Engels",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spaans",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portugees",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Duits",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "it",
+          "name": "Italiaans",
+          "fmt": "Paperback · Ebook"
+        },
+        {
+          "code": "ru",
+          "name": "Russisch",
+          "fmt": "Бумага · Ebook"
+        },
+        {
+          "code": "zh",
+          "name": "Chinees",
+          "fmt": "纸书 · 电子书"
+        },
+        {
+          "code": "hi",
+          "name": "Hindi",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "9 talen beschikbaar",
+      "hook": "Een boek voor wie God zoekt jenseits van dogma's.",
+      "benefits": [
+        "Persoonlijk geloof, zonder tussenpersoon",
+        "Toegankelijk voor iedereen, waar je ook bent",
+        "14 dagen teruggavegarantie"
+      ],
+      "metaSuffix": "Pagina's"
+    },
+    "combat": {
+      "name": "De laatste strijd: het geloof behouden",
+      "description": "Een boek voor wie God zoekt jenseits van dogma's.",
+      "coverImage": "/images/covers/4-nl.jpg",
+      "numberOfPages": 85,
+      "isbn": "9781445771212",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/de-laatste-strijd-het-geloof-behouden/paperback/product-xyz789.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz789",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_De_laatste_strijd?id=xyz789",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Frans",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Engels",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spaans",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portugees",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Duits",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "hi",
+          "name": "Hindi",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "6 talen beschikbaar",
+      "hook": "Een boek voor wie God zoekt jenseits van dogma's.",
+      "benefits": [
+        "Persoonlijk geloof, zonder tussenpersoon",
+        "Toegankelijk voor iedereen, waar je ook bent",
+        "14 dagen teruggavegarantie"
+      ],
+      "metaSuffix": "Pagina's"
+    },
+    "salut": {
+      "name": "Het mysterie van de Verlossing",
+      "description": "Een boek voor wie God zoekt jenseits van dogma's.",
+      "coverImage": "/images/covers/3-fr.jpg",
+      "numberOfPages": 214,
+      "isbn": "9781326838447",
+      "offers": [
+        {
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/het-mysterie-van-de-verlossing/paperback/product-xyz999.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz999",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Het_mysterie_van_de_Verlossing?id=xyz999",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Frans",
+          "fmt": "Paperback · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "1 taal beschikbaar",
+      "hook": "Een boek voor wie God zoekt jenseits van dogma's.",
+      "benefits": [
+        "Persoonlijk geloof, zonder tussenpersoon",
+        "Toegankelijk voor iedereen, waar je ook bent",
+        "14 dagen teruggavegarantie"
+      ],
+      "metaSuffix": "Pagina's"
+    }
+  },
+  "common": {
+    "home": "Start",
+    "books": "Boeken",
+    "blog": "Blog",
+    "newsletter": "Newsletter",
+    "faq": "Veelgestelde vragen",
+    "contact": "Contact",
+    "breadcrumb": "Broodkruimels",
+    "close": "Sluiten",
+    "loading": "Laden...",
+    "error": "Fout",
+    "retry": "Opnieuw proberen",
+    "search": "Zoeken",
+    "language": "Taal",
+    "theme": "Thema",
+    "darkMode": "Donkere modus",
+    "lightMode": "Lichte modus"
+  },
+  "seo": {
+    "defaultDescription": "Ontdek Kiki en Christ - Christelijke boeken, gebedsblog, spirituele bronnen. Wereldwijde levering."
+  },
+  "partners": {
+    "title": "Word Partner",
+    "subtitle": "Verdien 30% commissie door kwalitatieve christelijke middelen te delen",
+    "benefitsTitle": "Waarom partner worden?",
+    "benefit1Title": "30% Commissie",
+    "benefit1Desc": "Op elke verkoop via je unieke link, levenslang.",
+    "benefit2Title": "Real-time dashboard",
+    "benefit2Desc": "Volg klikken, conversies en opbrengsten live.",
+    "benefit3Title": "Compleet marketingkit",
+    "benefit3Desc": "Banners, e-mails, social visuals, landingpages.",
+    "benefit4Title": "Training & support",
+    "benefit4Desc": "Startgids, best practices, toegewijde support.",
+    "benefit5Title": "Maandelijkse uitbetalingen",
+    "benefit5Desc": "Automatische uitbetaling vanaf €50, PayPal of overschrijving.",
+    "benefit6Title": "Internationaal",
+    "benefit6Desc": "Programma open in 50+ landen, multi-valuta.",
+    "signupTitle": "Gratis aanmelden",
+    "emailLabel": "Email",
+    "nameLabel": "Volledige naam",
+    "websiteLabel": "Website / Socials",
+    "countryLabel": "Land",
+    "countryFR": "Frankrijk",
+    "countryBE": "België",
+    "countryCH": "Zwitserland",
+    "countryCA": "Canada",
+    "countryUS": "Verenigde Staten",
+    "countryOther": "Anders",
+    "termsText": "Ik accepteer de <a href=\"/conditions-generales-affiliation/\" target=\"_blank\">programmavoorwaarden</a> en het <a href=\"/politique-confidentialite/\" target=\"_blank\">privacybeleid</a>.",
+    "submitBtn": "Gratis Partner Worden",
+    "noSpam": "Geen verplichting • Direct annuleren • Geen spam",
+    "kitTitle": "Je kant-en-klaar marketingkit",
+    "kit1Title": "Advertentiebanners",
+    "kit1Desc": "7 formaten (300x250, 728x90, 320x100, 1080x1080, 1080x1920, 1200x628, 1920x1080)",
+    "kit2Title": "E-mailtemplates",
+    "kit2Desc": "5 gereed sequences: welkom, educatie, promo, follow-up, getuigenis.",
+    "kit3Title": "Social media visuals",
+    "kit3Desc": "Instagram posts, Stories, Facebook, LinkedIn, Twitter/X, Pinterest.",
+    "kit4Title": "Landingpages",
+    "kit4Desc": "Conversie-geoptimaliseerde opvangpagina's, aanpasbaar met je link.",
+    "kitDownload": "Downloaden",
+    "faqTitle": "Partner FAQ",
+    "testimonialsTitle": "Zeggen het beter"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "We horen graag van je. Gegarandeerd antwoord binnen 48u.",
+    "nameLabel": "Naam",
+    "emailLabel": "Email",
+    "subjectLabel": "Onderwerp",
+    "subjectQuestion": "Algemene vraag",
+    "subjectTestimony": "Getuigenis",
+    "subjectPartnership": "Partnerschap / Affiliatie",
+    "subjectSupport": "Technische support",
+    "subjectPress": "Pers / Media",
+    "subjectOther": "Anders",
+    "messageLabel": "Bericht",
+    "messagePlaceholder": "Je bericht...",
+    "submitBtn": "Verstuur bericht",
+    "privacyNote": "Je gegevens worden nooit verkocht. <a href=\"/politique-confidentialite/\">Privacybeleid</a>.",
+    "infoTitle": "Andere manieren om ons te bereiken",
+    "emailTitle": "Email",
+    "emailNote": "Antwoord binnen 48 werkuren",
+    "addressTitle": "Postadres",
+    "addressNote": "Voor post en retourneringen",
+    "phoneTitle": "Telefoon",
+    "phoneNote": "Ma-Vr 9-17u (Parijse tijd)",
+    "socialTitle": "Volg ons",
+    "faqTitle": "Veelgestelde vragen contact"
+  },
+  "nav": {
+    "home": "Start",
+    "books": "Boeken",
+    "partners": "Partners",
+    "contact": "Contact"
+  }
+}

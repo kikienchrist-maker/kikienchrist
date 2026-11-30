@@ -1,0 +1,19 @@
+---
+// src/components/schema/BookSchema.astro — Schema Book + Product pour pages livres
+// Usage: <BookSchema bookNumber={1} lang="fr" canonicalUrl="..." />
+
+import { createKikiBook } from '../../lib/schema';
+
+interface Props {
+  bookNumber: 1 | 2 | 3 | 4;
+  lang: 'fr' | 'en' | 'es' | 'pt' | 'de' | 'it' | 'nl' | 'pl' | 'ar' | 'ru' | 'zh' | 'hi';
+  canonicalUrl: string;
+}
+
+const { bookNumber, lang, canonicalUrl } = Astro.props;
+
+const bookSchema = createKikiBook(bookNumber, lang);
+const jsonLd = JSON.stringify(bookSchema, null, 2);
+---
+
+<script type="application/ld+json" set:html={jsonLd}></script>

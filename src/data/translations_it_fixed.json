@@ -1,0 +1,499 @@
+{
+  "lang": "it",
+  "dir": "ltr",
+  "name": "Italiano",
+  "meta": {
+    "title": "Libri cristiani per rafforzare la tua fede — Kiki en Christ",
+    "description": "Quattro libri per chi cerca Dio oltre il dogma. Brossura, ebook e audio, in italiano e fino a 9 lingue. Consegna in 3-5 giorni.",
+    "ogTitle": "Libri cristiani per rafforzare la tua fede — Kiki en Christ",
+    "ogDescription": "Quattro libri per chi cerca Dio oltre il dogma. Brossura, ebook e audio, in italiano e fino a 9 lingue. Consegna in 3-5 giorni."
+  },
+  "hero": {
+    "eyebrow": "Novità",
+    "title": "Libri per chi cerca Dio oltre il dogma",
+    "subtitle": "Quattro libri indipendenti. Brossura, ebook e audio. Disponibili in 9 lingue.",
+    "ctaText": "Scopri i libri",
+    "ctaHref": "#libri",
+    "secondaryCtaText": "Ottieni la guida gratis",
+    "secondaryCtaHref": "#newsletter"
+  },
+  "bandeau": {
+    "paper": "Brossura",
+    "ebook": "Ebook",
+    "audio": "Audio"
+  },
+  "books": {
+    "title": "I Nostri Libri",
+    "subtitle": "Libri per nutrire la tua fede e approfondire il tuo cammino con Dio",
+    "badge": "Bestseller",
+    "pages": "Pagine",
+    "isbn": "ISBN",
+    "published": "Pubblicato il",
+    "benefitsLabel": "Punti chiave",
+    "ebookBtn": "E-book (PDF/EPUB)",
+    "paperBtn": "Brossura",
+    "instant": "Download istantaneo",
+    "delivery": "Consegna 5-10 giorni",
+    "guarantee": "Garanzia 14 giorni",
+    "whyTitle": "Perché scegliere i nostri libri?",
+    "why1Title": "Fondamento biblico",
+    "why1Text": "Ogni libro è profondamente radicato nelle Scritture, per una teologia solida e accessibile.",
+    "why2Title": "Vita pratica",
+    "why2Text": "Insegnamenti applicabili al quotidiano per trasformare il tuo cammino con Cristo.",
+    "why3Title": "Comunità",
+    "why3Text": "Unisciti a migliaia di lettori che crescono insieme nella fede.",
+    "faqTitle": "Domande frequenti sui nostri libri",
+    "testimonialsTitle": "Cosa dicono i nostri lettori",
+    "seriesPrefix": "Libro",
+    "benefits": [
+      "Fede personale, senza intermediari",
+      "Accessibile a tutti, ovunque tu sia",
+      "Garanzia di rimborso 14 giorni"
+    ]
+  },
+  "newsletter": {
+    "title": "Ricevi « 7 preghiere » gratis",
+    "description": "Una guida PDF per iniziare a pregare, specialmente quando non sai da dove cominciare.",
+    "placeholder": "La tua email",
+    "buttonText": "Voglio la guida",
+    "tinyText": "Niente spam. Disiscrizione in 1 clic. I tuoi dati restano privati."
+  },
+  "faq": {
+    "title": "Domande frequenti",
+    "items": [
+      {
+        "question": "Questi libri sono legati a una confessione specifica?",
+        "answer": "No. Si rivolgono a chiunque cerchi Dio oltre le etichette confessionali."
+      },
+      {
+        "question": "Possono essere letti in qualsiasi ordine?",
+        "answer": "Sì. Ogni opera è autonoma. Inizia da quella che risuona con la tua domanda attuale."
+      },
+      {
+        "question": "Esistono in brossura?",
+        "answer": "Sì, su Lulu. Ebook su Payhip. Audio su Google Play. I link sono in ogni scheda."
+      },
+      {
+        "question": "Le traduzioni sono fedeli?",
+        "answer": "Ogni versione è revisionata da un madrelingua. Si preserva il senso teologico."
+      }
+    ]
+  },
+  "cta": {
+    "text": "Pronto a iniziare il tuo cammino? Scegli il libro che risuona — il primo passo cambia tutto.",
+    "buttonText": "Vedi i 4 libri",
+    "buttonHref": "#libri"
+  },
+  "footer": {
+    "nav": {
+      "home": "Home",
+      "books": "Libri",
+      "partners": "Partner",
+      "contact": "Contatto"
+    },
+    "social": [
+      "Instagram",
+      "Pinterest"
+    ],
+    "availability": "Libri disponibili in brossura, ebook e audio.",
+    "copyright": "Kiki en Christ. Tutti i diritti riservati.",
+    "tagline": "Prega, medita, cresci nella fede",
+    "navigation": "Navigazione",
+    "siteLinks": "Il Sito",
+    "legal": "Note Legali",
+    "mentionsLegales": "Note Legali",
+    "privacy": "Privacy",
+    "cookies": "Cookie",
+    "cgv": "Termini di Vendita",
+    "accessibility": "Accessibilità",
+    "followUs": "Seguici",
+    "allRights": "Tutti i diritti riservati."
+  },
+  "bookData": {
+    "visage": {
+      "name": "Il volto di Dio: la ricerca della spiritualità e della trascendenza",
+      "description": "Un libro per chi cerca Dio oltre il dogma.",
+      "coverImage": "/images/covers/1-it.jpg",
+      "numberOfPages": 331,
+      "isbn": "9791035977887",
+      "offers": [
+        {
+          "price": "12.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/il-volto-di-dio-la-ricerca-della-spiritualita-e-della-trascendenza/paperback/product-xyz123.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz123",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Il_volto_di_Dio?id=xyz123",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Francese",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Inglese",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spagnolo",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portoghese",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Tedesco",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "5 lingue disponibili",
+      "hook": "Un libro per chi cerca Dio oltre il dogma.",
+      "benefits": [
+        "Fede personale, senza intermediari",
+        "Accessibile a tutti, ovunque tu sia",
+        "Garanzia di rimborso 14 giorni"
+      ],
+      "metaSuffix": "Pagine"
+    },
+    "trinite": {
+      "name": "I segreti della Trinità finalmente rivelati: una critica incisiva",
+      "description": "Un libro per chi cerca Dio oltre il dogma.",
+      "coverImage": "/images/covers/2-it.jpg",
+      "numberOfPages": 146,
+      "isbn": "9781447566359",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/i-segreti-della-trinita-finalmente-rivelati-una-critica-incisiva/paperback/product-xyz456.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz456",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_I_segreti_della_Trinita?id=xyz456",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Francese",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Inglese",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spagnolo",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portoghese",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Tedesco",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "it",
+          "name": "Italiano",
+          "fmt": "Brossura · Ebook"
+        },
+        {
+          "code": "ru",
+          "name": "Russo",
+          "fmt": "Бумага · Ebook"
+        },
+        {
+          "code": "zh",
+          "name": "Cinese",
+          "fmt": "纸书 · 电子书"
+        },
+        {
+          "code": "hi",
+          "name": "Hindi",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "9 lingue disponibili",
+      "hook": "Un libro per chi cerca Dio oltre il dogma.",
+      "benefits": [
+        "Fede personale, senza intermediari",
+        "Accessibile a tutti, ovunque tu sia",
+        "Garanzia di rimborso 14 giorni"
+      ],
+      "metaSuffix": "Pagine"
+    },
+    "combat": {
+      "name": "L'ultima battaglia: mantenere la fede",
+      "description": "Un libro per chi cerca Dio oltre il dogma.",
+      "coverImage": "/images/covers/4-it.jpg",
+      "numberOfPages": 85,
+      "isbn": "9781445771212",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/lultima-battaglia-mantenere-la-fede/paperback/product-xyz789.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz789",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Lultima_battaglia?id=xyz789",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Francese",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "en",
+          "name": "Inglese",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "Spagnolo",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "pt",
+          "name": "Portoghese",
+          "fmt": "Brossura · Ebook · Audio"
+        },
+        {
+          "code": "de",
+          "name": "Tedesco",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "hi",
+          "name": "Hindi",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "6 lingue disponibili",
+      "hook": "Un libro per chi cerca Dio oltre il dogma.",
+      "benefits": [
+        "Fede personale, senza intermediari",
+        "Accessibile a tutti, ovunque tu sia",
+        "Garanzia di rimborso 14 giorni"
+      ],
+      "metaSuffix": "Pagine"
+    },
+    "salut": {
+      "name": "Il mistero della Salvezza",
+      "description": "Un libro per chi cerca Dio oltre il dogma.",
+      "coverImage": "/images/covers/3-fr.jpg",
+      "numberOfPages": 214,
+      "isbn": "9781326838447",
+      "offers": [
+        {
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/il-mistero-della-salvezza/paperback/product-xyz999.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz999",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_Il_mistero_della_Salvezza?id=xyz999",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "Francese",
+          "fmt": "Brossura · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "1 lingua disponibile",
+      "hook": "Un libro per chi cerca Dio oltre il dogma.",
+      "benefits": [
+        "Fede personale, senza intermediari",
+        "Accessibile a tutti, ovunque tu sia",
+        "Garanzia di rimborso 14 giorni"
+      ],
+      "metaSuffix": "Pagine"
+    }
+  },
+  "common": {
+    "home": "Home",
+    "books": "Libri",
+    "blog": "Blog",
+    "newsletter": "Newsletter",
+    "faq": "Domande frequenti",
+    "contact": "Contatto",
+    "breadcrumb": "Briciole di pane",
+    "close": "Chiudi",
+    "loading": "Caricamento...",
+    "error": "Errore",
+    "retry": "Riprova",
+    "search": "Cerca",
+    "language": "Lingua",
+    "theme": "Tema",
+    "darkMode": "Modalità scura",
+    "lightMode": "Modalità chiara"
+  },
+  "seo": {
+    "defaultDescription": "Scopri Kiki en Christ - Libri cristiani, blog di preghiera, risorse spirituali. Spedizione mondiale."
+  },
+  "partners": {
+    "title": "Diventa Partner",
+    "subtitle": "Guadagna il 30% di commissione condividendo risorse cristiane di qualità",
+    "benefitsTitle": "Perché diventare partner?",
+    "benefit1Title": "30% Commissione",
+    "benefit1Desc": "Su ogni vendita generata tramite il tuo link unico, a vita.",
+    "benefit2Title": "Dashboard in tempo reale",
+    "benefit2Desc": "Monitora clic, conversioni e entrate in diretta.",
+    "benefit3Title": "Kit marketing completo",
+    "benefit3Desc": "Banner, email, visual per social, landing page.",
+    "benefit4Title": "Formazione e supporto",
+    "benefit4Desc": "Guida all'avvio, best practice, supporto dedicato.",
+    "benefit5Title": "Pagamenti mensili",
+    "benefit5Desc": "Pagamento automatico da 50€, PayPal o bonifico.",
+    "benefit6Title": "Internazionale",
+    "benefit6Desc": "Programma aperto in 50+ paesi, multi-valuta.",
+    "signupTitle": "Registrati gratis",
+    "emailLabel": "Email",
+    "nameLabel": "Nome completo",
+    "websiteLabel": "Sito web / Social",
+    "countryLabel": "Paese",
+    "countryFR": "Francia",
+    "countryBE": "Belgio",
+    "countryCH": "Svizzera",
+    "countryCA": "Canada",
+    "countryUS": "Stati Uniti",
+    "countryOther": "Altro",
+    "termsText": "Accetto i <a href=\"/conditions-generales-affiliation/\" target=\"_blank\">termini del programma</a> e la <a href=\"/politique-confidentialite/\" target=\"_blank\">politica sulla privacy</a>.",
+    "submitBtn": "Diventa Partner Gratis",
+    "noSpam": "Nessun impegno • Cancellazione istantanea • Niente spam",
+    "kitTitle": "Il tuo kit marketing pronto all'uso",
+    "kit1Title": "Banner pubblicitari",
+    "kit1Desc": "7 formati (300x250, 728x90, 320x100, 1080x1080, 1080x1920, 1200x628, 1920x1080)",
+    "kit2Title": "Template email",
+    "kit2Desc": "5 sequenze pronte: benvenuto, educazione, promo, follow-up, testimonianza.",
+    "kit3Title": "Visual per social media",
+    "kit3Desc": "Post Instagram, Stories, Facebook, LinkedIn, Twitter/X, Pinterest.",
+    "kit4Title": "Landing page",
+    "kit4Desc": "Pagine di cattura ottimizzate, personalizzabili con il tuo link.",
+    "kitDownload": "Scarica",
+    "faqTitle": "FAQ Partner",
+    "testimonialsTitle": "Lo dicono meglio loro"
+  },
+  "contact": {
+    "title": "Contatto",
+    "subtitle": "Saremmo felici di sentirti. Risposta garantita entro 48h.",
+    "nameLabel": "Nome",
+    "emailLabel": "Email",
+    "subjectLabel": "Oggetto",
+    "subjectQuestion": "Domanda generale",
+    "subjectTestimony": "Testimonianza",
+    "subjectPartnership": "Partnership / Affiliazione",
+    "subjectSupport": "Supporto tecnico",
+    "subjectPress": "Stampa / Media",
+    "subjectOther": "Altro",
+    "messageLabel": "Messaggio",
+    "messagePlaceholder": "Il tuo messaggio...",
+    "submitBtn": "Invia messaggio",
+    "privacyNote": "I tuoi dati non vengono mai venduti. <a href=\"/politique-confidentialite/\">Politica sulla privacy</a>.",
+    "infoTitle": "Altri modi per contattarci",
+    "emailTitle": "Email",
+    "emailNote": "Risposta entro 48h lavorative",
+    "addressTitle": "Indirizzo postale",
+    "addressNote": "Per corrispondenza e resi",
+    "phoneTitle": "Telefono",
+    "phoneNote": "Lun-Ven 9-17 (ora di Parigi)",
+    "socialTitle": "Seguici",
+    "faqTitle": "Domande frequenti contatto"
+  },
+  "nav": {
+    "home": "Home",
+    "books": "Libri",
+    "partners": "Partner",
+    "contact": "Contatto"
+  }
+}

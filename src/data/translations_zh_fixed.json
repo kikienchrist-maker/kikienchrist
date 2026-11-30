@@ -1,0 +1,499 @@
+{
+  "lang": "zh",
+  "dir": "ltr",
+  "name": "中文",
+  "meta": {
+    "title": "坚固信心的基督教书籍 — Kiki en Christ",
+    "description": "四本为超越教条寻求神的人而写的书。平装、电子书和有声书，提供中文及多达 9 种语言。3-5 天送达。",
+    "ogTitle": "坚固信心的基督教书籍 — Kiki en Christ",
+    "ogDescription": "四本为超越教条寻求神的人而写的书。平装、电子书和有声书，提供中文及多达 9 种语言。3-5 天送达。"
+  },
+  "hero": {
+    "eyebrow": "新书",
+    "title": "为超越教条寻求神的人而写的书",
+    "subtitle": "四本独立的书。平装、电子书和有声书。提供 9 种语言版本。",
+    "ctaText": "探索书籍",
+    "ctaHref": "#书籍",
+    "secondaryCtaText": "获取免费指南",
+    "secondaryCtaHref": "#通讯"
+  },
+  "bandeau": {
+    "paper": "平装书",
+    "ebook": "电子书",
+    "audio": "有声书"
+  },
+  "books": {
+    "title": "我们的书籍",
+    "subtitle": "滋养信心、深化与神关系的书籍",
+    "badge": "畅销书",
+    "pages": "页",
+    "isbn": "ISBN",
+    "published": "出版日期",
+    "benefitsLabel": "核心要点",
+    "ebookBtn": "电子书 (PDF/EPUB)",
+    "paperBtn": "平装书",
+    "instant": "即时下载",
+    "delivery": "5-10 天送达",
+    "guarantee": "14 天保证",
+    "whyTitle": "为什么选择我们的书？",
+    "why1Title": "圣经根基",
+    "why1Text": "每本书深植圣经，提供扎实且易懂的神学。",
+    "why2Title": "实践生活",
+    "why2Text": "可应用于日常生活的教导，改变你与基督同行的路程。",
+    "why3Title": "群体",
+    "why3Text": "加入数千位一同在信仰中成长的读者。",
+    "faqTitle": "关于我们书籍的常见问题",
+    "testimonialsTitle": "读者评价",
+    "seriesPrefix": "第",
+    "benefits": [
+      "个人信仰，无中介",
+      "人人可得，无论身在何处",
+      "14 天退款保证"
+    ]
+  },
+  "newsletter": {
+    "title": "免费获得 « 7 个祷告 »",
+    "description": "开始祷告的 PDF 指南，特别适合不知从何开始的时候。",
+    "placeholder": "您的邮箱",
+    "buttonText": "我要指南",
+    "tinyText": "无垃圾邮件。一键退订。您的数据保持私密。"
+  },
+  "faq": {
+    "title": "常见问题",
+    "items": [
+      {
+        "question": "这些书是否与特定教派相关？",
+        "answer": "不。它们面向所有超越教派标签寻求神的人。"
+      },
+      {
+        "question": "可以按任意顺序阅读吗？",
+        "answer": "可以。每部作品独立自主。从与您当下问题共鸣的那本开始。"
+      },
+      {
+        "question": "有平装版吗？",
+        "answer": "有，在 Lulu。电子书在 Payhip。有声书在 Google Play。链接在每个描述中。"
+      },
+      {
+        "question": "翻译是否忠实？",
+        "answer": "每个版本由母语人士审核。神学含义得以保留。"
+      }
+    ]
+  },
+  "cta": {
+    "text": "准备好开始您的旅程？选择共鸣的那本书 — 第一步改变一切。",
+    "buttonText": "查看 4 本书",
+    "buttonHref": "#书籍"
+  },
+  "footer": {
+    "nav": {
+      "home": "首页",
+      "books": "书籍",
+      "partners": "合作伙伴",
+      "contact": "联系"
+    },
+    "social": [
+      "Instagram",
+      "Pinterest"
+    ],
+    "availability": "书籍提供平装、电子书和有声书格式。",
+    "copyright": "Kiki en Christ. 保留所有权利。",
+    "tagline": "祷告、默想、在信仰中成长",
+    "navigation": "导航",
+    "siteLinks": "网站",
+    "legal": "法律声明",
+    "mentionsLegales": "法律声明",
+    "privacy": "隐私",
+    "cookies": "Cookies",
+    "cgv": "销售条款",
+    "accessibility": "无障碍",
+    "followUs": "关注我们",
+    "allRights": "保留所有权利。"
+  },
+  "bookData": {
+    "visage": {
+      "name": "神的面容：对灵性与超越的追寻",
+      "description": "为超越教条寻求神的人而写的书。",
+      "coverImage": "/images/covers/1-zh.jpg",
+      "numberOfPages": 331,
+      "isbn": "9791035977887",
+      "offers": [
+        {
+          "price": "12.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/神的面容-对灵性与超越的追寻/paperback/product-xyz123.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz123",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_神的面容?id=xyz123",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "法语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "en",
+          "name": "英语",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "西班牙语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "pt",
+          "name": "葡萄牙语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "de",
+          "name": "德语",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "5 种语言可用",
+      "hook": "为超越教条寻求神的人而写的书。",
+      "benefits": [
+        "个人信仰，无中介",
+        "人人可得，无论身在何处",
+        "14 天退款保证"
+      ],
+      "metaSuffix": "页"
+    },
+    "trinite": {
+      "name": "三位一体的秘密终于揭晓：辛辣评论",
+      "description": "为超越教条寻求神的人而写的书。",
+      "coverImage": "/images/covers/2-zh.jpg",
+      "numberOfPages": 146,
+      "isbn": "9781447566359",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/三位一体的秘密终于揭晓-辛辣评论/paperback/product-xyz456.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz456",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_三位一体的秘密终于揭晓?id=xyz456",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "法语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "en",
+          "name": "英语",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "西班牙语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "pt",
+          "name": "葡萄牙语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "de",
+          "name": "德语",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "it",
+          "name": "意大利语",
+          "fmt": "平装 · 电子书"
+        },
+        {
+          "code": "ru",
+          "name": "俄语",
+          "fmt": "Бумага · Электронная книга"
+        },
+        {
+          "code": "zh",
+          "name": "中文",
+          "fmt": "平装 · 电子书"
+        },
+        {
+          "code": "hi",
+          "name": "印地语",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "9 种语言可用",
+      "hook": "为超越教条寻求神的人而写的书。",
+      "benefits": [
+        "个人信仰，无中介",
+        "人人可得，无论身在何处",
+        "14 天退款保证"
+      ],
+      "metaSuffix": "页"
+    },
+    "combat": {
+      "name": "最后的战役：坚守信仰",
+      "description": "为超越教条寻求神的人而写的书。",
+      "coverImage": "/images/covers/4-zh.jpg",
+      "numberOfPages": 85,
+      "isbn": "9781445771212",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/最后的战役-坚守信仰/paperback/product-xyz789.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz789",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_最后的战役?id=xyz789",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "法语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "en",
+          "name": "英语",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "西班牙语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "pt",
+          "name": "葡萄牙语",
+          "fmt": "平装 · 电子书 · 有声书"
+        },
+        {
+          "code": "de",
+          "name": "德语",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "hi",
+          "name": "印地语",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "6 种语言可用",
+      "hook": "为超越教条寻求神的人而写的书。",
+      "benefits": [
+        "个人信仰，无中介",
+        "人人可得，无论身在何处",
+        "14 天退款保证"
+      ],
+      "metaSuffix": "页"
+    },
+    "salut": {
+      "name": "救赎的奥秘",
+      "description": "为超越教条寻求神的人而写的书。",
+      "coverImage": "/images/covers/3-fr.jpg",
+      "numberOfPages": 214,
+      "isbn": "9781326838447",
+      "offers": [
+        {
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/救赎的奥秘/paperback/product-xyz999.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz999",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_救赎的奥秘?id=xyz999",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "法语",
+          "fmt": "平装 · 电子书 · 有声书"
+        }
+      ],
+      "languagesLabel": "1 种语言可用",
+      "hook": "为超越教条寻求神的人而写的书。",
+      "benefits": [
+        "个人信仰，无中介",
+        "人人可得，无论身在何处",
+        "14 天退款保证"
+      ],
+      "metaSuffix": "页"
+    }
+  },
+  "common": {
+    "home": "首页",
+    "books": "书籍",
+    "blog": "博客",
+    "newsletter": "通讯",
+    "faq": "常见问题",
+    "contact": "联系",
+    "breadcrumb": "面包屑",
+    "close": "关闭",
+    "loading": "加载中...",
+    "error": "错误",
+    "retry": "重试",
+    "search": "搜索",
+    "language": "语言",
+    "theme": "主题",
+    "darkMode": "深色模式",
+    "lightMode": "浅色模式"
+  },
+  "seo": {
+    "defaultDescription": "发现 Kiki en Christ - 基督教书籍、祷告博客、属灵资源。全球配送。"
+  },
+  "partners": {
+    "title": "成为合作伙伴",
+    "subtitle": "通过分享优质基督教资源赚取 30% 佣金",
+    "benefitsTitle": "为什么成为合作伙伴？",
+    "benefit1Title": "30% 佣金",
+    "benefit1Desc": "通过您的专属链接产生的每笔销售，终身享受。",
+    "benefit2Title": "实时仪表盘",
+    "benefit2Desc": "实时追踪点击、转化和收益。",
+    "benefit3Title": "完整营销工具包",
+    "benefit3Desc": "横幅、邮件、社交媒体视觉素材、登录页。",
+    "benefit4Title": "培训与支持",
+    "benefit4Desc": "入门指南、最佳实践、专属支持。",
+    "benefit5Title": "月度付款",
+    "benefit5Desc": "自动付款，最低 50€，PayPal 或银行转账。",
+    "benefit6Title": "国际化",
+    "benefit6Desc": "项目在 50+ 国家开放，多货币支持。",
+    "signupTitle": "免费注册",
+    "emailLabel": "邮箱",
+    "nameLabel": "全名",
+    "websiteLabel": "网站 / 社交媒体",
+    "countryLabel": "国家",
+    "countryFR": "法国",
+    "countryBE": "比利时",
+    "countryCH": "瑞士",
+    "countryCA": "加拿大",
+    "countryUS": "美国",
+    "countryOther": "其他",
+    "termsText": "我接受 <a href=\"/conditions-generales-affiliation/\" target=\"_blank\">计划条款</a> 和 <a href=\"/politique-confidentialite/\" target=\"_blank\">隐私政策</a>。",
+    "submitBtn": "免费成为合作伙伴",
+    "noSpam": "无承诺 • 即时取消 • 无垃圾邮件",
+    "kitTitle": "您的即用型营销工具包",
+    "kit1Title": "广告横幅",
+    "kit1Desc": "7 种格式 (300x250, 728x90, 320x100, 1080x1080, 1080x1920, 1200x628, 1920x1080)",
+    "kit2Title": "邮件模板",
+    "kit2Desc": "5 个现成序列：欢迎、教育、推广、跟进、见证。",
+    "kit3Title": "社交媒体视觉素材",
+    "kit3Desc": "Instagram 帖子、Stories、Facebook、LinkedIn、Twitter/X、Pinterest。",
+    "kit4Title": "登录页",
+    "kit4Desc": "针对转化优化的着陆页，可用您的链接自定义。",
+    "kitDownload": "下载",
+    "faqTitle": "合作伙伴常见问题",
+    "testimonialsTitle": "他们更能说明问题"
+  },
+  "contact": {
+    "title": "联系",
+    "subtitle": "我们乐意倾听您的声音。保证 48 小时内回复。",
+    "nameLabel": "姓名",
+    "emailLabel": "邮箱",
+    "subjectLabel": "主题",
+    "subjectQuestion": "一般问题",
+    "subjectTestimony": "见证",
+    "subjectPartnership": "合作伙伴关系 / 联盟",
+    "subjectSupport": "技术支持",
+    "subjectPress": "媒体 / 新闻",
+    "subjectOther": "其他",
+    "messageLabel": "消息",
+    "messagePlaceholder": "您的消息...",
+    "submitBtn": "发送消息",
+    "privacyNote": "您的数据绝不出售。 <a href=\"/politique-confidentialite/\">隐私政策</a>。",
+    "infoTitle": "其他联系方式",
+    "emailTitle": "邮箱",
+    "emailNote": "48 个工作小时内回复",
+    "addressTitle": "邮寄地址",
+    "addressNote": "用于信函和退货",
+    "phoneTitle": "电话",
+    "phoneNote": "周一至周五 9-17 (巴黎时间)",
+    "socialTitle": "关注我们",
+    "faqTitle": "联系常见问题"
+  },
+  "nav": {
+    "home": "首页",
+    "books": "书籍",
+    "partners": "合作伙伴",
+    "contact": "联系"
+  }
+}

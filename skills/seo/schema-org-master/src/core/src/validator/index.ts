@@ -524,7 +524,11 @@ function hasField(obj: Record<string, unknown>, path: string): boolean {
       const remainingPath = parts.slice(i + 1).join('.');
       return validItems.some(item => hasField(item as Record<string, unknown>, remainingPath));
     }
-    current = (current as Record<string, unknown>)[part];
+    const currentObj = current as Record<string, unknown>;
+    if (!(part in currentObj)) {
+      return false;
+    }
+    current = currentObj[part];
   }
 
   return current !== undefined && current !== null;

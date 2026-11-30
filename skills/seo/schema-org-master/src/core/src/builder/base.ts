@@ -55,7 +55,7 @@ export abstract class BaseBuilder<T extends SupportedSchemaType> {
    * Crée une NOUVELLE instance avec données mises à jour (immutabilité)
    * @param updates Propriétés à mettre à jour
    */
-  protected clone<U extends Partial<T>>(updates: U): this {
+  protected clone(updates: Partial<Record<string, unknown>>): this {
     const newData = { ...this.state.data, ...updates } as T;
     const newInstance = Object.create(Object.getPrototypeOf(this));
     newInstance.state = {
@@ -71,7 +71,7 @@ export abstract class BaseBuilder<T extends SupportedSchemaType> {
 
   /** Définit l'ID canonique (@id) */
   withId(id: string): this {
-    return this.clone({ '@id': id } as Partial<T>);
+    return this.clone({ '@id': id });
   }
 
   /** Définit la langue du contenu (@language dans @context) */
@@ -79,39 +79,39 @@ export abstract class BaseBuilder<T extends SupportedSchemaType> {
     return this.clone({
       inLanguage: lang,
       '@context': { ...this.state.context, '@language': lang },
-    } as Partial<T>);
+    });
   }
 
   /** Ajoute une description */
   describedAs(description: string): this {
-    return this.clone({ description } as Partial<T>);
+    return this.clone({ description });
   }
 
   /** Ajoute un nom alternatif */
   alsoKnownAs(...names: string[]): this {
-    return this.clone({ alternateName: names } as Partial<T>);
+    return this.clone({ alternateName: names });
   }
 
   /** Ajoute des mots-clés */
   withKeywords(...keywords: string[]): this {
-    return this.clone({ keywords } as Partial<T>);
+    return this.clone({ keywords });
   }
 
   /** Ajoute une image (URL ou array) */
   withImage(image: string | string[]): this {
-    return this.clone({ image } as Partial<T>);
+    return this.clone({ image });
   }
 
   /** Ajoute une URL canonique */
   withUrl(url: string): this {
-    return this.clone({ url } as Partial<T>);
+    return this.clone({ url });
   }
 
   /** Ajoute @context custom */
   withContext(context: Partial<JsonLdContext>): this {
     return this.clone({
       '@context': { ...this.state.context, ...context },
-    } as Partial<T>);
+    });
   }
 
   // ========================================================================

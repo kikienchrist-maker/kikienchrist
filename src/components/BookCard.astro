@@ -40,17 +40,62 @@ interface Props {
 
 const book = Astro.props.book;
 const isEven = Astro.props.isEven ?? false;
-const seriesPrefix = Astro.props.seriesPrefix ?? "Livre";
-const hook = Astro.props.hook ?? "Un livre pour ceux qui cherchent Dieu au-delà des dogmes.";
-const benefits = Astro.props.benefits ?? [
-  "Une foi personnelle, sans intermédiaire",
-  "Accessible à tous, où que vous soyez",
-  "Garantie satisfait ou remboursé 30 jours"
-];
-const metaSuffix = Astro.props.metaSuffix ?? "pages";
-const languagesLabel = Astro.props.languagesLabel ?? "Langues disponibles";
-const languages = Astro.props.languages ?? [];
-const currentPageLang = Astro.props.currentPageLang ?? 'fr';
+const seriesPrefix = Astro.props.seriesPrefix;
+const hook = Astro.props.hook;
+const benefits = Astro.props.benefits;
+const metaSuffix = Astro.props.metaSuffix;
+const languagesLabel = Astro.props.languagesLabel;
+const languages = Astro.props.languages;
+const currentPageLang = Astro.props.currentPageLang;
+
+// Utiliser l'image localisée selon la langue de la page
+// Stratégie : couverture dédiée si existe, sinon fallback EN (livres 1-3) ou FR (livre 4)
+const localizedImageMap: Record<string, Record<string, string>> = {
+  // Visage (id: visage) - dédiées: de, en, es, pt, fr | fallback EN pour it, nl, pl, ar, ru, zh, hi
+  visage: {
+    de: '/images/books/visage-de.jpg',
+    en: '/images/books/visage-en.jpg',
+    es: '/images/books/visage-es.jpg',
+    pt: '/images/books/visage-pt.jpg',
+    fr: '/images/books/visage-fr.jpg',
+  },
+  // Trinité (id: trinite) - dédiées: de, en, es, pt, it, zh, hi, ru, fr | fallback EN pour nl, pl, ar
+  trinite: {
+    de: '/images/books/trinite-de.jpg',
+    en: '/images/books/trinite-en.jpg',
+    es: '/images/books/trinite-es.jpg',
+    pt: '/images/books/trinite-pt.jpg',
+    it: '/images/books/trinite-it.jpg',
+    zh: '/images/books/trinite-zh.jpg',
+    hi: '/images/books/trinite-hi.jpg',
+    ru: '/images/books/trinite-ru.jpg',
+    fr: '/images/books/trinite-fr.png',
+  },
+  // Combat/Garder la Foi (id: combat) - dédiées: de, en, es, hi, pt, fr | fallback EN pour it, nl, pl, ar, ru, zh
+  combat: {
+    de: '/images/books/combat-de.jpg',
+    en: '/images/books/combat-en.jpg',
+    es: '/images/books/combat-es.jpg',
+    hi: '/images/books/combat-hi.jpg',
+    pt: '/images/books/combat-pt.jpg',
+    fr: '/images/books/combat-fr.jpg',
+  },
+  // Salut/Mystère du Salut (id: salut) - seulement FR | fallback FR pour toutes les autres langues
+  salut: {
+    fr: '/images/books/salut-fr.jpg',
+  },
+};
+
+function getBookImage(bookId: string, lang: string): string {
+  const map = localizedImageMap[bookId];
+  if (!map) return book.image; // fallback original
+  if (map[lang]) return map[lang];
+  // Fallback: EN pour livres 1-3, FR pour livre 4
+  if (bookId === 'salut') return map.fr || book.image;
+  return map.en || map.fr || book.image;
+}
+
+const bookImage = getBookImage(book.id, currentPageLang);
 
 // Drapeaux par code langue
 const LANG_FLAGS: Record<string, string> = {
@@ -126,15 +171,18 @@ const availableFormats = formats.filter(f => f.priceRaw !== null && f.url);
 const availableLangs = languages.filter(l => LANG_FLAGS[l.code]);
 ---
 
-<article class="bq-card" data-book-id={book.id} id={book.id}>
-  <img
-    class="bq-card-image"
-    src={book.image}
-    alt={`Couverture : ${book.name}`}
-    loading={book.position === 1 ? "eager" : "lazy"}
-    width={undefined}
-    height={undefined}
-  />
+<article class="bq-card" data-book-id={book.id} id={book.id} style="--card-index: {book.position};">
+  <div class="bq-card-image-wrapper">
+    <img
+      class="bq-card-image"
+      src={bookImage}
+      alt={`Couverture : ${book.name}`}
+      loading={book.position === 1 ? "eager" : "lazy"}
+      width={undefined}
+      height={undefined}
+    />
+    <div class="bq-card-image-glow" aria-hidden="true"></div>
+  </div>
 
   <div class="bq-card-content">
     <span class="bq-badge">{seriesPrefix} {book.position}</span>
@@ -281,16 +329,80 @@ const availableLangs = languages.filter(l => LANG_FLAGS[l.code]);
   .bq-check { width: 16px; height: 16px; flex-shrink: 0; color: var(--gold); margin-top: 2px; }
   .bq-card-meta { font-size: var(--text-sm); color: var(--muted); margin: var(--space-md) 0; }
 
-  /* Image responsive */
+  /* ===== IMAGE RESPONSIVE + ANIMATIONS ===== */
+  .bq-card-image-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    margin: 0 auto var(--space-lg);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+  }
+
   .bq-card-image {
     width: 100%;
-    max-width: 180px;
     height: auto;
     aspect-ratio: 2/3;
     object-fit: cover;
-    border-radius: var(--radius-lg);
-    margin: 0 auto var(--space-md);
     display: block;
+    transition:
+      transform var(--transition-slow, 0.5s) cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow var(--transition-slow, 0.5s) cubic-bezier(0.16, 1, 0.3, 1),
+      filter var(--transition-normal, 0.3s) ease;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.15));
+  }
+
+  .bq-card:hover .bq-card-image,
+  .bq-card:focus-within .bq-card-image {
+    transform: scale(1.03);
+    filter: drop-shadow(0 12px 28px rgba(0,0,0,0.25));
+  }
+
+  /* Halo lumineux derrière l'image au hover */
+  .bq-card-image-glow {
+    position: absolute;
+    inset: -8px;
+    border-radius: var(--radius-xl);
+    background: linear-gradient(135deg, var(--gold-soft), transparent 60%);
+    opacity: 0;
+    filter: blur(24px);
+    transition: opacity var(--transition-slow, 0.5s) ease;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  .bq-card:hover .bq-card-image-glow,
+  .bq-card:focus-within .bq-card-image-glow {
+    opacity: 0.6;
+  }
+
+  /* Animation d'entrée staggered via CSS variable --card-index */
+  .bq-card {
+    opacity: 0;
+    transform: translateY(24px);
+    animation: bq-card-enter 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    animation-delay: calc(var(--card-index, 1) * 100ms);
+  }
+
+  @keyframes bq-card-enter {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  /* Hover carte complète : lift + ombre */
+  .bq-card {
+    transition:
+      transform var(--transition-normal, 0.3s) cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow var(--transition-normal, 0.3s) cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: var(--shadow-md);
+  }
+
+  .bq-card:hover,
+  .bq-card:focus-within {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-xl), 0 0 0 1px var(--gold-soft);
   }
 
   /* ===== BOUTONS FORMATS DESIGN (Cartes) ===== */

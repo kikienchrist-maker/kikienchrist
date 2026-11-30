@@ -1,0 +1,499 @@
+{
+  "lang": "ar",
+  "dir": "rtl",
+  "name": "العربية",
+  "meta": {
+    "title": "كتب مسيحية لتقوية إيمانك — كيكي إن كريست",
+    "description": "أربعة كتب لمن يبحثون عن الله بعيداً عن العقائد. غلاف ورقي، كتاب إلكتروني وصوتي، بالعربية ولغات تصل إلى 9. التوصيل خلال 3-5 أيام.",
+    "ogTitle": "كتب مسيحية لتقوية إيمانك — كيكي إن كريست",
+    "ogDescription": "أربعة كتب لمن يبحثون عن الله بعيداً عن العقائد. غلاف ورقي، كتاب إلكتروني وصوتي، بالعربية ولغات تصل إلى 9. التوصيل خلال 3-5 أيام."
+  },
+  "hero": {
+    "eyebrow": "جديد",
+    "title": "كتب لمن يبحثون عن الله بعيداً عن العقائد",
+    "subtitle": "أربعة كتب مستقلة. غلاف ورقي، كتاب إلكتروني وصوتي. متاحة بـ 9 لغات.",
+    "ctaText": "اكتشف الكتب",
+    "ctaHref": "#الكتب",
+    "secondaryCtaText": "احصل على الدليل المجاني",
+    "secondaryCtaHref": "#النشرة"
+  },
+  "bandeau": {
+    "paper": "غلاف ورقي",
+    "ebook": "كتاب إلكتروني",
+    "audio": "صوتي"
+  },
+  "books": {
+    "title": "كتبنا",
+    "subtitle": "كتب لتغذية إيمانك وتعميق علاقتك بالله",
+    "badge": "الأكثر مبيعاً",
+    "pages": "صفحة",
+    "isbn": "ردمك",
+    "published": "تاريخ النشر",
+    "benefitsLabel": "النقاط الأساسية",
+    "ebookBtn": "كتاب إلكتروني (PDF/EPUB)",
+    "paperBtn": "غلاف ورقي",
+    "instant": "تحميل فوري",
+    "delivery": "توصيل 5-10 أيام",
+    "guarantee": "ضمان 14 يوماً",
+    "whyTitle": "لماذا تختار كتبنا؟",
+    "why1Title": "أساس كتابي",
+    "why1Text": "كل كتاب متجذر بعمق في الكتاب المقدس، لاهوت متين ومتاح للجميع.",
+    "why2Title": "حياة عملية",
+    "why2Text": "تعاليم قابلة للتطبيق في الحياة اليومية لتحويل مسيرتك مع المسيح.",
+    "why3Title": "مجتمع",
+    "why3Text": "انضم إلى آلاف القراء الذين ينمون معاً في الإيمان.",
+    "faqTitle": "الأسئلة الشائعة عن كتبنا",
+    "testimonialsTitle": "ماذا يقول قراؤنا",
+    "seriesPrefix": "كتاب",
+    "benefits": [
+      "إيمان شخصي، بدون وسيط",
+      "متاح للجميع، أينما كنت",
+      "ضمان استرداد لمدة 14 يوماً"
+    ]
+  },
+  "newsletter": {
+    "title": "احصل على « 7 صلوات » مجاناً",
+    "description": "دليل PDF للبدء في الصلاة، خاصة عندما لا تعرف من أين تبدأ.",
+    "placeholder": "بريدك الإلكتروني",
+    "buttonText": "أريد الدليل",
+    "tinyText": "لا رسائل مزعجة. إلغاء الاشتراك بنقرة واحدة. بياناتك تبقى خاصة."
+  },
+  "faq": {
+    "title": "الأسئلة الشائعة",
+    "items": [
+      {
+        "question": "هل هذه الكتب مرتبطة باعتراف معين؟",
+        "answer": "لا. موجهة لكل من يبحث عن الله بعيداً عن الطوائف."
+      },
+      {
+        "question": "هل يمكن قراءتها بأي ترتيب؟",
+        "answer": "نعم. كل عمل مستقل. ابدأ بما يتناغم مع سؤالك الحالي."
+      },
+      {
+        "question": "هل تتوفر بالغلاف الورقي؟",
+        "answer": "نعم، في Lulu. الكتب الإلكترونية في Payhip. الصوتية في Google Play. الروابط في كل وصف."
+      },
+      {
+        "question": "هل الترجمات أمينة؟",
+        "answer": "كل نسخة تراجعها متحدثة أصلية. المعنى اللاهوتي محفوظ."
+      }
+    ]
+  },
+  "cta": {
+    "text": "مستعد لبدء طريقك؟ اختر الكتاب الذي يتناغم — الخطوة الأولى تغير كل شيء.",
+    "buttonText": "عرض 4 كتب",
+    "buttonHref": "#الكتب"
+  },
+  "footer": {
+    "nav": {
+      "home": "الرئيسية",
+      "books": "الكتب",
+      "partners": "الشركاء",
+      "contact": "تواصل"
+    },
+    "social": [
+      "Instagram",
+      "Pinterest"
+    ],
+    "availability": "الكتب متاحة بالغلاف الورقي، الإلكتروني والصوتي.",
+    "copyright": "كيكي إن كريست. جميع الحقوق محفوظة.",
+    "tagline": "صلِ، تأمل، انمُ في الإيمان",
+    "navigation": "التنقل",
+    "siteLinks": "الموقع",
+    "legal": "الإشعارات القانونية",
+    "mentionsLegales": "الإشعارات القانونية",
+    "privacy": "الخصوصية",
+    "cookies": "ملفات تعريف الارتباط",
+    "cgv": "شروط البيع",
+    "accessibility": "إمكانية الوصول",
+    "followUs": "تابعنا",
+    "allRights": "جميع الحقوق محفوظة."
+  },
+  "bookData": {
+    "visage": {
+      "name": "وجه الله: البحث عن الروحانية والتجاوز",
+      "description": "كتاب لمن يبحثون عن الله بعيداً عن العقائد.",
+      "coverImage": "/images/covers/1-ar.jpg",
+      "numberOfPages": 331,
+      "isbn": "9791035977887",
+      "offers": [
+        {
+          "price": "12.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/وجه-الله-البحث-عن-الروحانية-والتجاوز/paperback/product-xyz123.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz123",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_وجه_الله?id=xyz123",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "فرنسية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "en",
+          "name": "إنجليزية",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "إسبانية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "pt",
+          "name": "برتغالية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "de",
+          "name": "ألمانية",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "5 لغات متاحة",
+      "hook": "كتاب لمن يبحثون عن الله بعيداً عن العقائد.",
+      "benefits": [
+        "إيمان شخصي، بدون وسيط",
+        "متاح للجميع، أينما كنت",
+        "ضمان استرداد لمدة 14 يوماً"
+      ],
+      "metaSuffix": "صفحة"
+    },
+    "trinite": {
+      "name": "أسرار الثالوث مكشوفة أخيراً: نقد لاذع",
+      "description": "كتاب لمن يبحثون عن الله بعيداً عن العقائد.",
+      "coverImage": "/images/covers/2-ar.jpg",
+      "numberOfPages": 146,
+      "isbn": "9781447566359",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/أسرار-الثالوث-مكشوفة-أخيراً-نقد-لاذع/paperback/product-xyz456.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz456",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_أسرار_الثالوث?id=xyz456",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "فرنسية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "en",
+          "name": "إنجليزية",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "إسبانية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "pt",
+          "name": "برتغالية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "de",
+          "name": "ألمانية",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "it",
+          "name": "إيطالية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني"
+        },
+        {
+          "code": "ru",
+          "name": "روسية",
+          "fmt": "Бумага · Ebook"
+        },
+        {
+          "code": "zh",
+          "name": "صينية",
+          "fmt": "纸书 · 电子书"
+        },
+        {
+          "code": "hi",
+          "name": "هندية",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "9 لغات متاحة",
+      "hook": "كتاب لمن يبحثون عن الله بعيداً عن العقائد.",
+      "benefits": [
+        "إيمان شخصي، بدون وسيط",
+        "متاح للجميع، أينما كنت",
+        "ضمان استرداد لمدة 14 يوماً"
+      ],
+      "metaSuffix": "صفحة"
+    },
+    "combat": {
+      "name": "المعركة الأخيرة: الحفاظ على الإيمان",
+      "description": "كتاب لمن يبحثون عن الله بعيداً عن العقائد.",
+      "coverImage": "/images/covers/4-ar.jpg",
+      "numberOfPages": 85,
+      "isbn": "9781445771212",
+      "offers": [
+        {
+          "price": "9.99",
+          "priceCurrency": "EUR",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/المعركة-الأخيرة-الحفاظ-على-الإيمان/paperback/product-xyz789.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz789",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_المعركة_الأخيرة?id=xyz789",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "فرنسية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "en",
+          "name": "إنجليزية",
+          "fmt": "Paperback · Ebook · Audio"
+        },
+        {
+          "code": "es",
+          "name": "إسبانية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "pt",
+          "name": "برتغالية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        },
+        {
+          "code": "de",
+          "name": "ألمانية",
+          "fmt": "Taschenbuch · Ebook · Audio"
+        },
+        {
+          "code": "hi",
+          "name": "هندية",
+          "fmt": "Ebook · Audio"
+        }
+      ],
+      "languagesLabel": "6 لغات متاحة",
+      "hook": "كتاب لمن يبحثون عن الله بعيداً عن العقائد.",
+      "benefits": [
+        "إيمان شخصي، بدون وسيط",
+        "متاح للجميع، أينما كنت",
+        "ضمان استرداد لمدة 14 يوماً"
+      ],
+      "metaSuffix": "صفحة"
+    },
+    "salut": {
+      "name": "لغز الخلاص",
+      "description": "كتاب لمن يبحثون عن الله بعيداً عن العقائد.",
+      "coverImage": "/images/covers/3-fr.jpg",
+      "numberOfPages": 214,
+      "isbn": "9781326838447",
+      "offers": [
+        {
+          "price": "7.99",
+          "priceCurrency": "USD",
+          "url": "https://www.lulu.com/shop/kiki-en-christ/لغز-الخلاص/paperback/product-xyz999.html",
+          "seller": {
+            "name": "Lulu"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "3.99",
+          "priceCurrency": "USD",
+          "url": "https://payhip.com/b/xyz999",
+          "seller": {
+            "name": "Payhip"
+          },
+          "availability": "https://schema.org/InStock"
+        },
+        {
+          "price": "5.49",
+          "priceCurrency": "USD",
+          "url": "https://play.google.com/store/audiobooks/details/KIKI_EN_CHRIST_لغز_الخلاص?id=xyz999",
+          "seller": {
+            "name": "Google Play"
+          },
+          "availability": "https://schema.org/InStock"
+        }
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "فرنسية",
+          "fmt": "غلاف ورقي · كتاب إلكتروني · صوتي"
+        }
+      ],
+      "languagesLabel": "لغة واحدة متاحة",
+      "hook": "كتاب لمن يبحثون عن الله بعيداً عن العقائد.",
+      "benefits": [
+        "إيمان شخصي، بدون وسيط",
+        "متاح للجميع، أينما كنت",
+        "ضمان استرداد لمدة 14 يوماً"
+      ],
+      "metaSuffix": "صفحة"
+    }
+  },
+  "common": {
+    "home": "الرئيسية",
+    "books": "الكتب",
+    "blog": "المدونة",
+    "newsletter": "النشرة",
+    "faq": "الأسئلة الشائعة",
+    "contact": "تواصل",
+    "breadcrumb": "مسار التنقل",
+    "close": "إغلاق",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "retry": "إعادة المحاولة",
+    "search": "بحث",
+    "language": "اللغة",
+    "theme": "السمة",
+    "darkMode": "الوضع الداكن",
+    "lightMode": "الوضع الفاتح"
+  },
+  "seo": {
+    "defaultDescription": "اكتشف كيكي إن كريست - كتب مسيحية، مدونة صلاة، موارد روحية. شحن عالمي."
+  },
+  "partners": {
+    "title": "كن شريكاً",
+    "subtitle": "اكسب 30% عمولة بمشاركة موارد مسيحية عالية الجودة",
+    "benefitsTitle": "لماذا تصبح شريكاً؟",
+    "benefit1Title": "30% عمولة",
+    "benefit1Desc": "على كل عملية بيع عبر رابطك الفريد، مدى الحياة.",
+    "benefit2Title": "لوحة تحكم فورية",
+    "benefit2Desc": "تتبع النقرات والتحويلات والأرباح مباشرة.",
+    "benefit3Title": "مجموعة تسويقية كاملة",
+    "benefit3Desc": "لافتات، رسائل بريد إلكتروني، صور اجتماعية، صفحات هبوط.",
+    "benefit4Title": "تدريب ودعم",
+    "benefit4Desc": "دليل البداية، أفضل الممارسات، دعم مخصص.",
+    "benefit5Title": "مدفوعات شهرية",
+    "benefit5Desc": "مدفوعات تلقائية من 50€، باي بال أو تحويل بنكي.",
+    "benefit6Title": "دولي",
+    "benefit6Desc": "برنامج مفتوح في 50+ دولة، متعدد العملات.",
+    "signupTitle": "التسجيل مجاناً",
+    "emailLabel": "البريد الإلكتروني",
+    "nameLabel": "الاسم الكامل",
+    "websiteLabel": "الموقع / وسائل التواصل",
+    "countryLabel": "البلد",
+    "countryFR": "فرنسا",
+    "countryBE": "بلجيكا",
+    "countryCH": "سويسرا",
+    "countryCA": "كندا",
+    "countryUS": "الولايات المتحدة",
+    "countryOther": "أخرى",
+    "termsText": "أقبل <a href=\"/conditions-generales-affiliation/\" target=\"_blank\">شروط البرنامج</a> و <a href=\"/politique-confidentialite/\" target=\"_blank\">سياسة الخصوصية</a>.",
+    "submitBtn": "كن شريكاً مجاناً",
+    "noSpam": "بدون التزام • إلغاء فوري • لا رسائل مزعجة",
+    "kitTitle": "مجموعتك التسويقية الجاهزة",
+    "kit1Title": "لافتات إعلانية",
+    "kit1Desc": "7 صيغ (300x250، 728x90، 320x100، 1080x1080، 1080x1920، 1200x628، 1920x1080)",
+    "kit2Title": "قوالب بريد إلكتروني",
+    "kit2Desc": "5 تسلسلات جاهزة: ترحيب، تعليم، ترويج، متابعة، شهادة.",
+    "kit3Title": "صور وسائل التواصل",
+    "kit3Desc": "منشورات إنستغرام، ستوريز، فيسبوك، لينكدإن، تويتر/إكس، بينتريست.",
+    "kit4Title": "صفحات هبوط",
+    "kit4Desc": "صفحات محسنة للتحويل، قابلة للتخصيص برابطك.",
+    "kitDownload": "تحميل",
+    "faqTitle": "الأسئلة الشائعة للشركاء",
+    "testimonialsTitle": "يتحدثون عنه بشكل أفضل"
+  },
+  "contact": {
+    "title": "تواصل",
+    "subtitle": "يسعدنا سماعك. رد مضمون خلال 48 ساعة.",
+    "nameLabel": "الاسم",
+    "emailLabel": "البريد الإلكتروني",
+    "subjectLabel": "الموضوع",
+    "subjectQuestion": "سؤال عام",
+    "subjectTestimony": "شهادة",
+    "subjectPartnership": "شراكة / تابعة",
+    "subjectSupport": "دعم تقني",
+    "subjectPress": "صحافة / إعلام",
+    "subjectOther": "أخرى",
+    "messageLabel": "الرسالة",
+    "messagePlaceholder": "رسالتك...",
+    "submitBtn": "إرسال الرسالة",
+    "privacyNote": "بياناتك لا تُباع أبداً. <a href=\"/politique-confidentialite/\">سياسة الخصوصية</a>.",
+    "infoTitle": "طرق أخرى للتواصل",
+    "emailTitle": "البريد الإلكتروني",
+    "emailNote": "رد خلال 48 ساعة عمل",
+    "addressTitle": "العنوان البريدي",
+    "addressNote": "للمراسلة والمرتجعات",
+    "phoneTitle": "الهاتف",
+    "phoneNote": "الاثنين-الجمعة 9-17 (توقيت باريس)",
+    "socialTitle": "تابعنا",
+    "faqTitle": "الأسئلة الشائعة للتواصل"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "books": "الكتب",
+    "partners": "الشركاء",
+    "contact": "تواصل"
+  }
+}
