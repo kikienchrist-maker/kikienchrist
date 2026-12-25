@@ -200,7 +200,7 @@ const heroFanAltsMap: Record<string, string[]> = {
 const heroFanAlts = heroFanAltsMap[locale] || heroFanAltsMap.fr;
 ---
 
-<MainLayout lang={locale} title={t.meta?.title || t.hero?.title || 'Kiki en Christ'} description={t.meta?.description || t.hero?.description || 'Livres de prière et méditation chrétienne'} canonicalURL={canonicalURL} currentPath={`/${locale}/`}>
+<MainLayout lang={locale} title={t.meta?.title || t.hero?.title || 'Kiki en Christ'} description={t.meta?.description || t.hero?.description || 'Livres de prière et méditation chrétienne'} canonicalURL={canonicalURL} currentPath={`/${locale}/`} faqData={faqItems.map((i:any)=>({question:i.question||i.q,answer:i.answer||i.a}))} ogImage="https://kikienchrist.vercel.app/og/default.jpg">
   <Hero
     eyebrow={heroEyebrow}
     title={heroTitle}

@@ -5,9 +5,9 @@
     "name": "Français",
     "meta": {
       "title": "Livres chrétiens pour fortifier votre foi — Kiki en Christ",
-      "description": "Quatre livres pour ceux qui cherchent Dieu au-delà des dogmes. Papier, ebook et audio, en français et jusqu'à 9 langues. Livraison en 3-5 jours.",
+      "description": "Découvrez les 4 livres chrétiens de Kiki en Christ : le visage de Dieu, les secrets de la Trinité, le combat de la foi et le mystère du salut. PDF gratuit offert.",
       "ogTitle": "Livres chrétiens pour fortifier votre foi — Kiki en Christ",
-      "ogDescription": "Quatre livres pour ceux qui cherchent Dieu au-delà des dogmes. Papier, ebook et audio, en français et jusqu'à 9 langues. Livraison en 3-5 jours."
+      "ogDescription": "Découvrez les 4 livres chrétiens de Kiki en Christ : le visage de Dieu, les secrets de la Trinité, le combat de la foi et le mystère du salut. PDF gratuit offert."
     },
     "hero": {
       "eyebrow": "Nouveauté",
@@ -24,7 +24,7 @@
       "audio": "Audio"
     },
     "books": {
-      "title": "Nos Livres",
+      "title": "Nos 4 livres chrétiens : foi, Trinité, salut",
       "subtitle": "Des livres pour nourrir votre foi et approfondir votre relation avec Dieu",
       "badge": "Bestseller",
       "pages": "Pages",
@@ -44,7 +44,8 @@
       "why3Title": "Communauté",
       "why3Text": "Rejoignez des milliers de lecteurs qui grandissent ensemble dans la foi.",
       "faqTitle": "Questions fréquentes sur nos livres",
-      "testimonialsTitle": "Ce qu'en disent nos lecteurs"
+      "testimonialsTitle": "Ce qu'en disent nos lecteurs",
+      "description": "Papier, ebook et audio : les 4 livres de Kiki en Christ pour approfondir votre relation avec Dieu, traduits en plusieurs langues."
     },
     "newsletter": {
       "title": "Recevez « 7 prières » gratuitement",
@@ -96,7 +97,7 @@
     "bookData": {
       "visage": {
         "name": "Le visage de Dieu : la quête de la spiritualité et de la transcendance",
-        "description": "Un livre pour ceux qui cherchent Dieu au-delà des dogmes.",
+        "description": "Et si Dieu n'était pas loin ? « Le visage de Dieu » explore la quête de spiritualité et de transcendance, au-delà des dogmes, pour rencontrer Dieu personnellement.",
         "coverImage": "/images/covers/1-fr.jpg",
         "offers": [
           {
@@ -156,11 +157,12 @@
         ],
         "languagesLabel": "5 langues disponibles",
         "isbn": "9791035977887",
-        "numberOfPages": 331
+        "numberOfPages": 331,
+        "hook": "Et si Dieu n'était pas loin ? « Le visage de Dieu » explore la quête de spiritualité et de transcendance, au-delà des dogmes, pour rencontrer Dieu personnellement."
       },
       "trinite": {
         "name": "Les secrets de la Trinité enfin dévoilés : une critique percutante",
-        "description": "Un livre pour ceux qui cherchent Dieu au-delà des dogmes.",
+        "description": "Père, Fils et Saint-Esprit : « Les secrets de la Trinité enfin dévoilés » éclaire ce mystère central de la foi chrétienne, Bible à l'appui.",
         "coverImage": "/images/covers/2-fr.png",
         "offers": [
           {
@@ -240,11 +242,12 @@
         ],
         "languagesLabel": "9 langues disponibles",
         "isbn": "9781447566359",
-        "numberOfPages": 146
+        "numberOfPages": 146,
+        "hook": "Père, Fils et Saint-Esprit : « Les secrets de la Trinité enfin dévoilés » éclaire ce mystère central de la foi chrétienne, Bible à l'appui."
       },
       "combat": {
         "name": "Le dernier Combat : garder la Foi",
-        "description": "Un livre pour ceux qui cherchent Dieu au-delà des dogmes.",
+        "description": "Dans l'épreuve, tenir bon : « Le dernier Combat » est un livre chrétien court et direct pour garder la foi jour après jour, sans abandonner.",
         "coverImage": "/images/covers/4-fr.jpg",
         "offers": [
           {
@@ -309,11 +312,12 @@
         ],
         "languagesLabel": "6 langues disponibles",
         "isbn": "9781445771212",
-        "numberOfPages": 85
+        "numberOfPages": 85,
+        "hook": "Dans l'épreuve, tenir bon : « Le dernier Combat » est un livre chrétien court et direct pour garder la foi jour après jour, sans abandonner."
       },
       "salut": {
         "name": "Le mystère du Salut",
-        "description": "Un livre pour ceux qui cherchent Dieu au-delà des dogmes.",
+        "description": "Comment Dieu sauve-t-il ? « Le mystère du Salut » explique le salut en Jésus-Christ avec une théologie solide et un cœur pastoral.",
         "coverImage": "/images/covers/3-fr.jpg",
         "offers": [
           {
@@ -353,7 +357,8 @@
         ],
         "languagesLabel": "1 langue disponible",
         "isbn": "9781326838447",
-        "numberOfPages": 214
+        "numberOfPages": 214,
+        "hook": "Comment Dieu sauve-t-il ? « Le mystère du Salut » explique le salut en Jésus-Christ avec une théologie solide et un cœur pastoral."
       }
     },
     "common": {
@@ -459,9 +464,9 @@
     "name": "English",
     "meta": {
       "title": "Christian books to strengthen your faith — Kiki en Christ",
-      "description": "Four books for those seeking God beyond dogma. Paperback, ebook, and audio, in English and up to 9 languages. Ships in 3-5 days.",
+      "description": "Discover 4 Christian books by Kiki en Christ: the face of God, the secrets of the Trinity, keeping the faith and the mystery of salvation. Free PDF included.",
       "ogTitle": "Christian books to strengthen your faith — Kiki en Christ",
-      "ogDescription": "Four books for those seeking God beyond dogma. Paperback, ebook, and audio, in English and up to 9 languages. Ships in 3-5 days."
+      "ogDescription": "Discover 4 Christian books by Kiki en Christ: the face of God, the secrets of the Trinity, keeping the faith and the mystery of salvation. Free PDF included."
     },
     "hero": {
       "eyebrow": "New Release",
@@ -478,7 +483,7 @@
       "audio": "Audio"
     },
     "books": {
-      "title": "Our Books",
+      "title": "Our 4 Christian Books: Faith, Trinity, Salvation",
       "subtitle": "Books to nourish your faith and deepen your walk with God",
       "badge": "Bestseller",
       "pages": "Pages",
@@ -504,7 +509,8 @@
         "Personal faith, no intermediary",
         "Accessible to everyone, wherever you are",
         "14-day money-back guarantee"
-      ]
+      ],
+      "description": "Paperback, ebook and audio: 4 books by Kiki en Christ to deepen your walk with God, translated into several languages."
     },
     "newsletter": {
       "title": "Receive « 7 Prayers » for free",
@@ -567,7 +573,7 @@
     "bookData": {
       "visage": {
         "name": "The Face of God: The Quest for Spirituality and Transcendence",
-        "description": "A book for those seeking God beyond dogma.",
+        "description": "What if God were not far away? \"The Face of God\" explores the quest for spirituality and transcendence, beyond dogma, to meet God personally.",
         "coverImage": "/images/covers/1-en.jpg",
         "numberOfPages": 331,
         "isbn": "9791035977887",
@@ -628,7 +634,7 @@
           }
         ],
         "languagesLabel": "5 languages available",
-        "hook": "A book for those seeking God beyond dogma.",
+        "hook": "What if God were not far away? \"The Face of God\" explores the quest for spirituality and transcendence, beyond dogma, to meet God personally.",
         "benefits": [
           "Personal faith, no intermediary",
           "Accessible to everyone, wherever you are",
@@ -638,7 +644,7 @@
       },
       "trinite": {
         "name": "The Secrets of the Trinity Revealed: A Hard-Hitting Review",
-        "description": "A book for those seeking God beyond dogma.",
+        "description": "Father, Son and Holy Spirit: \"The Secrets of the Trinity Revealed\" sheds light on this central mystery of the Christian faith, Bible in hand.",
         "coverImage": "/images/covers/2-en.jpg",
         "numberOfPages": 146,
         "isbn": "9781447566359",
@@ -719,7 +725,7 @@
           }
         ],
         "languagesLabel": "9 languages available",
-        "hook": "A book for those seeking God beyond dogma.",
+        "hook": "Father, Son and Holy Spirit: \"The Secrets of the Trinity Revealed\" sheds light on this central mystery of the Christian faith, Bible in hand.",
         "benefits": [
           "Personal faith, no intermediary",
           "Accessible to everyone, wherever you are",
@@ -729,7 +735,7 @@
       },
       "combat": {
         "name": "The Last Battle: Keeping the Faith",
-        "description": "A book for those seeking God beyond dogma.",
+        "description": "Standing firm in trials: \"The Last Battle\" is a short, direct Christian book to keep the faith day after day, without giving up.",
         "coverImage": "/images/covers/4-en.jpg",
         "numberOfPages": 85,
         "isbn": "9781445771212",
@@ -794,11 +800,12 @@
             "fmt": "Ebook · Audio"
           }
         ],
-        "languagesLabel": "6 languages available"
+        "languagesLabel": "6 languages available",
+        "hook": "Standing firm in trials: \"The Last Battle\" is a short, direct Christian book to keep the faith day after day, without giving up."
       },
       "salut": {
         "name": "The Mystery of Salvation",
-        "description": "A book for those seeking God beyond dogma.",
+        "description": "How does God save us? \"The Mystery of Salvation\" explains salvation in Jesus Christ with solid theology and a pastoral heart.",
         "coverImage": "/images/covers/3-fr.jpg",
         "numberOfPages": 214,
         "isbn": "9781326838447",
@@ -839,7 +846,7 @@
           }
         ],
         "languagesLabel": "1 language available",
-        "hook": "A book for those seeking God beyond dogma.",
+        "hook": "How does God save us? \"The Mystery of Salvation\" explains salvation in Jesus Christ with solid theology and a pastoral heart.",
         "benefits": [
           "Personal faith, no intermediary",
           "Accessible to everyone, wherever you are",
@@ -951,9 +958,9 @@
     "name": "Español",
     "meta": {
       "title": "Libros cristianos para fortalecer tu fe — Kiki en Christ",
-      "description": "Cuatro libros para quienes buscan a Dios más allá del dogma. Tapa blanda, ebook y audio, en español y hasta 9 idiomas. Envío en 3-5 días.",
+      "description": "Descubre los 4 libros cristianos de Kiki en Christ: el rostro de Dios, los secretos de la Trinidad, la última batalla de la fe y el misterio de la salvación. PDF gratis.",
       "ogTitle": "Libros cristianos para fortalecer tu fe — Kiki en Christ",
-      "ogDescription": "Cuatro libros para quienes buscan a Dios más allá del dogma. Tapa blanda, ebook y audio, en español y hasta 9 idiomas. Envío en 3-5 días."
+      "ogDescription": "Descubre los 4 libros cristianos de Kiki en Christ: el rostro de Dios, los secretos de la Trinidad, la última batalla de la fe y el misterio de la salvación. PDF gratis."
     },
     "hero": {
       "eyebrow": "Novedad",
@@ -970,7 +977,7 @@
       "audio": "Audio"
     },
     "books": {
-      "title": "Nuestros Libros",
+      "title": "Nuestros 4 libros cristianos: fe, Trinidad, salvación",
       "subtitle": "Libros para nutrir tu fe y profundizar tu caminar con Dios",
       "badge": "Bestseller",
       "pages": "Páginas",
@@ -996,7 +1003,8 @@
         "Fe personal, sin intermediarios",
         "Accesible para todos, dondequiera que estés",
         "Garantía de devolución 14 días"
-      ]
+      ],
+      "description": "Tapa blanda, ebook y audio: los 4 libros de Kiki en Christ para profundizar tu caminar con Dios, traducidos a varios idiomas."
     },
     "newsletter": {
       "title": "Recibe « 7 oraciones » gratis",
@@ -1059,7 +1067,7 @@
     "bookData": {
       "visage": {
         "name": "El rostro de Dios: la búsqueda de la espiritualidad y la trascendencia",
-        "description": "Un libro para quienes buscan a Dios más allá del dogma.",
+        "description": "¿Y si Dios no estuviera lejos? «El rostro de Dios» explora la búsqueda de la espiritualidad y la trascendencia, más allá del dogma.",
         "coverImage": "/images/covers/1-es.jpg",
         "numberOfPages": 331,
         "isbn": "9791035977887",
@@ -1120,7 +1128,7 @@
           }
         ],
         "languagesLabel": "5 idiomas disponibles",
-        "hook": "Un libro para quienes buscan a Dios más allá del dogma.",
+        "hook": "¿Y si Dios no estuviera lejos? «El rostro de Dios» explora la búsqueda de la espiritualidad y la trascendencia, más allá del dogma.",
         "benefits": [
           "Fe personal, sin intermediarios",
           "Accesible para todos, dondequiera que estés",
@@ -1130,7 +1138,7 @@
       },
       "trinite": {
         "name": "Los secretos de la Trinidad por fin revelados: una crítica contundente",
-        "description": "Un libro para quienes buscan a Dios más allá del dogma.",
+        "description": "Padre, Hijo y Espíritu Santo: «Los secretos de la Trinidad» ilumina este misterio central de la fe cristiana, con la Biblia en la mano.",
         "coverImage": "/images/covers/2-es.jpg",
         "numberOfPages": 146,
         "isbn": "9781447566359",
@@ -1211,7 +1219,7 @@
           }
         ],
         "languagesLabel": "9 idiomas disponibles",
-        "hook": "Un libro para quienes buscan a Dios más allá del dogma.",
+        "hook": "Padre, Hijo y Espíritu Santo: «Los secretos de la Trinidad» ilumina este misterio central de la fe cristiana, con la Biblia en la mano.",
         "benefits": [
           "Fe personal, sin intermediarios",
           "Accesible para todos, dondequiera que estés",
@@ -1221,7 +1229,7 @@
       },
       "combat": {
         "name": "La última batalla: mantener la fe",
-        "description": "Un libro para quienes buscan a Dios más allá del dogma.",
+        "description": "Firmes en la prueba: «La última batalla» es un libro cristiano corto y directo para mantener la fe día a día, sin rendirse.",
         "coverImage": "/images/covers/4-es.jpg",
         "numberOfPages": 85,
         "isbn": "9781445771212",
@@ -1287,7 +1295,7 @@
           }
         ],
         "languagesLabel": "6 idiomas disponibles",
-        "hook": "Un libro para quienes buscan a Dios más allá del dogma.",
+        "hook": "Firmes en la prueba: «La última batalla» es un libro cristiano corto y directo para mantener la fe día a día, sin rendirse.",
         "benefits": [
           "Fe personal, sin intermediarios",
           "Accesible para todos, dondequiera que estés",
@@ -1297,7 +1305,7 @@
       },
       "salut": {
         "name": "El misterio de la Salvación",
-        "description": "Un libro para quienes buscan a Dios más allá del dogma.",
+        "description": "¿Cómo nos salva Dios? «El misterio de la Salvación» explica la salvación en Jesucristo con teología sólida y corazón pastoral.",
         "coverImage": "/images/covers/3-fr.jpg",
         "numberOfPages": 214,
         "isbn": "9781326838447",
@@ -1338,7 +1346,7 @@
           }
         ],
         "languagesLabel": "1 idioma disponible",
-        "hook": "Un libro para quienes buscan a Dios más allá del dogma.",
+        "hook": "¿Cómo nos salva Dios? «El misterio de la Salvación» explica la salvación en Jesucristo con teología sólida y corazón pastoral.",
         "benefits": [
           "Fe personal, sin intermediarios",
           "Accesible para todos, dondequiera que estés",
@@ -1450,9 +1458,9 @@
     "name": "Português",
     "meta": {
       "title": "Livros cristãos para fortalecer sua fé — Kiki en Christ",
-      "description": "Quatro livros para quem busca a Deus além do dogma. Capa comum, ebook e áudio, em português e até 9 idiomas. Entrega em 3-5 dias.",
+      "description": "Descubra os 4 livros cristãos de Kiki en Christ: o rosto de Deus, os segredos da Trindade, a última batalha da fé e o mistério da salvação. PDF grátis.",
       "ogTitle": "Livros cristãos para fortalecer sua fé — Kiki en Christ",
-      "ogDescription": "Quatro livros para quem busca a Deus além do dogma. Capa comum, ebook e áudio, em português e até 9 idiomas. Entrega em 3-5 dias."
+      "ogDescription": "Descubra os 4 livros cristãos de Kiki en Christ: o rosto de Deus, os segredos da Trindade, a última batalha da fé e o mistério da salvação. PDF grátis."
     },
     "hero": {
       "eyebrow": "Novidade",
@@ -1469,7 +1477,7 @@
       "audio": "Áudio"
     },
     "books": {
-      "title": "Nossos Livros",
+      "title": "Nossos 4 livros cristãos: fé, Trindade, salvação",
       "subtitle": "Livros para nutrir sua fé e aprofundar seu caminhar com Deus",
       "badge": "Mais vendidos",
       "pages": "Páginas",
@@ -1495,7 +1503,8 @@
         "Fé pessoal, sem intermediários",
         "Acessível a todos, onde quer que você esteja",
         "Garantia de devolução 14 dias"
-      ]
+      ],
+      "description": "Capa comum, ebook e áudio: os 4 livros de Kiki en Christ para aprofundar seu caminhar com Deus, traduzidos para vários idiomas."
     },
     "newsletter": {
       "title": "Receba « 7 orações » grátis",
@@ -1558,7 +1567,7 @@
     "bookData": {
       "visage": {
         "name": "O rosto de Deus: a busca da espiritualidade e da transcendência",
-        "description": "Um livro para quem busca a Deus além do dogma.",
+        "description": "E se Deus não estivesse longe? «O rosto de Deus» explora a busca da espiritualidade e da transcendência, além do dogma.",
         "coverImage": "/images/covers/1-pt.jpg",
         "numberOfPages": 331,
         "isbn": "9791035977887",
@@ -1619,7 +1628,7 @@
           }
         ],
         "languagesLabel": "5 idiomas disponíveis",
-        "hook": "Um livro para quem busca a Deus além do dogma.",
+        "hook": "E se Deus não estivesse longe? «O rosto de Deus» explora a busca da espiritualidade e da transcendência, além do dogma.",
         "benefits": [
           "Fé pessoal, sem intermediários",
           "Acessível a todos, onde quer que você esteja",
@@ -1629,7 +1638,7 @@
       },
       "trinite": {
         "name": "Os segredos da Trindade enfim revelados: uma crítica contundente",
-        "description": "Um livro para quem busca a Deus além do dogma.",
+        "description": "Pai, Filho e Espírito Santo: «Os segredos da Trindade» ilumina este mistério central da fé cristã, com a Bíblia na mão.",
         "coverImage": "/images/covers/2-pt.jpg",
         "numberOfPages": 146,
         "isbn": "9781447566359",
@@ -1710,7 +1719,7 @@
           }
         ],
         "languagesLabel": "9 idiomas disponíveis",
-        "hook": "Um livro para quem busca a Deus além do dogma.",
+        "hook": "Pai, Filho e Espírito Santo: «Os segredos da Trindade» ilumina este mistério central da fé cristã, com a Bíblia na mão.",
         "benefits": [
           "Fé pessoal, sem intermediários",
           "Acessível a todos, onde quer que você esteja",
@@ -1720,7 +1729,7 @@
       },
       "combat": {
         "name": "A última batalha: manter a fé",
-        "description": "Um livro para quem busca a Deus além do dogma.",
+        "description": "Firmes na provação: «A última batalha» é um livro cristão curto e direto para manter a fé dia após dia, sem desistir.",
         "coverImage": "/images/covers/4-pt.jpg",
         "numberOfPages": 85,
         "isbn": "9781445771212",
@@ -1786,7 +1795,7 @@
           }
         ],
         "languagesLabel": "6 idiomas disponíveis",
-        "hook": "Um livro para quem busca a Deus além do dogma.",
+        "hook": "Firmes na provação: «A última batalha» é um livro cristão curto e direto para manter a fé dia após dia, sem desistir.",
         "benefits": [
           "Fé pessoal, sem intermediários",
           "Acessível a todos, onde quer que você esteja",
@@ -1796,7 +1805,7 @@
       },
       "salut": {
         "name": "O mistério da Salvação",
-        "description": "Um livro para quem busca a Deus além do dogma.",
+        "description": "Como Deus nos salva? «O mistério da Salvação» explica a salvação em Jesus Cristo com teologia sólida e coração pastoral.",
         "coverImage": "/images/covers/3-fr.jpg",
         "numberOfPages": 214,
         "isbn": "9781326838447",
@@ -1837,7 +1846,7 @@
           }
         ],
         "languagesLabel": "1 idioma disponível",
-        "hook": "Um livro para quem busca a Deus além do dogma.",
+        "hook": "Como Deus nos salva? «O mistério da Salvação» explica a salvação em Jesus Cristo com teologia sólida e coração pastoral.",
         "benefits": [
           "Fé pessoal, sem intermediários",
           "Acessível a todos, onde quer que você esteja",
