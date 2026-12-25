@@ -173,13 +173,15 @@ export const SUPPORTED_LANGUAGES: KikiLangCode[] = [
 /** Crée l'organisation Kiki en Christ */
 export function createOrganization(lang: KikiLangCode = 'fr') {
   return new OrganizationBuilder('Kiki en Christ', 'https://kikienchrist.vercel.app/', lang)
-    .logo('https://kikienchrist.vercel.app/images/logo.png')
     .sameAs(
-      'https://www.instagram.com/kikienchrist/',
-      'https://www.pinterest.fr/kikienchrist/'
+      'https://www.tiktok.com/@connaitredieu_',
+      'https://www.instagram.com/kikienchrist74',
+      'https://www.youtube.com/@kikienchrist',
+      'https://x.com/ConnaitreDieu74',
+      'https://www.threads.net/@kikienchrist74',
+      'https://www.pinterest.com/enchrist0080/'
     )
     .email('kikienchrist@gmail.com')
-    .contactPoint('+33-0-00-00-00-00', 'customer service', [lang])
     .founder('Kiki en Christ')
     .mission('Aider les chercheurs de Dieu à dépasser les dogmes')
     .build();

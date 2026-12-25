@@ -18,11 +18,6 @@ export async function GET() {
     'livres/',
     'partenaires/',
     'contact/',
-    'mentions-legales/',
-    'confidentialite/',
-    'cookies/',
-    'cgv/',
-    'accessibilite/',
   ];
 
   const legalPages = ['mentions-legales', 'confidentialite', 'cookies', 'cgv', 'accessibilite'];

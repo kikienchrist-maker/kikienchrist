@@ -19,7 +19,7 @@ const books = translations.booksData?.[lang] || translations.booksData?.fr || []
 const pageTitle = t.books?.title || 'Nos Livres';
 const pageDescription = t.books?.description || `Découvrez nos ${books.length} livres chrétiens pour grandir dans la foi. E-books et versions papier disponibles.`;
 const canonicalURL = `https://kikienchrist.vercel.app/${lang}/livres/`;
-const ogImage = `https://kikienchrist.vercel.app/og/books-${lang}.jpg`;
+const ogImage = 'https://kikienchrist.vercel.app/og/default.jpg';
 
 // Schema.org Book + ItemList
 const bookSchemas = books.map(book => ({
