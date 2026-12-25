@@ -104,10 +104,8 @@ export const onRequest = defineMiddleware(async (context, next) => {
     });
   }
 
-  // Redirection racine vers langue par défaut
-  if (pathname === '/' || pathname === '') {
-    return redirect(`/${DEFAULT_LANG}/`, 302);
-  }
+  // Racine '/' : pas de redirection middleware, la page src/pages/index.astro
+  // sert la redirection vers /fr/ avec la balise de vérification Naver.
 
   // Redirection si pas de langue dans l'URL et pas racine
   if (!pathLang && pathname !== '/' && pathname !== '') {
